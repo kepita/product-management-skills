@@ -24,9 +24,9 @@ jobs:
       - name: Lint skills, catalog, marketplace and fixtures
         run: python tools/pmskills.py lint --strict
 
-      - name: Test the tooling and skill scripts
+      - name: Test the tooling, shared scripts and skill scripts
         run: |
-          targets="tools"
+          targets="tools shared/scripts/tests"
           for d in skills/*/scripts/tests; do [ -d "$d" ] && targets="$targets $d"; done
           python -m pytest -q $targets
 

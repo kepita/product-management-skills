@@ -11,7 +11,7 @@ You need Python 3.10 or later and, for the final checks, [Claude Code](https://c
 ```
 pip install pyyaml pytest
 python tools/pmskills.py lint
-python -m pytest -q tools
+python -m pytest -q tools shared/scripts/tests
 ```
 
 ## Propose a skill
@@ -27,8 +27,9 @@ python -m pytest -q tools
 3. **Test** with the skill-creator loop: run each eval case with and without the skill, review the outputs, improve, repeat. Rename the eval cases to say what they check; use inputs from [`fixtures/reference-company/`](fixtures/reference-company/README.md).
 4. **Tune the description** with skill-creator's trigger optimizer: about 20 realistic queries, half of them near misses that belong to sibling skills.
 5. **Dogfood:** use it on one real piece of work at the target level, then fix what you learned. Never commit real company or customer data.
-6. **Check:** `python tools/pmskills.py lint --strict`, `python -m pytest -q tools skills/<skill-name>/scripts/tests` (if it has scripts), `claude plugin validate . --strict` and `claude plugin validate ./skills --strict`.
-7. **Ship:** open a pull request with the definition-of-done checklist below, and add a line to [CHANGELOG.md](CHANGELOG.md) under *Unreleased*.
+6. **Never put tokens in the repository.** API access for Jira, Confluence and GitHub uses environment variables (see [docs/conventions.md](docs/conventions.md), section 6); `.env` is git-ignored.
+7. **Check:** `python tools/pmskills.py lint --strict`, `python -m pytest -q tools skills/<skill-name>/scripts/tests` (if it has scripts), `claude plugin validate . --strict` and `claude plugin validate ./skills --strict`.
+8. **Ship:** open a pull request with the definition-of-done checklist below, and add a line to [CHANGELOG.md](CHANGELOG.md) under *Unreleased*.
 
 ## Definition of done
 
@@ -48,7 +49,7 @@ python -m pytest -q tools
 | Command | What it does |
 |---|---|
 | `python tools/pmskills.py new <name>` | Scaffold a skill listed in `catalog.yaml` |
-| `python tools/pmskills.py sync` | Copy the shared rules from `docs/conventions.md` into every SKILL.md |
+| `python tools/pmskills.py sync` | Copy the shared rules from `docs/conventions.md` into every SKILL.md, and shared scripts from `shared/scripts/` into the skills that declare them |
 | `python tools/pmskills.py marketplace` | Regenerate `.claude-plugin/marketplace.json` from `catalog.yaml` and the built skills |
 | `python tools/pmskills.py lint [--strict]` | Check skills, catalog, marketplace, evals, scripts and fixtures |
 | `python tools/pmskills.py package [names]` | Build uploadable `.skill` files in `dist/` for the Claude apps |

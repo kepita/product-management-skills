@@ -37,7 +37,7 @@ Uses `assets/update-template.md`.
 @pytest.fixture
 def repo(tmp_path):
     """A minimal copy of the repository with no skills built."""
-    for item in ("catalog.yaml", "docs", "templates"):
+    for item in ("catalog.yaml", "docs", "templates", "shared"):
         src = REPO / item
         if src.is_dir():
             shutil.copytree(src, tmp_path / item)
@@ -164,3 +164,29 @@ def test_package_excludes_evals_and_script_tests(repo, tmp_path):
     assert "stakeholder-update/SKILL.md" in names
     assert "stakeholder-update/scripts/calc.py" in names
     assert not any("/evals/" in n or "/tests/" in n for n in names)
+
+
+def test_shared_scripts_are_copied_checked_and_exempt_from_local_tests(repo):
+    skill = write_valid_skill(repo)
+    text = (skill / "SKILL.md").read_text().replace(
+        'last-reviewed: "2026-12-09"', 'last-reviewed: "2026-12-09"\n  shared-scripts: "atlassian_fetch"')
+    (skill / "SKILL.md").write_text(text)
+    errors = "\n".join(pmskills.cmd_lint(repo).errors)
+    assert "shared script copy is missing or out of date" in errors
+    assert pmskills.cmd_sync(repo) == ["stakeholder-update"]
+    copy = skill / "scripts" / "atlassian_fetch.py"
+    assert copy.read_text() == (repo / "shared" / "scripts" / "atlassian_fetch.py").read_text()
+    report = pmskills.cmd_lint(repo, strict=True)
+    assert report.errors == [] and report.warnings == []
+    copy.write_text(copy.read_text() + "# local edit\n")
+    assert any("out of date" in e for e in pmskills.cmd_lint(repo).errors)
+    [package] = pmskills.cmd_package(repo, ["stakeholder-update"], repo / "dist")
+    assert "stakeholder-update/scripts/atlassian_fetch.py" in zipfile.ZipFile(package).namelist()
+
+
+def test_unknown_shared_script_is_reported(repo):
+    skill = write_valid_skill(repo)
+    text = (skill / "SKILL.md").read_text().replace(
+        'last-reviewed: "2026-12-09"', 'last-reviewed: "2026-12-09"\n  shared-scripts: "nope"')
+    (skill / "SKILL.md").write_text(text)
+    assert any("not in shared/scripts/" in e for e in pmskills.cmd_lint(repo).errors)

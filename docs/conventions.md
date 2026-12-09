@@ -53,6 +53,7 @@ metadata:
 | `metadata.levels` | the skill's levels in `catalog.yaml`, from `po, pm, lead, head, vp, cpo` |
 | `metadata.version` | SemVer, quoted (`"0.1.0"`) |
 | `metadata.last-reviewed` | ISO date, quoted; update it whenever the content is reviewed |
+| `metadata.shared-scripts` | Optional. Comma-separated shared scripts the skill uses, e.g. `"atlassian_fetch"` (section 9) |
 | `compatibility` | only if the skill needs specific tools; at most 500 characters |
 
 **Writing the description.** Claude decides whether to use a skill from its description alone, and skills tend to under-trigger. So:
@@ -99,13 +100,50 @@ Every skill adapts to the level it serves. Infer the level from the product cont
 
 ## 6. Data sources: Jira, Confluence and GitHub
 
-Skills try these routes in order, and say which one they used:
+Skills try these routes in order, stop at the first one that works, and say in their output which route they used and when the data was read.
 
-1. **A connector or MCP server** for Jira, Confluence or GitHub, if the session has one.
-2. **A command-line tool:** `gh` for GitHub (`gh api`, `gh pr list`, `gh release view`, …).
-3. **Files or pasted text:** Jira CSV exports, Confluence pages pasted or exported as Markdown, `git log` output.
+| Order | Jira and Confluence | GitHub |
+|---|---|---|
+| 1 | A connector or MCP server for Atlassian, if the session has one | A GitHub connector or MCP server, if the session has one |
+| 2 | **The web API**, through the shared script `scripts/atlassian_fetch.py` and an API token | **The web API**, through `gh` (`gh api`, `gh pr list`, `gh release view`, …) |
+| 3 | **The user's browser**, where they're already logged in (Claude in Chrome or the desktop app's built-in browser), if available | The user's browser, if available |
+| 4 | **Exports or pasted text:** a Jira CSV export, Confluence pages pasted or exported as Markdown | `git log` output, pasted pull-request lists |
 
-Conventions:
+### The Atlassian helper script
+
+`atlassian_fetch.py` lives in `shared/scripts/` and is copied into every skill that lists it in `metadata.shared-scripts` (section 9). It only sends GET requests, so it can't create or change anything.
+
+| Command | Output |
+|---|---|
+| `check` | The connection mode and who you're connected as |
+| `jira-fields` | Field IDs and names, to find your sprint and story-point fields |
+| `jira-search --jql "project = KST AND sprint in openSprints()"` | CSV with **the same columns as a Jira CSV export**, so skills treat both routes the same (`--format json` also works) |
+| `confluence-page <page ID or URL>` | The page as text, with headings, lists and tables, plus its version and date |
+| `confluence-search --cql "space = PROD AND title ~ sync"` | Matching pages: ID, last modified, title, link |
+
+Exit code 2 means "not configured": the skill moves on to the next route instead of failing.
+
+### Setting up API access
+
+Tokens belong in environment variables or a secrets store. Never paste them into the chat, write them into files, or commit them.
+
+- **Atlassian Cloud:** create an API token at id.atlassian.com under Security → API tokens, then set:
+  - `ATLASSIAN_SITE` (e.g. `https://your-company.atlassian.net`)
+  - `ATLASSIAN_EMAIL`
+  - `ATLASSIAN_API_TOKEN`
+- **Server or Data Center:** create a personal access token in your profile, then set:
+  - `JIRA_URL`
+  - `CONFLUENCE_URL`
+  - `ATLASSIAN_PAT`
+- **Custom fields:** sprint and story-point field IDs differ between sites. The defaults are `customfield_10020` and `customfield_10016`; run `jira-fields` to find yours, and set `JIRA_SPRINT_FIELD` and `JIRA_POINTS_FIELD`.
+- **Where to set them:** on your computer, in your shell profile or a local `.env` file that git ignores. In a Claude Code cloud session, store the token as a secret of the session's environment rather than as a plain environment variable.
+- **Least privilege:** the token has your permissions. Use an account that can read the projects and spaces the skills need, and nothing more where you can.
+
+### Using the browser route
+
+Use it only when the API isn't set up. Claude reads the pages you point it to, in your logged-in browser. It never types credentials and never edits anything in Jira or Confluence. It's slower than the API, and only available where a browser is connected.
+
+### Conventions for all routes
 
 - **Jira keys link everything.** Issue keys (`KST-123`) in branch names, commit messages and pull-request titles connect GitHub work to Jira issues. Skills use them to match work across tools and report items they can't match.
 - **Read by default.** Skills only read from Jira, Confluence and GitHub. Writing anything (creating issues, publishing a page, drafting a GitHub release, commenting) happens only after the user has seen the content and confirmed.
@@ -169,6 +207,7 @@ initiatives/<initiative>/
 - A `--help` that explains inputs and outputs. Read CSV or JSON; write Markdown, CSV or JSON.
 - Tests in `scripts/tests/test_*.py`, run by CI with pytest. Tests aren't packaged.
 - Skills call scripts by their path relative to the skill folder (`scripts/npv_model.py`).
+- **Shared scripts** used by several skills (such as `atlassian_fetch.py`) live in `shared/scripts/` with their tests in `shared/scripts/tests/`. A skill lists them in `metadata.shared-scripts`, and `python tools/pmskills.py sync` copies them into its `scripts/` folder, so every skill stays self-contained. Edit the source in `shared/`, never the copies; lint reports copies that differ.
 
 ## 10. Tests (evals)
 

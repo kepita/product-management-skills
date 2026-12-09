@@ -3,7 +3,8 @@
 
 Subcommands:
   new <name>     Scaffold skills/<name>/ from templates/skill/ (the name must be in catalog.yaml).
-  sync           Copy the shared rules block from docs/conventions.md into every SKILL.md.
+  sync           Copy the shared rules block from docs/conventions.md into every SKILL.md, and
+                 the shared scripts each skill declares (metadata.shared-scripts) from shared/scripts/.
   marketplace    Generate .claude-plugin/marketplace.json from catalog.yaml and the built skills.
   lint           Check skills, catalog, marketplace, evals, scripts and fixtures.
   package        Build uploadable .skill files (zip) in dist/ for the Claude apps.
@@ -106,6 +107,17 @@ def replace_shared_block(skill_text: str, block: str) -> str:
     return skill_text.rstrip("\n") + "\n\n" + block + "\n"
 
 
+def declared_shared_scripts(skill_md: Path) -> list[str]:
+    """Names listed in metadata.shared-scripts, e.g. "atlassian_fetch, other"."""
+    try:
+        fm, _ = split_frontmatter(skill_md.read_text(encoding="utf-8"))
+    except yaml.YAMLError:
+        return []
+    meta = (fm or {}).get("metadata") or {}
+    value = meta.get("shared-scripts", "") if isinstance(meta, dict) else ""
+    return [n.strip() for n in str(value).split(",") if n.strip()]
+
+
 def rel(root: Path, path: Path) -> str:
     try:
         return str(path.relative_to(root))
@@ -166,10 +178,22 @@ def cmd_sync(root: Path, check: bool = False) -> list[str]:
         path = root / "skills" / name / "SKILL.md"
         text = path.read_text(encoding="utf-8")
         updated = replace_shared_block(text, block)
-        if updated != text:
+        changed = updated != text
+        if changed and not check:
+            path.write_text(updated, encoding="utf-8")
+        for script in declared_shared_scripts(path):
+            source = root / "shared" / "scripts" / f"{script}.py"
+            target = root / "skills" / name / "scripts" / f"{script}.py"
+            if not source.is_file():
+                continue  # reported by lint
+            wanted = source.read_text(encoding="utf-8")
+            if not target.is_file() or target.read_text(encoding="utf-8") != wanted:
+                changed = True
+                if not check:
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    target.write_text(wanted, encoding="utf-8")
+        if changed:
             stale.append(name)
-            if not check:
-                path.write_text(updated, encoding="utf-8")
     if not check:
         print(f"Shared rules synced ({len(stale)} skill(s) updated).")
     return stale
@@ -312,11 +336,20 @@ def lint_skill(root: Path, name: str, catalog: dict, block: str, report: Report)
     elif block not in text:
         report.error(where, "shared rules block is out of date (run `python tools/pmskills.py sync`)")
 
+    shared = declared_shared_scripts(skill_md)
+    for script in shared:
+        source = root / "shared" / "scripts" / f"{script}.py"
+        copy = skill_dir / "scripts" / f"{script}.py"
+        if not source.is_file():
+            report.error(where, f"metadata.shared-scripts names '{script}', which is not in shared/scripts/")
+        elif not copy.is_file() or copy.read_text(encoding="utf-8") != source.read_text(encoding="utf-8"):
+            report.error(rel(root, copy), "shared script copy is missing or out of date (run `python tools/pmskills.py sync`)")
+
     lint_links(root, skill_dir, body, report)
     lint_placeholders(root, skill_dir, report)
     lint_references(root, skill_dir, report)
     lint_evals(root, skill_dir, report)
-    lint_scripts(root, skill_dir, report)
+    lint_scripts(root, skill_dir, report, shared=set(shared))
 
 
 def lint_links(root: Path, skill_dir: Path, body: str, report: Report) -> None:
@@ -407,14 +440,21 @@ def lint_evals(root: Path, skill_dir: Path, report: Report) -> None:
                 report.error(where, "case.yaml must set context.scaffold_script: place-files.sh")
 
 
-def lint_scripts(root: Path, skill_dir: Path, report: Report) -> None:
+def lint_scripts(root: Path, skill_dir: Path, report: Report, shared: set[str] | None = None) -> None:
     scripts = sorted(p for p in (skill_dir / "scripts").glob("*.py"))
     if not scripts:
         return
-    if not list((skill_dir / "scripts" / "tests").glob("test_*.py")):
+    own = [p for p in scripts if p.stem not in (shared or set())]
+    if own and not list((skill_dir / "scripts" / "tests").glob("test_*.py")):
         report.error(rel(root, skill_dir / "scripts"), "scripts need tests in scripts/tests/test_*.py")
+    check_stdlib_only(root, scripts, report)
+
+
+def check_stdlib_only(root: Path, scripts: list[Path], report: Report) -> None:
     local = {p.stem for p in scripts}
     stdlib = set(sys.stdlib_module_names)
+    if not scripts:
+        return
     for script in scripts:
         try:
             tree = ast.parse(script.read_text(encoding="utf-8"))
@@ -466,6 +506,11 @@ def cmd_lint(root: Path, strict: bool = False) -> Report:
                 report.error(rel(root, sub), "folder has no SKILL.md")
     for name in built_skills(root):
         lint_skill(root, name, catalog, block, report)
+    shared_scripts = sorted((root / "shared" / "scripts").glob("*.py")) if (root / "shared" / "scripts").is_dir() else []
+    if shared_scripts:
+        check_stdlib_only(root, shared_scripts, report)
+        if not list((root / "shared" / "scripts" / "tests").glob("test_*.py")):
+            report.error("shared/scripts", "shared scripts need tests in shared/scripts/tests/test_*.py")
     if not cmd_marketplace(root, check=True):
         report.error(".claude-plugin/marketplace.json", "out of date (run `python tools/pmskills.py marketplace`)")
     lint_privacy(root, report)
