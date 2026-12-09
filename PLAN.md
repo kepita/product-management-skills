@@ -654,7 +654,7 @@ metadata:
 
 ## Workflow
 1. Collect changes with `scripts/collect_changes.py` (git with Conventional Commits,
-   or Jira/Linear CSV) into a grouped list.
+   or a Jira CSV export) into a grouped list.
 2. Classify: new, improved, fixed, deprecated, breaking, security. Drop internal-only items.
 3. Rewrite each item from "what we built" to "what you can now do".
 4. Write one version per audience with `assets/release-notes-template.md`.
