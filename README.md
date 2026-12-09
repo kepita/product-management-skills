@@ -46,3 +46,7 @@ Skills will also be packaged for upload to the Claude apps and for the Claude AP
 - `fixtures/`: a synthetic reference company used for tests
 - `templates/`: skill and skill-brief templates
 - `tools/`: linting and packaging
+
+## Licence
+
+Apache License 2.0. See [LICENSE](LICENSE).

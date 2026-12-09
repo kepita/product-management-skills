@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** draft, decisions D1, D4, D5 and D6 settled · **Date:** 9 December 2026
+**Status:** draft, decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -482,7 +482,7 @@ product-management-skills/
 ├── PLAN.md                    # this plan
 ├── CONTRIBUTING.md            # Phase 0
 ├── CHANGELOG.md               # written with the library's own release-notes skill
-├── LICENSE                    # Apache-2.0 recommended (D1)
+├── LICENSE                    # Apache-2.0 (D1)
 ├── .claude-plugin/
 │   └── marketplace.json       # the 9 packs, each listing its skills
 ├── skills/                    # one folder per skill (flat; 52 at v1.0)
@@ -543,7 +543,7 @@ All skills live in one flat `skills/` folder, and each pack lists its skills in 
 
 | Phase | Goal | Scope | Exit criteria | Effort* |
 |---|---|---|---|---|
-| **0 · Foundations** | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company, licence, CONTRIBUTING | A sample skill passes CI and installs from the marketplace | ~3 days |
+| **0 · Foundations** | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company, CONTRIBUTING (licence done) | A sample skill passes CI and installs from the marketplace | ~3 days |
 | **1 · Pilot** | Prove the template and the test loop on three different kinds of skill | `product-context` (interview → file), `prd` (document), `release-notes` (data + script + connectors). **3 skills** | Each beats the baseline on every case; trigger accuracy ≥ 90%; used on 2 real artifacts; template updated with lessons | ~8 days |
 | **2 · Golden path** | A thin end-to-end path from business case to post-launch review | business-case, discovery-plan, user-research, research-synthesis, user-stories, release-readiness, stakeholder-update, post-launch-review, red-team-review. **+9 → 12** | Golden-path chain test passes on the reference company; v0.1 released | ~14 days |
 | **3 · PO and PM depth** | Cover the full PO and PM week | stakeholder-alignment, market-analysis, goals-and-metrics, roadmap, prioritization, assumption-testing, feedback-triage, story-mapping, design-review, ai-feature-spec, backlog-management, sprint-ceremonies, delivery-planning, launch-plan, tracking-plan. **+15 → 27** | PO and PM role guides complete; sibling trigger clusters pass; full golden path passes | ~22 days |
@@ -597,7 +597,7 @@ The library is managed as a product.
 
 | # | Decision | Status |
 |---|---|---|
-| D1 | **Audience and licence** | **Decided:** public open source from the start. Used first by the maintainer, then by their team. Everything is written for a public audience: original templates, synthetic data, no company-specific content. Licence: Apache-2.0 recommended (to confirm in Phase 0). |
+| D1 | **Audience and licence** | **Decided:** public open source from the start. Used first by the maintainer, then by their team. Everything is written for a public audience: original templates, synthetic data, no company-specific content. Licence: **Apache-2.0** (patent grant, clear terms for outside contributions, easy for companies to approve). |
 | D2 | **Packaging** | Recommended: 9 non-overlapping domain packs plus role guides, rather than role packs (duplicates) or one big plugin (context cost). |
 | D3 | **Default delivery vocabulary** | Recommended: Scrum by default, since it matches the PO role, with Kanban, Shape Up and SAFe adapters. |
 | D4 | **First integrations** | **Decided:** Jira and Confluence. Skills read Jira issues and Confluence pages through a connector when one is available, and otherwise work from Jira CSV exports and pasted Confluence content. Outputs are Confluence-friendly. Other tools (Linear, Notion, analytics) come later, through community contributions. |
@@ -606,7 +606,7 @@ The library is managed as a product.
 
 **Next steps**
 
-1. Confirm the licence and settle D2–D3 (defaults apply unless changed).
+1. Settle D2–D3 (defaults apply unless changed).
 2. Phase 0: scaffold the repository (template, conventions, manifest, CI, reference company).
 3. Phase 1: build `product-context`, `prd` and `release-notes` with the skill-creator test loop.
 
