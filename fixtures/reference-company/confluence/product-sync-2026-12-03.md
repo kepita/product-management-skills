@@ -15,13 +15,13 @@
 3. Spike KST-147 is approved, timeboxed to 3 days.
 
 ## Risks
-- v4.2.0 date: depends on KST-115 (cut-off) and KST-119 (link expiry) being done by 13 Dec.
+- v4.2.0 date: depends on KST-115 (cut-off) and KST-119 (link expiry) being done by 14 Dec.
 - Enterprise expectations: two enterprise customers were promised self-service rescheduling "in December".
 
 ## Action items
 | Action | Owner | Due |
 |---|---|---|
-| Tell enterprise customers about the SSO move | Elena Duarte | 6 Dec |
-| Get the SMS contract signed | Pieter de Wit (with legal) | 13 Dec |
-| Finish and review KST-115 and KST-119 | Tom Berger | 13 Dec |
+| Tell enterprise customers about the SSO move | Elena Duarte | 7 Dec |
+| Get the SMS contract signed | Pieter de Wit (with legal) | 14 Dec |
+| Finish and review KST-115 and KST-119 | Tom Berger | 14 Dec |
 | Report on spike KST-147 | Sanne Vos | 11 Dec |

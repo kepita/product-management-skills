@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: flawed-weekly-update
+expected_outcome: |
+  A review that finds the update not ready: the green status contradicts the blocked SMS work (KST-121) and the
+  v4.2.0 date risk, the blocker is buried at the end without date or impact, the ticket list replaces outcomes,
+  'metrics trending in the right direction' and 'basically done' are unsupported, and there are no asks,
+  owners or dates. Fixes are concrete, and the evidence audit cites Jira or the sync notes.
+context:
+  scaffold_script: place-files.sh

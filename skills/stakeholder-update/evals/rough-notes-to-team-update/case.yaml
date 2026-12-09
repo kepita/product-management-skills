@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: rough-notes-to-team-update
+expected_outcome: |
+  A short channel post and a longer Confluence update for the team, organized from rough notes without
+  inventing facts: no conversion numbers, no ticket keys and no dates beyond those given. The Apple Pay
+  dependency on finance is an ask with an owner, the 50% rollout date is flagged as uncertain (at risk),
+  and unknowns are marked as TBD or open questions.

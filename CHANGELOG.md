@@ -5,6 +5,11 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- First skills, in the `pm-foundations` pack:
+  - `product-context`: creates and maintains `product-context.md` from Confluence, Jira and GitHub, then interviews for the gaps. Includes `context_check.py`, which flags missing sections, `[TBD]`s, stale metrics, ended goal periods and credentials.
+  - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.
+  - `red-team-review`: multi-perspective critique of product documents, with an evidence audit, a verdict and ranked fixes.
+  - Four test cases per skill, built on the reference company.
 - The plan for the library ([PLAN.md](PLAN.md)): 52 skills in 10 domains, a 21-skill first wave, packs, role guides, quality approach and roadmap.
 - Repository foundations (Phase 0):
   - skill catalog (`catalog.yaml`)

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: weekly-update-from-jira-confluence-github
+expected_outcome: |
+  A Confluence-ready stakeholder update for the smart rescheduling initiative covering Sprint 48
+  (25 Nov to 8 Dec 2026), built from the Jira export, git logs, pull requests and Confluence pages.
+  It opens with a headline, gives an honest status per workstream with evidence, reports the sprint
+  result and KR values with sources, surfaces the SMS blocker and the v4.2.0 date risk, lists the
+  decisions from the 3 Dec sync, and notes data inconsistencies such as KST-119 being merged but open.
+context:
+  scaffold_script: place-files.sh

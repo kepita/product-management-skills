@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: one-pager-before-leadership
+expected_outcome: |
+  A structured review of the one-pager for a leadership go/no-go: a verdict with three to five prioritized
+  fixes, an evidence audit of its claims, and findings from relevant perspectives (exec, finance, engineering,
+  legal or privacy, the customer). It notes that the page has no cost, effort or business value (no link to
+  revenue or retention), no plan for dispatcher trust or adoption, the SMS provider dependency, and missing
+  measurement detail. It quotes the lines it comments on and lists strengths briefly.
+context:
+  scaffold_script: place-files.sh

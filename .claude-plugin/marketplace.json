@@ -7,5 +7,17 @@
     "description": "Agent Skills for product people from Product Owner to CPO: business cases, discovery, specs, delivery, release notes, measurement and product leadership.",
     "version": "0.0.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "pm-foundations",
+      "description": "Product context, stakeholder updates, red-team reviews, alignment, workshops and lifecycle navigation",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/product-context",
+        "./skills/stakeholder-update",
+        "./skills/red-team-review"
+      ]
+    }
+  ]
 }

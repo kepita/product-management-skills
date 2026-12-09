@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: refresh-stale-summer-context
+expected_outcome: |
+  An updated product-context.md: the strategy and goals section points to Q4 2026 OKRs with the 1 Dec values,
+  the metrics table is updated where the OKR page gives new values (with source and date), recent decisions
+  (SSO to January 2027, shipping v4.2.0 without SMS) appear under constraints or goals, and a dated change-log
+  entry explains what changed and from which source. Sections without new evidence stay word for word, and
+  remaining stale items are flagged.
+context:
+  scaffold_script: place-files.sh

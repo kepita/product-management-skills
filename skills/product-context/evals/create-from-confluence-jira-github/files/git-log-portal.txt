@@ -1,0 +1,15 @@
+# kestrel-example/portal: git log v4.1.0..main --date=short --pretty='%h %ad %an %s'
+9c41e7a 2026-12-07 Julia Nowak docs: describe the reschedule flow in the README
+f2a90d3 2026-12-04 Julia Nowak Merge pull request #232 from kestrel-example/fix/KST-119-link-expiry
+7d1b2c8 2026-12-04 Julia Nowak fix(portal): extend reschedule link validity to 7 days (KST-119)
+e81f0a4 2026-12-04 Luca Moretti test(portal): add automated accessibility checks to the reschedule flow (KST-116)
+b3c6d19 2026-12-04 Julia Nowak Merge pull request #229 from kestrel-example/feature/KST-112-slot-picker
+5a7e2f1 2026-12-03 Ravi Kumar chore(deps): bump date-fns from 3.6.0 to 4.1.0
+c09d8b6 2026-12-02 Ravi Kumar Merge pull request #228 from kestrel-example/feature/KST-113-skill-region-filter
+41e2a77 2026-12-02 Ravi Kumar feat(portal): only offer slots matching technician skills and region (KST-113)
+8f3d5c0 2026-11-27 Julia Nowak fix(portal): show slots in the site's time zone (KST-118)
+d6a1e93 2026-11-26 Julia Nowak feat(portal): slot picker for self-service rescheduling (KST-112)
+a54c2b8 2026-11-20 Julia Nowak Merge pull request #225 from kestrel-example/feature/KST-117-admin-toggle
+0b7e6f2 2026-11-20 Julia Nowak feat(portal): admin setting to enable self-service rescheduling (KST-117)
+6e9a4d1 2026-11-20 Julia Nowak Merge pull request #224 from kestrel-example/feature/KST-111-reschedule-link
+3f8c1a5 2026-11-19 Julia Nowak feat(portal): add reschedule link to visit confirmation emails (KST-111)

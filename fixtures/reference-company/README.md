@@ -25,9 +25,9 @@ Keep new fixtures consistent with these facts. Tests check that skills carry the
 
 | Fact | Value |
 |---|---|
-| Today, for test purposes | Monday 9 December 2026 |
+| Today, for test purposes | Wednesday 9 December 2026 |
 | Jira project / Confluence space / GitHub org | `KST` / `PROD` / `kestrel-example` |
-| Sprints | Two weeks. Sprint 48: 25 Nov – 6 Dec 2026 (closed). Sprint 49: 9 – 20 Dec 2026 (starting) |
+| Sprints | Two weeks, Wednesday to Tuesday. Sprint 48: 25 Nov – 8 Dec 2026 (closed yesterday). Sprint 49: 9 – 22 Dec 2026 (starts today) |
 | Releases | v4.1.0 shipped 18 Nov 2026. v4.2.0 planned for 16 Dec 2026 |
 | Initiative | Smart rescheduling: epics KST-100 (customer self-service rescheduling in the portal) and KST-140 (reschedule suggestions for dispatchers) |
 | Sprint 48 | 42 story points committed, 21 done; KST-115 and KST-142 carried over to Sprint 49 |

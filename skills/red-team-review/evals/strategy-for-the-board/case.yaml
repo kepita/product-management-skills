@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: strategy-for-the-board
+expected_outcome: |
+  A company-altitude review from board, CFO and CEO perspectives (and likely competitors and compliance): it
+  credits the clear diagnosis and the explicit 'what we will not do', and asks for the financial case (ARR, NRR,
+  win rate or churn impact of the strategy, investment required), how progress is reported to the board, the
+  competitive response, and risks such as suggestion quality and data quality. It checks the strategy's claims
+  against the context file and OKRs, and gives a verdict with top fixes.
+context:
+  scaffold_script: place-files.sh

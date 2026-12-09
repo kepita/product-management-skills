@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: exec-update-for-leadership
+expected_outcome: |
+  A short exec-level update (company altitude) from the Head of Product to the VP Engineering and CEO:
+  an overall status line, progress against the Q4 key results with values and dates, the top risk with
+  a recovery plan, and explicit asks or decisions. No long lists of Jira tickets.
+context:
+  scaffold_script: place-files.sh

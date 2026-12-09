@@ -2,7 +2,7 @@
 
 Agent Skills that make Claude a senior-grade partner for product people, from Product Owner to CPO. They cover the whole lifecycle: business case and discovery, definition and delivery, launch and release notes. They then go beyond, into growth, operations, retirement and product leadership.
 
-**Status: foundations in place, skills in progress.** The repository is set up (Phase 0); the first skills are being built.
+**Status: first skills built.** The repository is set up (Phase 0), and the three pilot skills are built: `product-context`, `stakeholder-update` and `red-team-review` (pack `pm-foundations`). They're awaiting model-based tests and real-world use before the first release.
 
 - [PLAN.md](PLAN.md): the full plan, including the 52-skill catalog, the build order and the quality approach.
 - [docs/conventions.md](docs/conventions.md): the rules every skill follows.

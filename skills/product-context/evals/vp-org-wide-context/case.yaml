@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: vp-org-wide-context
+expected_outcome: |
+  A company- or product-line-level product context for a VP: a table of products (Dispatch, Field, Customer
+  Portal) with what is known about each, company-level strategy and North Star, both Q4 objectives, the org
+  as far as known (Head of Product, the Falcon team), and the user stated as VP Product. Teams, owners and
+  metrics not in the sources are [TBD], not invented, and the open questions for the VP are listed.
+context:
+  scaffold_script: place-files.sh

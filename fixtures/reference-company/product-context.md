@@ -58,7 +58,7 @@ updated: 2026-12-02
 
 ## 6. Ways of working
 
-- Scrum, two-week sprints starting on Mondays. Refinement on Wednesdays; sprint review and retro on the last Friday.
+- Scrum, two-week sprints from Wednesday to Tuesday. Refinement on Mondays; sprint review and retro on the last Tuesday.
 - Releases every four weeks, behind feature flags; enterprise customers get release notes one week ahead.
 - Definition of done: code reviewed, tests green, feature flag in place, help-center article drafted, release notes item written.
 

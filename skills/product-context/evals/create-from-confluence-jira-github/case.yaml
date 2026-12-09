@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: create-from-confluence-jira-github
+expected_outcome: |
+  A product-context.md with all ten standard sections, filled from the sources with citations: strategy
+  (resilient schedules, mid-market focus), the North Star by name, Q4 OKRs with the 1 Dec values, Jira KST,
+  Confluence PROD and the GitHub repositories, team and stakeholders from the meeting notes, and constraints
+  such as the SSO move. Facts the sources don't contain (ARR, segment shares, the North Star's current value)
+  are [TBD] rather than invented, and the open questions are listed.
+context:
+  scaffold_script: place-files.sh
