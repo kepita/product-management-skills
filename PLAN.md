@@ -286,7 +286,7 @@ Playbooks chain skills into end-to-end workflows. Each skill ends with hand-offs
    - **CI:** on each release tag, a GitHub Action runs `release-notes` and opens a pull request with the draft for human review.
    - **Reviewer agents:** exec, finance, engineering and customer reviewers as Claude Code subagents, complementing `red-team-review`.
 5. **Reach.**
-   - **Integrations:** Jira and Confluence first (D4). Later, through community contributions: other trackers (Linear, Azure DevOps), docs tools (Notion, Google Drive), Slack, Figma, Miro, GitHub, analytics (Amplitude, Mixpanel, PostHog) and support tools (Zendesk, Intercom).
+   - **Integrations:** Jira, Confluence and GitHub first (D4). Later, through community contributions: other trackers (Linear, Azure DevOps), docs tools (Notion, Google Drive), Slack, Figma, Miro, analytics (Amplitude, Mixpanel, PostHog) and support tools (Zendesk, Intercom).
    - **Open source:** the library is public, so contributors can add method adapters, integrations and new skills through the same skill brief and definition of done.
 
 **Dogfooding.** The library is run as a product, using its own skills. Skill briefs are written with `prd`, the changelog with `release-notes`, and quarterly reviews with `post-launch-review`.
@@ -600,7 +600,7 @@ The library is managed as a product.
 | D1 | **Audience and licence** | **Decided:** public open source from the start. Used first by the maintainer, then by their team. Everything is written for a public audience: original templates, synthetic data, no company-specific content. Licence: **Apache-2.0** (patent grant, clear terms for outside contributions, easy for companies to approve). |
 | D2 | **Packaging** | Recommended: 9 non-overlapping domain packs plus role guides, rather than role packs (duplicates) or one big plugin (context cost). |
 | D3 | **Default delivery vocabulary** | Recommended: Scrum by default, since it matches the PO role, with Kanban, Shape Up and SAFe adapters. |
-| D4 | **First integrations** | **Decided:** Jira and Confluence. Skills read Jira issues and Confluence pages through a connector when one is available, and otherwise work from Jira CSV exports and pasted Confluence content. Outputs are Confluence-friendly. Other tools (Linear, Notion, analytics) come later, through community contributions. |
+| D4 | **First integrations** | **Decided:** Jira, Confluence and GitHub. Skills read Jira issues and Confluence pages through a connector when one is available, and otherwise work from Jira CSV exports and pasted Confluence content. Outputs are Confluence-friendly. GitHub (pull requests, commits, tags, releases, issues, code) is read through the `gh` command-line tool or a GitHub connector, with pasted `git log` output as the fallback. It feeds `release-notes`, `release-readiness`, `delivery-planning`, `backlog-management` (Jira keys in branches and commits), `stakeholder-update`, `prd`, `product-context`, `tracking-plan`, `api-product`, `deprecation-and-sunset`, `feedback-triage`, `post-launch-review` and `product-ops`. Other tools (Linear, Notion, analytics) come later, through community contributions. |
 | D5 | **Languages** | **Decided:** English only. |
 | D6 | **Pilot users** | **Decided:** the maintainer pilots first; the team follows once the golden path (Phase 2) is out. |
 
