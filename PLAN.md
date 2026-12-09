@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** draft for review · **Date:** 9 December 2026
+**Status:** draft, decisions D1, D4, D5 and D6 settled · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -286,8 +286,8 @@ Playbooks chain skills into end-to-end workflows. Each skill ends with hand-offs
    - **CI:** on each release tag, a GitHub Action runs `release-notes` and opens a pull request with the draft for human review.
    - **Reviewer agents:** exec, finance, engineering and customer reviewers as Claude Code subagents, complementing `red-team-review`.
 5. **Reach.**
-   - **Integrations:** connectors for trackers (Jira, Linear, Azure DevOps), docs (Confluence, Notion, Google Drive), Slack, Figma, Miro, GitHub, analytics (Amplitude, Mixpanel, PostHog) and support tools (Zendesk, Intercom).
-   - **Languages:** customer-facing outputs can be localized, for example into Dutch, French or German.
+   - **Integrations:** Jira and Confluence first (D4). Later, through community contributions: other trackers (Linear, Azure DevOps), docs tools (Notion, Google Drive), Slack, Figma, Miro, GitHub, analytics (Amplitude, Mixpanel, PostHog) and support tools (Zendesk, Intercom).
+   - **Open source:** the library is public, so contributors can add method adapters, integrations and new skills through the same skill brief and definition of done.
 
 **Dogfooding.** The library is run as a product, using its own skills. Skill briefs are written with `prd`, the changelog with `release-notes`, and quarterly reviews with `post-launch-review`.
 
@@ -434,7 +434,7 @@ Playbooks are tested end to end on a **synthetic reference company**. Working na
 - product context
 - interview transcripts
 - support tickets
-- Jira and Linear exports
+- Jira exports and Confluence pages
 - git history
 - analytics extracts
 - financial assumptions
@@ -482,7 +482,7 @@ product-management-skills/
 ├── PLAN.md                    # this plan
 ├── CONTRIBUTING.md            # Phase 0
 ├── CHANGELOG.md               # written with the library's own release-notes skill
-├── LICENSE                    # decision D1
+├── LICENSE                    # Apache-2.0 recommended (D1)
 ├── .claude-plugin/
 │   └── marketplace.json       # the 9 packs, each listing its skills
 ├── skills/                    # one folder per skill (flat; 52 at v1.0)
@@ -595,18 +595,18 @@ The library is managed as a product.
 
 ## 14. Decisions needed
 
-| # | Decision | Recommendation |
+| # | Decision | Status |
 |---|---|---|
-| D1 | **Audience and licence:** just you, your team, or public? | Write everything as if public (original templates, synthetic data) and choose the licence before the first release. Apache-2.0 is the usual choice for skill libraries. |
-| D2 | **Packaging** | 9 non-overlapping domain packs plus role guides, rather than role packs (duplicates) or one big plugin (context cost). |
-| D3 | **Default delivery vocabulary** | Scrum by default, since it matches the PO role, with Kanban, Shape Up and SAFe adapters. |
-| D4 | **First integrations:** which tracker, docs tool and analytics tool do your teams use? | CSV and Markdown first, then Jira or Linear plus GitHub in Phase 1. |
-| D5 | **Languages** | English first. Customer-facing outputs (release notes, incident and deprecation notices) localizable from Phase 2, for example into Dutch or French. |
-| D6 | **Pilot users** | Three practitioners at different altitudes (a PO, a PM, a Head or VP) besides you. |
+| D1 | **Audience and licence** | **Decided:** public open source from the start. Used first by the maintainer, then by their team. Everything is written for a public audience: original templates, synthetic data, no company-specific content. Licence: Apache-2.0 recommended (to confirm in Phase 0). |
+| D2 | **Packaging** | Recommended: 9 non-overlapping domain packs plus role guides, rather than role packs (duplicates) or one big plugin (context cost). |
+| D3 | **Default delivery vocabulary** | Recommended: Scrum by default, since it matches the PO role, with Kanban, Shape Up and SAFe adapters. |
+| D4 | **First integrations** | **Decided:** Jira and Confluence. Skills read Jira issues and Confluence pages through a connector when one is available, and otherwise work from Jira CSV exports and pasted Confluence content. Outputs are Confluence-friendly. Other tools (Linear, Notion, analytics) come later, through community contributions. |
+| D5 | **Languages** | **Decided:** English only. |
+| D6 | **Pilot users** | **Decided:** the maintainer pilots first; the team follows once the golden path (Phase 2) is out. |
 
 **Next steps**
 
-1. Settle D1–D6.
+1. Confirm the licence and settle D2–D3 (defaults apply unless changed).
 2. Phase 0: scaffold the repository (template, conventions, manifest, CI, reference company).
 3. Phase 1: build `product-context`, `prd` and `release-notes` with the skill-creator test loop.
 
