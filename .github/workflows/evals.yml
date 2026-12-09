@@ -1,0 +1,55 @@
+name: Evals (billed)
+
+# Model-based tests cost money, so they run only on demand: for a changed skill
+# or a release candidate. Requires the ANTHROPIC_API_KEY repository secret.
+on:
+  workflow_dispatch:
+    inputs:
+      skill:
+        description: "Skill folder name, e.g. stakeholder-update"
+        required: true
+      threshold:
+        description: "Fail if any case scores below this (0 to 1)"
+        default: "0.8"
+      max_cost_usd:
+        description: "Hard spending cap for this run, in USD"
+        default: "5"
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Run the skill's eval cases with and without the skill
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SKILL: ${{ inputs.skill }}
+          THRESHOLD: ${{ inputs.threshold }}
+          MAX_COST: ${{ inputs.max_cost_usd }}
+        run: |
+          test -f "skills/$SKILL/SKILL.md" || { echo "No such skill: $SKILL"; exit 1; }
+          claude plugin eval "./skills/$SKILL" \
+            --trust-plugin --scaffold --no-publish \
+            --allow-tools Write,Edit,Bash \
+            --threshold "$THRESHOLD" \
+            --max-cost-usd "$MAX_COST" \
+            --report eval-report.html
+
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report-${{ inputs.skill }}
+          path: eval-report.html
+          if-no-files-found: ignore

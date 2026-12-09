@@ -1,0 +1,15 @@
+# Build output
+dist/
+
+# skill-creator workspaces and eval results
+*-workspace/
+evals/results/
+eval-report.html
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store

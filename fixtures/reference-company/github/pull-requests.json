@@ -1,0 +1,191 @@
+{
+  "_comment": "Fictional. Merged pull requests since v4.1.0, one list per repository, in the shape of: gh pr list --state merged --json number,title,author,mergedAt,headRefName,labels,url,body",
+  "kestrel-example/portal": [
+    {
+      "number": 232,
+      "title": "KST-119 Extend reschedule link validity to 7 days",
+      "author": {
+        "login": "julia-nowak-k"
+      },
+      "mergedAt": "2026-12-05T16:40:12Z",
+      "headRefName": "fix/KST-119-link-expiry",
+      "labels": [
+        {
+          "name": "bug"
+        },
+        {
+          "name": "beta-feedback"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/portal/pull/232",
+      "body": "Tokens created before 2025 used the old 1-hour TTL. Sets 7 days for all links. Needs a backfill for links already sent: follow-up in KST-119."
+    },
+    {
+      "number": 229,
+      "title": "KST-112 Slot picker for self-service rescheduling",
+      "author": {
+        "login": "julia-nowak-k"
+      },
+      "mergedAt": "2026-12-04T14:05:51Z",
+      "headRefName": "feature/KST-112-slot-picker",
+      "labels": [
+        {
+          "name": "feature"
+        },
+        {
+          "name": "smart-rescheduling"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/portal/pull/229",
+      "body": "Customers see slots for the next 14 days and confirm one. Behind the portal_self_reschedule flag. Includes the time-zone fix (KST-118)."
+    },
+    {
+      "number": 228,
+      "title": "KST-113 Filter slots by technician skills and region",
+      "author": {
+        "login": "ravi-kumar-k"
+      },
+      "mergedAt": "2026-12-02T16:58:30Z",
+      "headRefName": "feature/KST-113-skill-region-filter",
+      "labels": [
+        {
+          "name": "feature"
+        },
+        {
+          "name": "smart-rescheduling"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/portal/pull/228",
+      "body": ""
+    },
+    {
+      "number": 225,
+      "title": "KST-117 Admin setting for self-service rescheduling",
+      "author": {
+        "login": "julia-nowak-k"
+      },
+      "mergedAt": "2026-11-21T10:31:07Z",
+      "headRefName": "feature/KST-117-admin-toggle",
+      "labels": [
+        {
+          "name": "feature"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/portal/pull/225",
+      "body": "Off by default."
+    },
+    {
+      "number": 224,
+      "title": "KST-111 Reschedule link in confirmation emails",
+      "author": {
+        "login": "julia-nowak-k"
+      },
+      "mergedAt": "2026-11-20T14:02:44Z",
+      "headRefName": "feature/KST-111-reschedule-link",
+      "labels": [
+        {
+          "name": "feature"
+        },
+        {
+          "name": "smart-rescheduling"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/portal/pull/224",
+      "body": ""
+    }
+  ],
+  "kestrel-example/dispatch-web": [
+    {
+      "number": 487,
+      "title": "KST-142 Alternative-slot suggestions v1 (flagged)",
+      "author": {
+        "login": "sanne-vos-k"
+      },
+      "mergedAt": "2026-12-04T17:02:19Z",
+      "headRefName": "feature/KST-142-suggestions-v1",
+      "labels": [
+        {
+          "name": "feature"
+        },
+        {
+          "name": "smart-rescheduling"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/dispatch-web/pull/487",
+      "body": "Works for small schedules. p95 is 9 s with 200+ technicians, so the flag stays off for enterprise customers until the spike (KST-147) lands."
+    },
+    {
+      "number": 484,
+      "title": "KST-163 Export the day plan to CSV",
+      "author": {
+        "login": "ravi-kumar-k"
+      },
+      "mergedAt": "2026-12-01T14:15:40Z",
+      "headRefName": "feature/KST-163-csv-export",
+      "labels": [
+        {
+          "name": "feature"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/dispatch-web/pull/484",
+      "body": ""
+    },
+    {
+      "number": 481,
+      "title": "KST-160 Keep the map responsive with 300+ jobs",
+      "author": {
+        "login": "ben-okafor-k"
+      },
+      "mergedAt": "2026-11-27T17:40:05Z",
+      "headRefName": "fix/KST-160-map-freeze",
+      "labels": [
+        {
+          "name": "bug"
+        },
+        {
+          "name": "performance"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/dispatch-web/pull/481",
+      "body": "Clusters markers above 150 jobs."
+    },
+    {
+      "number": 479,
+      "title": "KST-114 Notify dispatchers when a customer reschedules",
+      "author": {
+        "login": "ben-okafor-k"
+      },
+      "mergedAt": "2026-11-25T13:18:22Z",
+      "headRefName": "feature/KST-114-dispatcher-notification",
+      "labels": [
+        {
+          "name": "feature"
+        },
+        {
+          "name": "smart-rescheduling"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/dispatch-web/pull/479",
+      "body": ""
+    },
+    {
+      "number": 476,
+      "title": "KST-141 Flag overrunning visits",
+      "author": {
+        "login": "ben-okafor-k"
+      },
+      "mergedAt": "2026-11-19T11:25:48Z",
+      "headRefName": "feature/KST-141-overrun-detection",
+      "labels": [
+        {
+          "name": "feature"
+        },
+        {
+          "name": "smart-rescheduling"
+        }
+      ],
+      "url": "https://github.com/kestrel-example/dispatch-web/pull/476",
+      "body": ""
+    }
+  ]
+}

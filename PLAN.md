@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** draft, decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phase 0 done; decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -481,24 +481,28 @@ Every skill is used on real work by someone at its target level, and rated 1–5
 product-management-skills/
 ├── README.md
 ├── PLAN.md                    # this plan
-├── CONTRIBUTING.md            # Phase 0
+├── CONTRIBUTING.md            # how to propose, build and test a skill
 ├── CHANGELOG.md               # written with the library's own release-notes skill
 ├── LICENSE                    # Apache-2.0 (D1)
+├── catalog.yaml               # skill catalog: packs, domains, levels, phases
 ├── .claude-plugin/
-│   └── marketplace.json       # the 9 packs, each listing its skills
+│   └── marketplace.json       # the packs, generated from catalog.yaml
+├── .github/workflows/
+│   ├── ci.yml                 # free checks on every push and pull request
+│   └── evals.yml              # billed model-based tests, on demand, with a cost cap
 ├── skills/                    # one folder per skill (flat; 52 at v1.0)
 ├── docs/
-│   ├── conventions.md         # altitude model, evidence rules, artifact contract, house style
-│   ├── roles/                 # po.md, pm.md, lead-pm.md, head.md, vp.md, cpo.md
-│   └── playbooks/             # idea-to-impact.md, sprint-loop.md, quarterly-planning.md, …
+│   ├── conventions.md         # naming, frontmatter, altitude, evidence, data sources, artifact contract, shared rules
+│   ├── roles/                 # po.md, pm.md, lead-pm.md, head.md, vp.md, cpo.md (to come)
+│   └── playbooks/             # idea-to-impact.md, … (to come)
 ├── fixtures/
-│   └── reference-company/     # synthetic company used by tests and demos
+│   └── reference-company/     # fictional company: product context, Jira export, Confluence pages, GitHub data
 ├── templates/
-│   ├── skill/                 # copy to start a new skill
+│   ├── skill/                 # copied by `pmskills.py new`
 │   └── skill-brief.md
 └── tools/
-    ├── lint_skills.py         # frontmatter, length, links, shared-rules sync
-    └── package_skills.sh      # builds uploadable skill files for the Claude apps
+    ├── pmskills.py            # new, sync, marketplace, lint, package
+    └── tests/
 ```
 
 All skills live in one flat `skills/` folder, and each pack lists its skills in `marketplace.json`. This keeps a single source of truth. The pattern passes `claude plugin validate --strict` (checked with Claude Code 2.1.340):
@@ -544,7 +548,7 @@ All skills live in one flat `skills/` folder, and each pack lists its skills in 
 
 | Phase | Goal | Scope | Exit criteria | Effort* |
 |---|---|---|---|---|
-| **0 · Foundations** | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company (with sample Jira, Confluence and GitHub data), CONTRIBUTING (licence done) | A sample skill passes CI and installs from the marketplace | ~3 days |
+| **0 · Foundations** ✅ done | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company (with sample Jira, Confluence and GitHub data), CONTRIBUTING (licence done) | A sample skill passes CI and installs from the marketplace | ~3 days |
 | **1 · Pilot: foundations** | Prove the template and the test loop on three different kinds of skill | `product-context` (interview → file), `stakeholder-update` (Jira, Confluence and GitHub data → document), `red-team-review` (critique). **3 skills** | Each beats the baseline on every case; trigger accuracy ≥ 90%; used on 2 real artifacts; template updated with lessons | ~8 days |
 | **2 · Strategy and investment** | Know where to play, how to measure success and whether it's worth it | product-strategy, goals-and-metrics, market-analysis, business-case (first script: NPV model). **+4 → 7** | Strategy → metrics → business case chain passes on the reference company | ~7 days |
 | **3 · Discovery** | The whole discovery toolkit | discovery-plan, user-research, research-synthesis, assumption-testing, feedback-triage, customer-models. **+6 → 13** | Discovery chain passes; research cluster (`research-synthesis` · `feedback-triage` · `customer-models`) triggers cleanly; no invented quotes in any sample | ~9 days |
@@ -609,7 +613,7 @@ The library is managed as a product.
 **Next steps**
 
 1. Settle D2–D3 (defaults apply unless changed).
-2. Phase 0: scaffold the repository (template, conventions, manifest, CI, reference company).
+2. ~~Phase 0: scaffold the repository~~ Done: see CONTRIBUTING.md and docs/conventions.md.
 3. Phase 1: build `product-context`, `stakeholder-update` and `red-team-review` with the skill-creator test loop.
 
 ---

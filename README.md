@@ -2,14 +2,11 @@
 
 Agent Skills that make Claude a senior-grade partner for product people, from Product Owner to CPO. They cover the whole lifecycle: business case and discovery, definition and delivery, launch and release notes. They then go beyond, into growth, operations, retirement and product leadership.
 
-**Status: planning.** [PLAN.md](PLAN.md) holds the full plan:
+**Status: foundations in place, skills in progress.** The repository is set up (Phase 0); the first skills are being built.
 
-- the 52-skill catalog
-- the altitude × lifecycle model
-- packs and role guides
-- the design standard
-- the quality approach
-- the roadmap
+- [PLAN.md](PLAN.md): the full plan, including the 52-skill catalog, the build order and the quality approach.
+- [docs/conventions.md](docs/conventions.md): the rules every skill follows.
+- [CONTRIBUTING.md](CONTRIBUTING.md): how to propose, build and test a skill.
 
 ## What's planned
 
@@ -39,13 +36,17 @@ In Claude Code, add the marketplace once, then install the packs your role needs
 
 Skills will also be packaged for upload to the Claude apps and for the Claude API.
 
-## Layout (planned)
+## Layout
 
-- `skills/`: one folder per skill
-- `docs/`: conventions, role guides, playbooks
-- `fixtures/`: a synthetic reference company used for tests
-- `templates/`: skill and skill-brief templates
-- `tools/`: linting and packaging
+| Path | Contents |
+|---|---|
+| `skills/` | One folder per skill |
+| `catalog.yaml` | The skill catalog: names, packs, domains, levels and build phases |
+| `.claude-plugin/marketplace.json` | The plugin packs, generated from the catalog |
+| `docs/` | Conventions; role guides and playbooks to come |
+| `fixtures/reference-company/` | A fictional company with Jira, Confluence and GitHub data, used for tests |
+| `templates/` | Skill and skill-brief templates |
+| `tools/` | The `pmskills.py` maintenance tool and its tests |
 
 ## Licence
 

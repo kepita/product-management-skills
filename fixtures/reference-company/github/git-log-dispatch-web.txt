@@ -1,0 +1,13 @@
+# kestrel-example/dispatch-web: git log v4.1.0..main --date=short --pretty='%h %ad %an %s'
+2c7f9e0 2026-12-04 Sanne Vos Merge pull request #487 from kestrel-example/feature/KST-142-suggestions-v1
+91ad4b3 2026-12-04 Sanne Vos feat(suggestions): first version of alternative-slot search, behind the suggestions flag (KST-142)
+7e30c5d 2026-12-03 Sanne Vos perf(suggestions): cache technician availability per region (KST-999)
+4b1f8a2 2026-12-01 Ravi Kumar Merge pull request #484 from kestrel-example/feature/KST-163-csv-export
+c6e2d70 2026-12-01 Ravi Kumar feat(dispatch): export the day plan to CSV (KST-163)
+1d9b3e6 2026-11-29 Ravi Kumar chore: upgrade Node.js to 22 (KST-162)
+a8e4f51 2026-11-27 Ben Okafor Merge pull request #481 from kestrel-example/fix/KST-160-map-freeze
+5f2c7b9 2026-11-27 Ben Okafor fix(dispatch): keep the map responsive with more than 300 jobs (KST-160)
+e3b9a06 2026-11-25 Ben Okafor Merge pull request #479 from kestrel-example/feature/KST-114-dispatcher-notification
+0c4d8e2 2026-11-25 Ben Okafor feat(dispatch): notify dispatchers when a customer reschedules (KST-114)
+b72a1f4 2026-11-19 Ben Okafor Merge pull request #476 from kestrel-example/feature/KST-141-overrun-detection
+6a5e0c3 2026-11-19 Ben Okafor feat(dispatch): flag overrunning visits from technician check-ins (KST-141)

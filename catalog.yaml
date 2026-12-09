@@ -1,0 +1,81 @@
+# Skill catalog: the machine-readable source of truth for skill names, packs,
+# domains, levels and build phases. PLAN.md section 4 describes each skill.
+# tools/pmskills.py reads this file to scaffold skills, check metadata and
+# generate .claude-plugin/marketplace.json. A skill counts as built once
+# skills/<name>/SKILL.md exists.
+
+version: "0.0.0"  # library version; bumped on each release
+
+packs:
+  pm-foundations:
+    description: Product context, stakeholder updates, red-team reviews, alignment, workshops and lifecycle navigation
+  pm-strategy:
+    description: Business cases, market analysis, goals and metrics, roadmaps, prioritization, product strategy and pricing
+  pm-discovery:
+    description: Discovery plans, user research, research synthesis, assumption tests, feedback triage and customer models
+  pm-build:
+    description: PRDs, user stories, story maps, design reviews, AI feature specs, backlog, sprint ceremonies and delivery planning
+  pm-launch:
+    description: Release notes, release readiness, launch plans, positioning and enablement kits
+  pm-grow:
+    description: Post-launch reviews, tracking plans, A/B tests, product analytics, growth and retention
+  pm-run:
+    description: Incident communication, deprecation and sunset, trust and compliance, API products and product ops
+  pm-leadership:
+    description: Portfolio allocation, annual planning, org design, product financials, board communication and due diligence
+  pm-people:
+    description: Hiring PMs, coaching and feedback, career ladders and career coaching
+
+skills:
+  product-context: {pack: pm-foundations, domain: foundations, levels: "po, pm, lead, head, vp, cpo", phase: "1"}
+  stakeholder-update: {pack: pm-foundations, domain: foundations, levels: "po, pm, lead, head, vp, cpo", phase: "1"}
+  red-team-review: {pack: pm-foundations, domain: foundations, levels: "po, pm, lead, head, vp, cpo", phase: "1"}
+  stakeholder-alignment: {pack: pm-foundations, domain: foundations, levels: "pm, lead, head, vp, cpo", phase: "later"}
+  workshop-facilitation: {pack: pm-foundations, domain: foundations, levels: "po, pm, lead, head, vp, cpo", phase: "later"}
+  pm-navigator: {pack: pm-foundations, domain: foundations, levels: "po, pm, lead, head, vp, cpo", phase: "later"}
+  business-case: {pack: pm-strategy, domain: strategy-and-investment, levels: "po, pm, lead, head, vp, cpo", phase: "2"}
+  market-analysis: {pack: pm-strategy, domain: strategy-and-investment, levels: "pm, lead, head, vp, cpo", phase: "2"}
+  goals-and-metrics: {pack: pm-strategy, domain: strategy-and-investment, levels: "pm, lead, head, vp, cpo", phase: "2"}
+  roadmap: {pack: pm-strategy, domain: strategy-and-investment, levels: "pm, lead, head, vp", phase: "later"}
+  prioritization: {pack: pm-strategy, domain: strategy-and-investment, levels: "po, pm, lead, head, vp, cpo", phase: "later"}
+  product-strategy: {pack: pm-strategy, domain: strategy-and-investment, levels: "lead, head, vp, cpo", phase: "2"}
+  pricing-and-packaging: {pack: pm-strategy, domain: strategy-and-investment, levels: "pm, lead, head, vp, cpo", phase: "later"}
+  discovery-plan: {pack: pm-discovery, domain: discovery, levels: "po, pm, lead", phase: "3"}
+  user-research: {pack: pm-discovery, domain: discovery, levels: "po, pm, lead", phase: "3"}
+  research-synthesis: {pack: pm-discovery, domain: discovery, levels: "po, pm, lead, head", phase: "3"}
+  assumption-testing: {pack: pm-discovery, domain: discovery, levels: "po, pm, lead", phase: "3"}
+  feedback-triage: {pack: pm-discovery, domain: discovery, levels: "po, pm, lead, head", phase: "3"}
+  customer-models: {pack: pm-discovery, domain: discovery, levels: "pm, lead, head", phase: "3"}
+  prd: {pack: pm-build, domain: definition, levels: "po, pm, lead", phase: "4"}
+  user-stories: {pack: pm-build, domain: definition, levels: "po, pm", phase: "4"}
+  story-mapping: {pack: pm-build, domain: definition, levels: "po, pm", phase: "4"}
+  design-review: {pack: pm-build, domain: definition, levels: "po, pm, lead", phase: "later"}
+  ai-feature-spec: {pack: pm-build, domain: definition, levels: "pm, lead, head", phase: "later"}
+  backlog-management: {pack: pm-build, domain: delivery, levels: "po, pm", phase: "later"}
+  sprint-ceremonies: {pack: pm-build, domain: delivery, levels: "po", phase: "later"}
+  delivery-planning: {pack: pm-build, domain: delivery, levels: "po, pm, lead, head", phase: "later"}
+  release-notes: {pack: pm-launch, domain: launch-and-release, levels: "po, pm, lead, head, vp, cpo", phase: "later"}
+  release-readiness: {pack: pm-launch, domain: launch-and-release, levels: "po, pm", phase: "later"}
+  launch-plan: {pack: pm-launch, domain: launch-and-release, levels: "pm, lead, head", phase: "later"}
+  positioning-and-messaging: {pack: pm-launch, domain: launch-and-release, levels: "pm, lead, head, vp", phase: "later"}
+  enablement-kit: {pack: pm-launch, domain: launch-and-release, levels: "pm, lead", phase: "later"}
+  post-launch-review: {pack: pm-grow, domain: measure-learn-grow, levels: "po, pm, lead, head, vp, cpo", phase: "5"}
+  tracking-plan: {pack: pm-grow, domain: measure-learn-grow, levels: "po, pm", phase: "5"}
+  ab-test: {pack: pm-grow, domain: measure-learn-grow, levels: "pm, lead, head", phase: "5"}
+  product-analytics: {pack: pm-grow, domain: measure-learn-grow, levels: "pm, lead, head", phase: "5"}
+  growth-and-retention: {pack: pm-grow, domain: measure-learn-grow, levels: "pm, lead, head, vp", phase: "5"}
+  incident-comms: {pack: pm-run, domain: run-evolve-retire, levels: "pm, lead, head, vp", phase: "later"}
+  deprecation-and-sunset: {pack: pm-run, domain: run-evolve-retire, levels: "pm, lead, head, vp", phase: "later"}
+  trust-and-compliance: {pack: pm-run, domain: run-evolve-retire, levels: "pm, lead, head, vp, cpo", phase: "later"}
+  api-product: {pack: pm-run, domain: run-evolve-retire, levels: "pm, lead, head", phase: "later"}
+  product-ops: {pack: pm-run, domain: run-evolve-retire, levels: "head, vp", phase: "later"}
+  portfolio-allocation: {pack: pm-leadership, domain: product-leadership, levels: "head, vp, cpo", phase: "later"}
+  annual-planning: {pack: pm-leadership, domain: product-leadership, levels: "head, vp, cpo", phase: "later"}
+  product-org-design: {pack: pm-leadership, domain: product-leadership, levels: "head, vp, cpo", phase: "later"}
+  product-financials: {pack: pm-leadership, domain: product-leadership, levels: "head, vp, cpo", phase: "later"}
+  board-and-exec-comms: {pack: pm-leadership, domain: product-leadership, levels: "vp, cpo", phase: "later"}
+  product-due-diligence: {pack: pm-leadership, domain: product-leadership, levels: "vp, cpo", phase: "later"}
+  hiring-pms: {pack: pm-people, domain: people-and-careers, levels: "lead, head, vp, cpo", phase: "later"}
+  coaching-and-feedback: {pack: pm-people, domain: people-and-careers, levels: "lead, head, vp, cpo", phase: "later"}
+  career-ladder: {pack: pm-people, domain: people-and-careers, levels: "head, vp, cpo", phase: "later"}
+  career-coach: {pack: pm-people, domain: people-and-careers, levels: "po, pm, lead, head, vp, cpo", phase: "later"}

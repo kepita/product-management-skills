@@ -1,0 +1,48 @@
+name: CI
+
+# Free checks on every push and pull request. Billed model-based evals live in evals.yml.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python tools
+        run: pip install pyyaml pytest
+
+      - name: Lint skills, catalog, marketplace and fixtures
+        run: python tools/pmskills.py lint --strict
+
+      - name: Test the tooling and skill scripts
+        run: |
+          targets="tools"
+          for d in skills/*/scripts/tests; do [ -d "$d" ] && targets="$targets $d"; done
+          python -m pytest -q $targets
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Validate marketplace and skills with Claude Code
+        run: |
+          if ls skills/*/SKILL.md >/dev/null 2>&1; then
+            claude plugin validate . --strict
+            claude plugin validate ./skills --strict
+          else
+            # No skills yet: an empty marketplace is only a warning.
+            claude plugin validate .
+          fi

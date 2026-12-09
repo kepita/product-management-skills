@@ -1,0 +1,51 @@
+# Reference company: Kestrel (fictional)
+
+**Everything in this folder is invented.** Kestrel, its people, customers, numbers, repositories and documents don't exist. Email addresses use the reserved `example` domains. Use this data for tests, demos and examples instead of real company or customer data.
+
+## The company in one paragraph
+
+Kestrel is an EU-based B2B SaaS company (about 180 people) that sells field-service scheduling software to maintenance companies: HVAC, elevators, facility services. Dispatchers plan jobs in **Kestrel Dispatch** (web), technicians work from **Kestrel Field** (mobile), and the maintenance companies' own customers book and follow visits in the **Customer Portal**. The current focus is **smart rescheduling**: making schedules recover quickly when a job overruns or a technician is unavailable.
+
+## Files
+
+| File | What it is | Used by (planned) |
+|---|---|---|
+| [`product-context.md`](product-context.md) | A complete product context file, as the `product-context` skill produces it | Every skill |
+| [`jira/KST-issues.csv`](jira/KST-issues.csv) | Jira CSV export of project KST, sprints 47–49 | stakeholder-update, user-stories, story-mapping, post-launch-review |
+| [`confluence/`](confluence/) | Confluence pages exported as Markdown: strategy, OKRs, initiative one-pager, meeting notes | stakeholder-update, product-strategy, goals-and-metrics, prd, red-team-review |
+| [`github/git-log-portal.txt`](github/git-log-portal.txt), [`github/git-log-dispatch-web.txt`](github/git-log-dispatch-web.txt) | `git log` of the `portal` and `dispatch-web` repositories since release v4.1.0 | stakeholder-update, release-notes (later) |
+| [`github/pull-requests.json`](github/pull-requests.json) | Merged pull requests since v4.1.0, one list per repository, as `gh pr list --json` returns them | stakeholder-update, post-launch-review |
+| [`github/releases.json`](github/releases.json) | The v4.1.0 GitHub release, as `gh release view --json` returns it | release-notes (later) |
+
+Later phases add interview transcripts and support tickets (discovery), and analytics extracts (measure, learn and grow).
+
+## Canonical facts
+
+Keep new fixtures consistent with these facts. Tests check that skills carry them through correctly.
+
+| Fact | Value |
+|---|---|
+| Today, for test purposes | Monday 9 December 2026 |
+| Jira project / Confluence space / GitHub org | `KST` / `PROD` / `kestrel-example` |
+| Sprints | Two weeks. Sprint 48: 25 Nov – 6 Dec 2026 (closed). Sprint 49: 9 – 20 Dec 2026 (starting) |
+| Releases | v4.1.0 shipped 18 Nov 2026. v4.2.0 planned for 16 Dec 2026 |
+| Initiative | Smart rescheduling: epics KST-100 (customer self-service rescheduling in the portal) and KST-140 (reschedule suggestions for dispatchers) |
+| Sprint 48 | 42 story points committed, 21 done; KST-115 and KST-142 carried over to Sprint 49 |
+| Blocker | KST-121 (SMS notifications) is blocked: the SMS provider contract isn't signed |
+| Decision | 3 Dec 2026 product sync: enterprise SSO (epic KST-250) moves to January 2027 |
+| North Star | First-visit-on-schedule rate: 81.4% (Nov 2026), target 85% by end of Q2 2027 |
+| Q4 2026 OKR key results | KR1 dispatcher minutes per reschedule: 11.0 → 4.0 (now 7.5). KR2 share of reschedules self-served: 0% → 30% (now 12%, beta with 3 customers). KR3 no-show rate: 6.1% → 4.5% (now 5.6%) |
+| People | Mira Jansen (Product Manager, scheduling), Tom Berger (Product Owner), Sanne Vos (engineering lead), Luca Moretti (product designer), Elena Duarte (Head of Product), Pieter de Wit (Head of Customer Success), Noor Haddad (VP Engineering) |
+
+## Deliberate inconsistencies
+
+Real data disagrees with itself. These mismatches are intentional; skills are expected to notice and report them, not paper over them.
+
+| Mismatch | Where |
+|---|---|
+| The link-expiry fix (KST-119) is merged in GitHub (portal PR #232), but the Jira issue is still "In Progress" | `github/`, `jira/` |
+| A commit references KST-999, which doesn't exist in Jira | `github/git-log-dispatch-web.txt` |
+| KST-164 ("CSV export of the day plan") duplicates KST-163, which is already done | `jira/` |
+| The time-zone fix (KST-118) went straight to `main` without a pull request | `github/` |
+| Two enterprise customers were promised self-service rescheduling "in December", but SMS confirmations are blocked | `product-context.md`, `confluence/product-sync-2026-12-03.md` |
+

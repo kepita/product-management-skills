@@ -1,0 +1,11 @@
+{
+  "name": "product-management-skills",
+  "owner": {
+    "name": "kepita"
+  },
+  "metadata": {
+    "description": "Agent Skills for product people from Product Owner to CPO: business cases, discovery, specs, delivery, release notes, measurement and product leadership.",
+    "version": "0.0.0"
+  },
+  "plugins": []
+}
