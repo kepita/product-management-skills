@@ -18,11 +18,11 @@
 - **9 installable packs** (Claude Code plugins), plus **role guides** that tell each level what to install and learn first.
 - **Chained by design.** Skills share a product-context file and an artifact convention, so one skill's output is the next one's input: business case → PRD → stories → release notes → post-launch review.
 
-**Sequence.** Pilot 3 skills to prove the template and the test loop. Then ship a thin "golden path" from business case to post-launch review (12 skills in total), deepen PO and PM craft, add leadership, and go beyond.
+**Sequence.** Set up the repository, then build a **first wave of 21 skills** in lifecycle order: foundations (the 3-skill pilot), strategy and investment (4), discovery (6), definition (3), and measure, learn and grow (5). The other 31 skills form a backlog, prioritized after the first wave.
 
 **Quality bar.** A skill ships only when three things are true. Its tests show it beats Claude without the skill. Its trigger tests show it doesn't collide with sibling skills. And a practitioner at the target level has used it on real work.
 
-**Lean option.** If 52 skills is more than you need, the 12-skill golden path (Phases 1–2) covers most of a PO's and PM's week. Everything after it is optional depth.
+**Lean option.** The first wave is the lean version: 21 skills from context and strategy through discovery and specs to measurement. The backlog is optional depth.
 
 ---
 
@@ -90,76 +90,76 @@ Titles vary between companies. In many European organizations "Product Owner" is
 
 ## 4. Skill catalog
 
-52 skills in 10 domains, in lifecycle order, with cross-cutting domains first and last. **Phase** is the build order (section 11). *script* means the skill ships a tested helper script.
+52 skills in 10 domains, in lifecycle order, with cross-cutting domains first and last. **Phase** is the build order (section 11); **Later** means the backlog after the first wave. *script* means the skill ships a tested helper script.
 
 ### A. Foundations — used at every level
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
 | `product-context` | A short interview that creates and maintains `product-context.md`: product, customers and segments, strategy, metrics, team and roles, delivery method, tools, glossary, constraints. Every other skill reads it first. | All | 1 |
-| `stakeholder-update` | Weekly and monthly updates, steering-committee notes and exec summaries built from tickets, notes and metrics. Answer first, status with reasons, decisions and asks; tuned per audience. | All | 2 |
-| `red-team-review` | A structured critique of any product document from chosen perspectives (exec, finance, engineering, design, sales, support, legal, customer): weak evidence, missing options, risks and the top fixes. | All | 2 |
-| `stakeholder-alignment` | Stakeholder map (influence × interest), RACI and DACI, influence and communication plan, decision records (one-way vs two-way doors), escalation notes. | PM → CPO | 3 |
-| `workshop-facilitation` | Agendas and facilitation scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and strategy offsites; ready for remote sessions and whiteboards. | All | 4 |
-| `pm-navigator` | Diagnoses where an initiative stands in the lifecycle, which artifacts are missing, the next three steps and which skills to use. Ideal for new POs. | All | 5 |
+| `stakeholder-update` | Weekly and monthly updates, steering-committee notes and exec summaries built from tickets, notes and metrics. Answer first, status with reasons, decisions and asks; tuned per audience. | All | 1 |
+| `red-team-review` | A structured critique of any product document from chosen perspectives (exec, finance, engineering, design, sales, support, legal, customer): weak evidence, missing options, risks and the top fixes. | All | 1 |
+| `stakeholder-alignment` | Stakeholder map (influence × interest), RACI and DACI, influence and communication plan, decision records (one-way vs two-way doors), escalation notes. | PM → CPO | Later |
+| `workshop-facilitation` | Agendas and facilitation scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and strategy offsites; ready for remote sessions and whiteboards. | All | Later |
+| `pm-navigator` | Diagnoses where an initiative stands in the lifecycle, which artifacts are missing, the next three steps and which skills to use. Ideal for new POs. | All | Later |
 
 ### B. Strategy and investment
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
 | `business-case` | A living case. v0: hypothesis one-pager to fund discovery. v1: evidence-based case with options (including do-nothing and build, buy or partner), costs, benefits, NPV, payback, scenarios, sensitivity and risks. v2: benefits-realization tracker. *script* | All | 2 |
-| `market-analysis` | Market sizing (TAM, SAM, SOM; top-down and bottom-up), competitor teardowns, positioning maps and trend scans. Every figure is sourced or flagged as an estimate. | PM → CPO | 3 |
-| `goals-and-metrics` | North Star and input metrics, metric trees, guardrails, precise metric definitions (formula, source, owner), OKRs and OKR critique. | PM → CPO | 3 |
-| `roadmap` | Outcome-based Now / Next / Later roadmaps, theme roadmaps, versions for each audience (team, exec, sales-safe, customer-facing) and roadmap-change communication. | PM → VP | 3 |
-| `prioritization` | Ranked lists using RICE, ICE, WSJF, cost of delay, Kano or opportunity scoring; trade-off memos; respectful "not now" messages. *script* | All | 3 |
-| `product-strategy` | Vision statement and narrative; strategy kernel (diagnosis → guiding policy → coherent actions); where to play and how to win; one-pager or narrative memo; critique of an existing strategy. | Lead → CPO | 4 |
-| `pricing-and-packaging` | Value metric, good-better-best packaging, willingness-to-pay research (Van Westendorp, Gabor-Granger), price-change rollout and grandfathering, monetization experiments. *script* | PM → CPO | 5 |
+| `market-analysis` | Market sizing (TAM, SAM, SOM; top-down and bottom-up), competitor teardowns, positioning maps and trend scans. Every figure is sourced or flagged as an estimate. | PM → CPO | 2 |
+| `goals-and-metrics` | North Star and input metrics, metric trees, guardrails, precise metric definitions (formula, source, owner), OKRs and OKR critique. | PM → CPO | 2 |
+| `roadmap` | Outcome-based Now / Next / Later roadmaps, theme roadmaps, versions for each audience (team, exec, sales-safe, customer-facing) and roadmap-change communication. | PM → VP | Later |
+| `prioritization` | Ranked lists using RICE, ICE, WSJF, cost of delay, Kano or opportunity scoring; trade-off memos; respectful "not now" messages. *script* | All | Later |
+| `product-strategy` | Vision statement and narrative; strategy kernel (diagnosis → guiding policy → coherent actions); where to play and how to win; one-pager or narrative memo; critique of an existing strategy. | Lead → CPO | 2 |
+| `pricing-and-packaging` | Value metric, good-better-best packaging, willingness-to-pay research (Van Westendorp, Gabor-Granger), price-change rollout and grandfathering, monetization experiments. *script* | PM → CPO | Later |
 
 ### C. Discovery
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `discovery-plan` | Discovery brief: target outcome, opportunity solution tree, riskiest assumptions across value, usability, feasibility and viability, methods, timebox and decision criteria. | PO → Lead | 2 |
-| `user-research` | Recruiting screeners and outreach messages, interview guides (Mom Test, JTBD switch interviews), usability-test scripts, surveys, consent and note templates. | PO → Lead | 2 |
-| `research-synthesis` | Evidence-backed insights from transcripts, notes, tickets and survey answers: coded observations with source IDs, themes, frequency × severity, quotes, confidence and implications. Pseudonymizes participants. *script* | PO → Head | 2 |
+| `discovery-plan` | Discovery brief: target outcome, opportunity solution tree, riskiest assumptions across value, usability, feasibility and viability, methods, timebox and decision criteria. | PO → Lead | 3 |
+| `user-research` | Recruiting screeners and outreach messages, interview guides (Mom Test, JTBD switch interviews), usability-test scripts, surveys, consent and note templates. | PO → Lead | 3 |
+| `research-synthesis` | Evidence-backed insights from transcripts, notes, tickets and survey answers: coded observations with source IDs, themes, frequency × severity, quotes, confidence and implications. Pseudonymizes participants. *script* | PO → Head | 3 |
 | `assumption-testing` | Assumption maps (importance × evidence) and test cards (fake door, concierge, Wizard of Oz, prototype, smoke test), each with hypothesis, metric, threshold and kill criteria; learning cards. | PO → Lead | 3 |
 | `feedback-triage` | A deduplicated, tagged and quantified feedback inventory from support, sales, reviews and NPS comments, linked to opportunities, with close-the-loop replies to customers. *script* | PO → Head | 3 |
-| `customer-models` | JTBD job statements and job maps, evidence-based personas (assumptions flagged), segments and ideal customer profile, journey maps and service blueprints. | PM → Head | 5 |
+| `customer-models` | JTBD job statements and job maps, evidence-based personas (assumptions flagged), segments and ideal customer profile, journey maps and service blueprints. | PM → Head | 3 |
 
 ### D. Definition
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `prd` | A spec at the right fidelity (one-pager, full PRD, Shape Up pitch or PR/FAQ) with goals and non-goals, success metrics, scope, requirements, edge cases, non-functional checklist, rollout and open questions. Also critiques existing specs. | PO → Lead | 1 |
-| `user-stories` | INVEST stories with Given/When/Then acceptance criteria, splitting patterns (SPIDR), definition-of-ready checks and import-ready CSV for Jira, Linear or Azure DevOps. | PO → PM | 2 |
-| `story-mapping` | User story maps (backbone, walking skeleton), release slices and MVP definition, ready for a whiteboard or CSV. | PO → PM | 3 |
-| `design-review` | Structured critique of flows, wireframes and prototypes against goals, usability heuristics, accessibility (WCAG 2.2) and content clarity, with prioritized issues. | PO → Lead | 3 |
-| `ai-feature-spec` | Specs for AI features: task and quality bar, evaluation set, failure modes and guardrails, human-in-the-loop design, latency and cost budgets, monitoring, risk-tier triage. | PM → Head | 3 |
+| `prd` | A spec at the right fidelity (one-pager, full PRD, Shape Up pitch or PR/FAQ) with goals and non-goals, success metrics, scope, requirements, edge cases, non-functional checklist, rollout and open questions. Also critiques existing specs. | PO → Lead | 4 |
+| `user-stories` | INVEST stories with Given/When/Then acceptance criteria, splitting patterns (SPIDR), definition-of-ready checks and import-ready CSV for Jira, Linear or Azure DevOps. | PO → PM | 4 |
+| `story-mapping` | User story maps (backbone, walking skeleton), release slices and MVP definition, ready for a whiteboard or CSV. | PO → PM | 4 |
+| `design-review` | Structured critique of flows, wireframes and prototypes against goals, usability heuristics, accessibility (WCAG 2.2) and content clarity, with prioritized issues. | PO → Lead | Later |
+| `ai-feature-spec` | Specs for AI features: task and quality bar, evaluation set, failure modes and guardrails, human-in-the-loop design, latency and cost budgets, monitoring, risk-tier triage. | PM → Head | Later |
 
 ### E. Delivery
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `backlog-management` | Backlog structure (themes → epics → stories), ordering rationale, refinement agendas and a health audit of tracker exports (stale, oversized, duplicate, missing criteria). *script* | PO → PM | 3 |
-| `sprint-ceremonies` | The PO's side of sprint planning (sprint goal), refinement, review and demo scripts, and retro formats, with Scrum, Kanban and Shape Up adapters. | PO | 3 |
-| `delivery-planning` | Release plans, dependency maps, probabilistic forecasts from throughput history (Monte Carlo), RAID logs, scope-versus-date options and PI-planning support. *script* | PO → Head | 3 |
+| `backlog-management` | Backlog structure (themes → epics → stories), ordering rationale, refinement agendas and a health audit of tracker exports (stale, oversized, duplicate, missing criteria). *script* | PO → PM | Later |
+| `sprint-ceremonies` | The PO's side of sprint planning (sprint goal), refinement, review and demo scripts, and retro formats, with Scrum, Kanban and Shape Up adapters. | PO | Later |
+| `delivery-planning` | Release plans, dependency maps, probabilistic forecasts from throughput history (Monte Carlo), RAID logs, scope-versus-date options and PI-planning support. *script* | PO → Head | Later |
 
 ### F. Launch and release
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `release-notes` | Notes for each audience (customers, admins, developers as an API changelog, internal sales and support) from tickets, pull requests and commits. Follows Keep a Changelog and SemVer; breaking changes come with migration steps; in-app, email and blog variants. *script* | All | 1 |
-| `release-readiness` | Go/no-go checklist, acceptance and UAT plan, bug triage (severity × priority), known issues, rollout strategy (flags, canary, percentage rollout, beta), rollback plan, monitoring and support readiness. | PO → PM | 2 |
-| `launch-plan` | Launch tier (T1–T3), go-to-market plan, cross-functional checklist and RACI, timeline, launch-day runbook and launch metrics. | PM → Head | 3 |
-| `positioning-and-messaging` | Positioning (alternatives → unique attributes → value → best-fit customers → category), messaging house, value propositions per persona, naming options. | PM → VP | 5 |
-| `enablement-kit` | Sales battlecards, FAQ and objection handling, demo scripts, help-center articles, support macros and training outlines. | PM → Lead | 5 |
+| `release-notes` | Notes for each audience (customers, admins, developers as an API changelog, internal sales and support) from tickets, pull requests and commits. Follows Keep a Changelog and SemVer; breaking changes come with migration steps; in-app, email and blog variants. *script* | All | Later |
+| `release-readiness` | Go/no-go checklist, acceptance and UAT plan, bug triage (severity × priority), known issues, rollout strategy (flags, canary, percentage rollout, beta), rollback plan, monitoring and support readiness. | PO → PM | Later |
+| `launch-plan` | Launch tier (T1–T3), go-to-market plan, cross-functional checklist and RACI, timeline, launch-day runbook and launch metrics. | PM → Head | Later |
+| `positioning-and-messaging` | Positioning (alternatives → unique attributes → value → best-fit customers → category), messaging house, value propositions per persona, naming options. | PM → VP | Later |
+| `enablement-kit` | Sales battlecards, FAQ and objection handling, demo scripts, help-center articles, support macros and training outlines. | PM → Lead | Later |
 
 ### G. Measure, learn and grow
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `post-launch-review` | A 30/60/90-day review against the success metrics and the business case (benefits realization), what was learned, and an iterate, scale or kill recommendation. | All | 2 |
-| `tracking-plan` | Event taxonomy and tracking plan (events, properties, naming rules), instrumentation QA checklist and dashboard spec, written before release. *script* | PO → PM | 3 |
+| `post-launch-review` | A 30/60/90-day review against the success metrics and the business case (benefits realization), what was learned, and an iterate, scale or kill recommendation. | All | 5 |
+| `tracking-plan` | Event taxonomy and tracking plan (events, properties, naming rules), instrumentation QA checklist and dashboard spec, written before release. *script* | PO → PM | 5 |
 | `ab-test` | Experiment designs (hypothesis, primary and guardrail metrics, minimum detectable effect, sample size, duration) and readouts (sample-ratio check, significance, decision memo). *script* | PM → Head | 5 |
 | `product-analytics` | Analysis plans and SQL for funnels, cohorts and retention, segmentation and feature adoption; CSV analysis; interpretation with caveats. *script* | PM → Head | 5 |
 | `growth-and-retention` | Activation and onboarding diagnostics, retention-curve analysis, growth loops, churn drivers and save plays, product-led growth motions. | PM → VP | 5 |
@@ -168,31 +168,31 @@ Titles vary between companies. In many European organizations "Product Owner" is
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `incident-comms` | Customer-facing incident messages for each stage (investigating → resolved) on status page, email and in-app; exec briefings; product follow-ups from post-mortems. | PM → VP | 5 |
-| `deprecation-and-sunset` | Sunset decision memo (usage, revenue, cost, strategic fit), customer impact by segment, migration paths, communication timeline (T-90/60/30), contract and data-retention checks, staged shutdown plan. | PM → VP | 5 |
-| `trust-and-compliance` | EU-first compliance-by-design triage (GDPR and DPIA triggers, European Accessibility Act and WCAG, AI Act risk tiers, Cyber Resilience Act, NIS2, DSA), turned into requirements and questions for legal. Sources are dated; not legal advice. | PM → CPO | 5 |
-| `api-product` | API and platform product specs: developer journeys, developer-experience standards, versioning and deprecation policy, SLAs and SLOs, docs and changelog conventions. | PM → Head | 5 |
-| `product-ops` | The product team's operating rhythm: rituals calendar, template library, tracker hygiene rules, documentation standards and a weekly insights digest from connected tools. | Head → VP | 5 |
+| `incident-comms` | Customer-facing incident messages for each stage (investigating → resolved) on status page, email and in-app; exec briefings; product follow-ups from post-mortems. | PM → VP | Later |
+| `deprecation-and-sunset` | Sunset decision memo (usage, revenue, cost, strategic fit), customer impact by segment, migration paths, communication timeline (T-90/60/30), contract and data-retention checks, staged shutdown plan. | PM → VP | Later |
+| `trust-and-compliance` | EU-first compliance-by-design triage (GDPR and DPIA triggers, European Accessibility Act and WCAG, AI Act risk tiers, Cyber Resilience Act, NIS2, DSA), turned into requirements and questions for legal. Sources are dated; not legal advice. | PM → CPO | Later |
+| `api-product` | API and platform product specs: developer journeys, developer-experience standards, versioning and deprecation policy, SLAs and SLOs, docs and changelog conventions. | PM → Head | Later |
+| `product-ops` | The product team's operating rhythm: rituals calendar, template library, tracker hygiene rules, documentation standards and a weekly insights digest from connected tools. | Head → VP | Later |
 
 ### I. Product leadership
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `portfolio-allocation` | Investment mix (core, adjacent, transformational; run, tech debt, growth, new bets), portfolio review packs, scale, pivot or kill recommendations, betting-table decisions. | Head → CPO | 4 |
-| `annual-planning` | Planning calendar and process, templates, top-down and bottom-up reconciliation, capacity and dependency resolution, planning narrative. | Head → CPO | 4 |
-| `product-org-design` | Team boundaries (stream-aligned, platform, enabling), trio composition, ratios and spans, operating model and decision rights, maturity assessment, reorg plan and communication. | Head → CPO | 4 |
-| `product-financials` | Product P&L view, budget and headcount plans, unit economics (CAC, LTV, payback, gross margin), an R&D capitalization primer for finance conversations, ROI tracking across bets. *script* | Head → CPO | 4 |
-| `board-and-exec-comms` | The product section of board decks, narrative memos, quarterly business reviews, investor updates and preparation for tough questions. | VP → CPO | 4 |
-| `product-due-diligence` | Product and technology due diligence for acquisitions, investments and partnerships: checklist, red flags, report and a first-100-days integration plan. | VP → CPO | 5 |
+| `portfolio-allocation` | Investment mix (core, adjacent, transformational; run, tech debt, growth, new bets), portfolio review packs, scale, pivot or kill recommendations, betting-table decisions. | Head → CPO | Later |
+| `annual-planning` | Planning calendar and process, templates, top-down and bottom-up reconciliation, capacity and dependency resolution, planning narrative. | Head → CPO | Later |
+| `product-org-design` | Team boundaries (stream-aligned, platform, enabling), trio composition, ratios and spans, operating model and decision rights, maturity assessment, reorg plan and communication. | Head → CPO | Later |
+| `product-financials` | Product P&L view, budget and headcount plans, unit economics (CAC, LTV, payback, gross margin), an R&D capitalization primer for finance conversations, ROI tracking across bets. *script* | Head → CPO | Later |
+| `board-and-exec-comms` | The product section of board decks, narrative memos, quarterly business reviews, investor updates and preparation for tough questions. | VP → CPO | Later |
+| `product-due-diligence` | Product and technology due diligence for acquisitions, investments and partnerships: checklist, red flags, report and a first-100-days integration plan. | VP → CPO | Later |
 
 ### J. People and careers
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `hiring-pms` | Scorecards and job descriptions by level, interview loops, case exercises with rubrics, debrief facilitation and 30/60/90-day onboarding plans. | Lead → CPO | 4 |
-| `coaching-and-feedback` | 1:1 agendas, SBI feedback, coaching on artifacts (reviewing a PM's PRD with them), performance-review drafts and development plans. | Lead → CPO | 4 |
-| `career-ladder` | A PM career framework from PO to CPO: competencies × levels, observable behaviors, leveling guide, promotion-packet template and calibration guide. | Head → CPO | 4 |
-| `career-coach` | For the individual: self-assessment against the ladder, growth plan to the next level, promotion case, interview preparation (PM → Head → VP → CPO) and a first-90-days plan for a new role. | All | 4 |
+| `hiring-pms` | Scorecards and job descriptions by level, interview loops, case exercises with rubrics, debrief facilitation and 30/60/90-day onboarding plans. | Lead → CPO | Later |
+| `coaching-and-feedback` | 1:1 agendas, SBI feedback, coaching on artifacts (reviewing a PM's PRD with them), performance-review drafts and development plans. | Lead → CPO | Later |
+| `career-ladder` | A PM career framework from PO to CPO: competencies × levels, observable behaviors, leveling guide, promotion-packet template and calibration guide. | Head → CPO | Later |
+| `career-coach` | For the individual: self-assessment against the ladder, growth plan to the next level, promotion case, interview preparation (PM → Head → VP → CPO) and a first-90-days plan for a new role. | All | Later |
 
 ### Sibling boundaries
 
@@ -247,18 +247,19 @@ Leaders who coach PMs on craft can add discovery and build. Each role guide (`do
 
 Playbooks chain skills into end-to-end workflows. Each skill ends with hand-offs to the next one, and saves its artifact where the next skill will look (section 8.4).
 
-**P1 — Idea to impact (the golden path).** For a PM working with a PO. Steps in **bold** ship in Phase 2; the rest arrive in Phase 3.
+**P1 — Idea to impact (the golden path).** For a PM working with a PO. Steps in **bold** are in the first wave (Phases 1–5); the rest come from the backlog. Until the delivery and release skills exist, the chain goes from stories straight to tracking and the post-launch review.
 
 1. **`product-context`**: once per product.
-2. **`business-case` v0**: a hypothesis one-pager to fund discovery.
-3. **`discovery-plan`**: outcome, opportunity solution tree, riskiest assumptions.
-4. **`user-research`** → **`research-synthesis`**: gather and synthesize evidence.
-5. `assumption-testing`: de-risk the riskiest assumptions.
-6. **`business-case` v1**: an evidence-based go/no-go.
-7. **`prd`** → `story-mapping` → **`user-stories`**: shape and slice the solution.
-8. `delivery-planning` + `tracking-plan`: plan the build and the measurement.
-9. **`release-readiness`** → `launch-plan` → **`release-notes`**: ship and tell people.
-10. **`post-launch-review`** + **`business-case` v2**: did the benefits materialize? Iterate, scale or kill.
+2. **`product-strategy`** + **`goals-and-metrics`**: where the initiative fits, and how success is measured.
+3. **`business-case` v0**: a hypothesis one-pager to fund discovery, sized with **`market-analysis`**.
+4. **`discovery-plan`**: outcome, opportunity solution tree, riskiest assumptions.
+5. **`user-research`** → **`research-synthesis`**, fed by **`feedback-triage`** and summarized in **`customer-models`**: gather and synthesize evidence.
+6. **`assumption-testing`**: de-risk the riskiest assumptions.
+7. **`business-case` v1**: an evidence-based go/no-go.
+8. **`prd`** → **`story-mapping`** → **`user-stories`**: shape and slice the solution.
+9. `delivery-planning` + **`tracking-plan`**: plan the build and the measurement.
+10. `release-readiness` → `launch-plan` → `release-notes`: ship and tell people.
+11. **`post-launch-review`** + **`business-case` v2**, with **`product-analytics`**, **`ab-test`** and **`growth-and-retention`**: did the benefits materialize? Iterate, scale or kill.
 
 `stakeholder-update` and `red-team-review` run alongside every step.
 
@@ -543,20 +544,21 @@ All skills live in one flat `skills/` folder, and each pack lists its skills in 
 
 | Phase | Goal | Scope | Exit criteria | Effort* |
 |---|---|---|---|---|
-| **0 · Foundations** | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company, CONTRIBUTING (licence done) | A sample skill passes CI and installs from the marketplace | ~3 days |
-| **1 · Pilot** | Prove the template and the test loop on three different kinds of skill | `product-context` (interview → file), `prd` (document), `release-notes` (data + script + connectors). **3 skills** | Each beats the baseline on every case; trigger accuracy ≥ 90%; used on 2 real artifacts; template updated with lessons | ~8 days |
-| **2 · Golden path** | A thin end-to-end path from business case to post-launch review | business-case, discovery-plan, user-research, research-synthesis, user-stories, release-readiness, stakeholder-update, post-launch-review, red-team-review. **+9 → 12** | Golden-path chain test passes on the reference company; v0.1 released | ~14 days |
-| **3 · PO and PM depth** | Cover the full PO and PM week | stakeholder-alignment, market-analysis, goals-and-metrics, roadmap, prioritization, assumption-testing, feedback-triage, story-mapping, design-review, ai-feature-spec, backlog-management, sprint-ceremonies, delivery-planning, launch-plan, tracking-plan. **+15 → 27** | PO and PM role guides complete; sibling trigger clusters pass; full golden path passes | ~22 days |
-| **4 · Leadership** | Head of Product, VP and CPO work | product-strategy, portfolio-allocation, annual-planning, product-org-design, product-financials, board-and-exec-comms, hiring-pms, coaching-and-feedback, career-ladder, career-coach, workshop-facilitation. **+11 → 38** | Leadership role guides; planning and strategy playbooks pass; reviewed by a Head-level (or higher) practitioner | ~17 days |
-| **5 · Beyond** | Growth, monetization, operations, retirement, compliance, AI and M&A, plus automations | pm-navigator, customer-models, pricing-and-packaging, positioning-and-messaging, enablement-kit, ab-test, product-analytics, growth-and-retention, incident-comms, deprecation-and-sunset, trust-and-compliance, api-product, product-ops, product-due-diligence. **+14 → 52**. Also scheduled routines, CI release notes and reviewer agents | v1.0 released; all playbooks pass; quarterly maintenance running | ~21 days |
+| **0 · Foundations** | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company (with sample Jira, Confluence and GitHub data), CONTRIBUTING (licence done) | A sample skill passes CI and installs from the marketplace | ~3 days |
+| **1 · Pilot: foundations** | Prove the template and the test loop on three different kinds of skill | `product-context` (interview → file), `stakeholder-update` (Jira, Confluence and GitHub data → document), `red-team-review` (critique). **3 skills** | Each beats the baseline on every case; trigger accuracy ≥ 90%; used on 2 real artifacts; template updated with lessons | ~8 days |
+| **2 · Strategy and investment** | Know where to play, how to measure success and whether it's worth it | product-strategy, goals-and-metrics, market-analysis, business-case (first script: NPV model). **+4 → 7** | Strategy → metrics → business case chain passes on the reference company | ~7 days |
+| **3 · Discovery** | The whole discovery toolkit | discovery-plan, user-research, research-synthesis, assumption-testing, feedback-triage, customer-models. **+6 → 13** | Discovery chain passes; research cluster (`research-synthesis` · `feedback-triage` · `customer-models`) triggers cleanly; no invented quotes in any sample | ~9 days |
+| **4 · Definition** | From evidence to build-ready work in Jira | prd, story-mapping, user-stories. **+3 → 16** | Stories import into Jira; spec cluster triggers cleanly; PRD reads current behavior from GitHub | ~5 days |
+| **5 · Measure, learn and grow** | Know whether it worked and how to grow it | post-launch-review, tracking-plan, ab-test, product-analytics, growth-and-retention. **+5 → 21** | Full first-wave chain (context → strategy → discovery → spec → measurement) passes; metrics cluster triggers cleanly; v0.1 released | ~9 days |
+| **Later · Backlog** | Prioritized after the first wave | 31 skills: delivery and release (release-notes, release-readiness, delivery-planning, backlog-management, sprint-ceremonies, launch-plan), the rest of strategy and foundations, design and AI specs, run and retire, leadership, people | Reprioritized with the first-wave learnings | ~45 days |
 
-\*Indicative focused effort, with Claude drafting and a human reviewing; about 85 days in total. Recalibrate after the pilot.
+\*Indicative focused effort, with Claude drafting and a human reviewing: about 41 days for the first wave. Recalibrate after the pilot.
 
 **Why this order**
 
-- **The pilot** exercises the three kinds of skill in the library (interview-to-file, writing-heavy and data-to-document), so the template is proven before it's copied 50 times.
-- **The golden path** comes next because it delivers the user's own span, from business case to release notes and on to the post-launch review, as early as possible.
-- **Depth, leadership and frontier skills** follow, in order of how often they'll be used.
+- **The pilot** exercises three different kinds of skill (an interview that writes a file, a document built from Jira, Confluence and GitHub data, and a critique), so the template is proven before it's copied.
+- **Lifecycle order after that** (strategy, discovery, definition, measurement) means each phase can use the artifacts of the one before, so chains are testable as they grow.
+- **The backlog** waits until the first wave shows what works; delivery and release skills are the natural next candidates.
 
 ---
 
@@ -572,7 +574,7 @@ The library is managed as a product.
 | Time to first usable draft | PRD, business case or release notes in under 30 minutes, review included | Self-timed during the pilot |
 | Factual integrity (guardrail) | No invented facts in reviewed samples | Graders plus practitioner review |
 | Context cost (guardrail) | About 600 characters of description per skill | `claude plugin details` per pack |
-| Coverage | Golden path at team level by Phase 2; every cell of the map by v1.0 | Lifecycle × altitude map (3.2) |
+| Coverage | Foundations, strategy, discovery, definition and measurement at team and product-line level by Phase 5; every cell of the map by v1.0 | Lifecycle × altitude map (3.2) |
 
 ---
 
@@ -588,7 +590,7 @@ The library is managed as a product.
 | Stale content (regulation, tools, norms) | `last-reviewed` dates; dated sources; quarterly review |
 | Confidential data | Synthetic fixtures only; pseudonymization by default; scripts run locally |
 | Copyright in frameworks and templates | Original templates; credit method authors; no text copied from books |
-| Scope creep | Phase exit criteria; the 12-skill lean option |
+| Scope creep | Phase exit criteria; a 21-skill first wave, with the rest as an optional backlog |
 | Eval spend | Free static checks on every commit; billed evals only for changed skills and release candidates, with cost caps |
 
 ---
@@ -602,13 +604,13 @@ The library is managed as a product.
 | D3 | **Default delivery vocabulary** | Recommended: Scrum by default, since it matches the PO role, with Kanban, Shape Up and SAFe adapters. |
 | D4 | **First integrations** | **Decided:** Jira, Confluence and GitHub. Skills read Jira issues and Confluence pages through a connector when one is available, and otherwise work from Jira CSV exports and pasted Confluence content. Outputs are Confluence-friendly. GitHub (pull requests, commits, tags, releases, issues, code) is read through the `gh` command-line tool or a GitHub connector, with pasted `git log` output as the fallback. It feeds `release-notes`, `release-readiness`, `delivery-planning`, `backlog-management` (Jira keys in branches and commits), `stakeholder-update`, `prd`, `product-context`, `tracking-plan`, `api-product`, `deprecation-and-sunset`, `feedback-triage`, `post-launch-review` and `product-ops`. Other tools (Linear, Notion, analytics) come later, through community contributions. |
 | D5 | **Languages** | **Decided:** English only. |
-| D6 | **Pilot users** | **Decided:** the maintainer pilots first; the team follows once the golden path (Phase 2) is out. |
+| D6 | **Pilot users** | **Decided:** the maintainer pilots first; the team follows after the pilot, as each phase is released. |
 
 **Next steps**
 
 1. Settle D2–D3 (defaults apply unless changed).
 2. Phase 0: scaffold the repository (template, conventions, manifest, CI, reference company).
-3. Phase 1: build `product-context`, `prd` and `release-notes` with the skill-creator test loop.
+3. Phase 1: build `product-context`, `stakeholder-update` and `red-team-review` with the skill-creator test loop.
 
 ---
 
