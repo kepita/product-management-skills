@@ -57,4 +57,5 @@ python -m pytest -q tools shared/scripts/tests
 ## Continuous integration
 
 - **[CI](.github/workflows/ci.yml)** runs on every push and pull request: lint, tests and Claude Code validation. It's free.
+- **Running evals locally:** `claude plugin eval` sandboxes the shell tools it grants, so install `bubblewrap` and `socat` first (on Debian or Ubuntu: `apt install bubblewrap socat`). Record each round in [docs/eval-results.md](docs/eval-results.md).
 - **[Evals](.github/workflows/evals.yml)** run the model-based tests for one skill, on demand only, because they're billed. They need an `ANTHROPIC_API_KEY` repository secret, and have a spending cap and a score threshold.

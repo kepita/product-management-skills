@@ -53,8 +53,10 @@ Read [references/audiences.md](references/audiences.md) when you're unsure what 
    - **Code merged but Jira not done:** either Jira is stale (say so and suggest updating the issue) or the work is partial (e.g. behind a feature flag). Read the pull request to tell which.
    - **Keys not in the Jira data:** mention them under data notes; don't guess what they are.
    - **Changes without a key:** usually chores; mention them only if they matter to the reader.
-4. **Decide the status of each workstream** with [references/status-rubric.md](references/status-rubric.md): on track, at risk or off track, always with the reason and the evidence. Status follows the rubric, not the mood; a blocker on the critical path to a committed date makes it at risk at least.
-5. **Write the headline first:** at most three sentences, with the overall status, the most important change and the main ask. It goes directly under the title, before the status line, tables or anything else, because many readers stop after it. If you can't write it in three sentences, you don't understand the update yet; go back to the facts.
+4. **Decide the status of each workstream** with [references/status-rubric.md](references/status-rubric.md): on track, at risk or off track, always with the reason and the evidence. Status follows the rubric, not the mood; a blocker on the critical path to a committed date makes it at risk at least. When a blocker or dependency drives the status, name it **in that row** with its owner and date ("SMS blocked on provider contract, KST-121; Pieter, 14 Dec"), because many readers only skim the table.
+5. **Write the headline first:** at most three sentences, with the overall status, the most important change and the main ask. It goes directly under the title, before the status line, tables or anything else, because many readers stop after it. The ask counts toward the three sentences. Name what was delivered as well as what's at risk; a headline that only lists problems hides progress readers need to hear. If you can't write it in three sentences, you don't understand the update yet; go back to the facts.
+
+   > Example (another product): **At risk.** Card payments went live for 10% of shoppers this sprint, but the 50% rollout on 13 March depends on the Apple Pay merchant ID from finance. **Ask:** Sam, can finance send it by Friday?
 6. **Fill the template** for the audience: [assets/update-template.md](assets/update-template.md) for team and stakeholder updates, [assets/exec-update-template.md](assets/exec-update-template.md) for leadership and execs. Write outcomes, not activity ("customers can now pick a new slot", not "worked on slot picker"). Link Jira keys and Confluence pages as evidence.
 7. **Run the quality bar** below, fix what fails, and list open questions or `[TBD]`s at the end.
 8. **Offer the next step:**
@@ -63,7 +65,7 @@ Read [references/audiences.md](references/audiences.md) when you're unsure what 
 
 ## Output
 
-Markdown that pastes cleanly into Confluence or an email. Include the period, the date the data was read, and the sources used. For a chat channel, also give a version of five lines at most. For a slide, hand off to the slides skill.
+Markdown that pastes cleanly into Confluence or an email. Deliver the update itself first, starting with its title; put any notes for the author (checks before sending, data issues) after it, never before. Include the period, the date the data was read, and the sources used. For a chat channel, also give a version of five lines at most. For a slide, hand off to the slides skill.
 
 ## Quality bar
 
@@ -73,7 +75,7 @@ Markdown that pastes cleanly into Confluence or an email. Include the period, th
 - Risks name an owner, a date and what happens if it isn't resolved. Asks name who must do what by when.
 - Decisions made since the last update are listed, with where they were made.
 - Bad news is visible, not buried: blockers and slipped dates appear above the fold.
-- Length fits the altitude. **Exec updates:** the main part is the status line plus at most five one-line bullets (about 120 words); anything more goes into the appendix, even if it's good. No ticket lists for execs.
+- Length fits the altitude. **Exec updates:** the main part is the status line plus at most five one-line bullets (about 120 words); anything more goes into the appendix, even if it's good. Use at most two Jira keys in the main part, as evidence; no ticket lists for execs.
 - Reconciliation issues that change the picture are mentioned (e.g. "fix merged, Jira not yet updated").
 
 ## Anti-patterns
