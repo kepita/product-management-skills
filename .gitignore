@@ -2,8 +2,8 @@
 dist/
 
 # skill-creator workspaces and eval results
-*-workspace/
-evals/results/
+**/*-workspace/
+**/evals/results/
 eval-report.html
 
 # Python
