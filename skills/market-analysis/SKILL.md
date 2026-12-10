@@ -53,10 +53,10 @@ Give decision-makers a clear, defensible picture of the market: how big the oppo
    - Add a top-down figure (`--top-down-total`, `--top-down-share`) when one exists, and **explain any gap** between the two. A large gap often means one is "potential at our price" and the other "current spend"; both can be right.
 3. **Map the competition** with [references/competitor-teardown.md](references/competitor-teardown.md):
    - Cover the direct competitors, the adjacent ones, and the status quo (spreadsheets, in-house tools, doing nothing). The status quo is often the biggest competitor.
-   - For each, give target customers, strengths, weaknesses, price, recent moves and evidence.
+   - For each, give target customers, strengths, weaknesses, price, recent moves and evidence. Include every named competitor's **recent moves with their dates** whenever the inputs have them, even when the question is about wins and losses: they tell readers whether the picture is about to change.
 4. **Analyze wins and losses** if there's CRM data. Count losses by competitor and by reason, and win rate by segment, with a short script or spreadsheet; give exact counts, not impressions. Separate what the data shows from what sales believes.
 5. **Scan trends** that could change the picture (regulation, technology, buyer behavior, competitor moves), each with a source and a date.
-6. **Write the analysis** with [assets/market-analysis-template.md](assets/market-analysis-template.md). Lead with the answer and the "so what" for the strategy or decision. Put the method, sources and assumptions where readers can check them. [references/sources.md](references/sources.md) covers evidence standards.
+6. **Write the analysis** with [assets/market-analysis-template.md](assets/market-analysis-template.md). Lead with the answer and the "so what" for the strategy or decision. For execs (company altitude), the main view is the answer plus about 350 words; put evidence tables, method and research plans in an appendix after a clear break. Execs read the top and stop. Put the method, sources and assumptions where readers can check them. [references/sources.md](references/sources.md) covers evidence standards.
 7. **Run the quality bar.** Offer hand-offs to `product-strategy` or `business-case`.
 
 ## Output
@@ -73,6 +73,7 @@ Markdown that pastes into Confluence (`market-analysis.md` when saving, with the
 - Win/loss findings use exact counts from the data.
 - Facts not in the inputs (or unverifiable) are `[TBD]` or listed as research to do, never invented.
 - Nothing is inflated to impress: the number is the honest estimate, with its range.
+- **Exec views** (company altitude): the main view is the answer plus about 350 words; evidence tables and method go in an appendix.
 
 ## Anti-patterns
 

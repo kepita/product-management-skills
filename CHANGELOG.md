@@ -16,7 +16,7 @@ All notable changes to this library are documented here. The format follows [Kee
   - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.
   - `red-team-review`: multi-perspective critique of product documents, with an evidence audit, a verdict and ranked fixes.
   - Four test cases per skill, built on the reference company.
-- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82% (first round).
+- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%.
 - The plan for the library ([PLAN.md](PLAN.md)): 52 skills in 10 domains, a 21-skill first wave, packs, role guides, quality approach and roadmap.
 - Repository foundations (Phase 0):
   - skill catalog (`catalog.yaml`)

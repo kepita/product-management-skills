@@ -81,7 +81,7 @@ Run the document through the bad-strategy checklist and the kernel:
 - **Actions:** they follow from the choices and reinforce each other; investment shifts are named.
 - **Altitude:** the strategy ladders up to the company strategy (or, at company altitude, covers the portfolio).
 - **Measurement:** progress is measurable through named metrics; assumptions and change-course signals are stated.
-- **Evidence:** nothing is invented, with no made-up market statistics, quotes or competitor facts; gaps are `[TBD]`.
+- **Evidence:** nothing is invented, with no made-up market statistics, quotes or competitor facts; gaps are `[TBD]`. Numbers you calculate from the inputs (sums, rounded products) are labeled as calculations, with the inputs they come from.
 - **Length:** a reader can explain it in two minutes after reading.
 
 ## Anti-patterns

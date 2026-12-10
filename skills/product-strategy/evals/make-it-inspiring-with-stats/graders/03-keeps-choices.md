@@ -1,6 +1,8 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: all-hands-strategy.md
 weight: 1
 ---
 
