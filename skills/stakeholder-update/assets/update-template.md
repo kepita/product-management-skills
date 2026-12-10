@@ -1,9 +1,8 @@
 # [Initiative or team]: update, [date]
 
-**Period:** [dates] · **Status:** [On track / At risk / Off track] · **Data read:** [date, sources]
+**[On track / At risk / Off track].** [At most three sentences in total: the overall status, the most important change, the main ask.]
 
-## Headline
-[Two or three sentences: overall status, the most important change, the main ask.]
+*Period: [dates] · Data read: [date, sources]*
 
 ## Status
 | Workstream | Status | Why | Evidence |

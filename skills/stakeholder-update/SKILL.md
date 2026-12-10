@@ -54,7 +54,7 @@ Read [references/audiences.md](references/audiences.md) when you're unsure what 
    - **Keys not in the Jira data:** mention them under data notes; don't guess what they are.
    - **Changes without a key:** usually chores; mention them only if they matter to the reader.
 4. **Decide the status of each workstream** with [references/status-rubric.md](references/status-rubric.md): on track, at risk or off track, always with the reason and the evidence. Status follows the rubric, not the mood; a blocker on the critical path to a committed date makes it at risk at least.
-5. **Write the headline first:** two or three sentences with the overall status, the most important change and the main ask. If you can't write it, you don't understand the update yet; go back to the facts.
+5. **Write the headline first:** at most three sentences, with the overall status, the most important change and the main ask. It goes directly under the title, before the status line, tables or anything else, because many readers stop after it. If you can't write it in three sentences, you don't understand the update yet; go back to the facts.
 6. **Fill the template** for the audience: [assets/update-template.md](assets/update-template.md) for team and stakeholder updates, [assets/exec-update-template.md](assets/exec-update-template.md) for leadership and execs. Write outcomes, not activity ("customers can now pick a new slot", not "worked on slot picker"). Link Jira keys and Confluence pages as evidence.
 7. **Run the quality bar** below, fix what fails, and list open questions or `[TBD]`s at the end.
 8. **Offer the next step:**
@@ -67,13 +67,13 @@ Markdown that pastes cleanly into Confluence or an email. Include the period, th
 
 ## Quality bar
 
-- The headline states the overall status, the key change and the ask, without the reader having to read on.
+- The headline is the first thing under the title, at most three sentences, and states the overall status, the key change and the ask, without the reader having to read on.
 - Every status has a reason, and every reason has evidence: a Jira key, a pull request, a Confluence page or a metric with its source and date.
 - Numbers come from the inputs or the script; nothing is estimated silently. Unknowns are `[TBD]`.
 - Risks name an owner, a date and what happens if it isn't resolved. Asks name who must do what by when.
 - Decisions made since the last update are listed, with where they were made.
 - Bad news is visible, not buried: blockers and slipped dates appear above the fold.
-- Length fits the altitude; no ticket lists for execs.
+- Length fits the altitude. **Exec updates:** the main part is the status line plus at most five one-line bullets (about 120 words); anything more goes into the appendix, even if it's good. No ticket lists for execs.
 - Reconciliation issues that change the picture are mentioned (e.g. "fix merged, Jira not yet updated").
 
 ## Anti-patterns
