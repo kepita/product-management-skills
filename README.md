@@ -2,7 +2,7 @@
 
 Agent Skills that make Claude a senior-grade partner for product people, from Product Owner to CPO. They cover the whole lifecycle: business case and discovery, definition and delivery, launch and release notes. They then go beyond, into growth, operations, retirement and product leadership.
 
-**Status: first skills built.** The repository is set up (Phase 0), and the three pilot skills are built: `product-context`, `stakeholder-update` and `red-team-review` (pack `pm-foundations`). They're awaiting model-based tests and real-world use before the first release.
+**Status: first pack available.** The `pm-foundations` pack, with `product-context`, `stakeholder-update` and `red-team-review`, is installable now (see [Install](#install)). Each skill beats Claude without it in model tests ([results](docs/eval-results.md)); feedback from real use is welcome.
 
 - [PLAN.md](PLAN.md): the full plan, including the 52-skill catalog, the build order and the quality approach.
 - [docs/conventions.md](docs/conventions.md): the rules every skill follows.
@@ -25,16 +25,67 @@ Agent Skills that make Claude a senior-grade partner for product people, from Pr
 
 Every skill adapts to the level it serves: team (PO, PM), product line (Lead PM, Head of Product) or company (VP, CPO).
 
-## How it will install
+## Install
 
-In Claude Code, add the marketplace once, then install the packs your role needs:
+The first pack, `pm-foundations`, is available now. It contains three skills:
+- `product-context`
+- `stakeholder-update`
+- `red-team-review`
+
+More packs follow as their skills are built (see [PLAN.md](PLAN.md)).
+
+### Claude Code (terminal, desktop app or VS Code extension)
+
+Add the marketplace once, then install the pack:
 
 ```
 /plugin marketplace add kepita/product-management-skills
-/plugin install pm-launch@product-management-skills
+/plugin install pm-foundations@product-management-skills
 ```
 
-Skills will also be packaged for upload to the Claude apps and for the Claude API.
+In the VS Code extension you can also type `/plugins` to open **Manage plugins**. A pack installed in one of these is available in the others.
+
+To get new skills later:
+
+```
+/plugin marketplace update product-management-skills
+/plugin update pm-foundations@product-management-skills
+```
+
+To offer the pack to everyone working in a project, add this to the project's `.claude/settings.json`:
+
+```json
+{
+  "extraKnownMarketplaces": {
+    "product-management-skills": {
+      "source": { "source": "github", "repo": "kepita/product-management-skills" }
+    }
+  },
+  "enabledPlugins": { "pm-foundations@product-management-skills": true }
+}
+```
+
+### Claude apps (claude.ai, desktop, mobile)
+
+Build the uploadable files with `python tools/pmskills.py package` (they're written to `dist/`). Then upload each `.skill` file where you manage skills in Claude's settings. Code execution must be on, because some skills run small helper scripts.
+
+### Other agents
+
+The skills use the open Agent Skills format (`SKILL.md`). To try them with another agent, such as GitHub Copilot in VS Code, copy or unzip the skill folders into a folder it reads skills from, e.g. `~/.copilot/skills/`. They're tested with Claude only.
+
+### Connecting Jira, Confluence and GitHub
+
+Without setup, the skills work from Jira CSV exports, pasted Confluence pages and `git log` output.
+
+To let them read the tools directly (read-only):
+
+1. Set three environment variables:
+   - `ATLASSIAN_SITE`
+   - `ATLASSIAN_EMAIL`
+   - `ATLASSIAN_API_TOKEN` (create it at id.atlassian.com under Security → API tokens)
+2. Sign in to GitHub with `gh auth login`.
+
+Never put tokens in the chat or in a repository. Details are in [docs/conventions.md](docs/conventions.md), section 6.
 
 ## Layout
 
