@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: portfolio-2027-bets
+expected_outcome: |
+  A company-altitude comparison in portfolio-case.md: a table of the three bets with comparable measures
+  (cost, benefit range or NPV, payback, confidence, strategic fit, risk), at the 12% discount rate. SSO is tied
+  to enterprise renewals (34% of ARR) and the renewal objective; suggestions to the resilient-schedules
+  strategy and KR1; parts-aware scheduling acknowledged as early-stage with low-confidence numbers.
+  It ends with a recommendation and sequencing, and is honest about uncertainty.
+context:
+  scaffold_script: place-files.sh

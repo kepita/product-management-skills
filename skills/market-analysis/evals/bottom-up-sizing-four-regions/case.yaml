@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: bottom-up-sizing-four-regions
+expected_outcome: |
+  market-analysis.md with a bottom-up sizing per region and size band from the market brief's company counts and
+  average technicians, a stated price basis (blended €2,510 per seat per year or the list prices), SAM narrowed with a
+  sourced serviceable share (e.g. 46% / 78% software adoption, or an explained alternative), SOM with an evidence-based
+  obtainable share, low/base/high ranges, and a top-down cross-check (€1.1B × 22% ≈ €242M) with the gap explained.
+context:
+  scaffold_script: place-files.sh

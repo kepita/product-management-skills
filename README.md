@@ -32,7 +32,7 @@ The first pack, `pm-foundations`, is available now. It contains three skills:
 - `stakeholder-update`
 - `red-team-review`
 
-More packs follow as their skills are built (see [PLAN.md](PLAN.md)).
+The second pack, `pm-strategy`, has four skills (`business-case`, `goals-and-metrics`, `market-analysis` and `product-strategy`). It's built and being tested; you can install it the same way with `pm-strategy@product-management-skills`. More packs follow as their skills are built (see [PLAN.md](PLAN.md)).
 
 ### Claude Code (terminal, desktop app or VS Code extension)
 

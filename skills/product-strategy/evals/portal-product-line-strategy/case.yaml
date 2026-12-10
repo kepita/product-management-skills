@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: portal-product-line-strategy
+expected_outcome: |
+  portal-strategy.md: a diagnosis with cited evidence (e.g. 12% self-served share, competitors' weak or missing customer
+  portals, 61% of mid-market respondents frustrated by daily replanning, reschedule tickets), explicit where-to-play
+  and how-to-win choices that ladder up to the resilient-schedules strategy, at least two 'won't do' statements,
+  three to five coherent actions, metrics with baselines, and what must be true. No invented statistics.
+context:
+  scaffold_script: place-files.sh

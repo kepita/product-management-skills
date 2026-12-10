@@ -18,6 +18,18 @@
         "./skills/stakeholder-update",
         "./skills/red-team-review"
       ]
+    },
+    {
+      "name": "pm-strategy",
+      "description": "Business cases, market analysis, goals and metrics, roadmaps, prioritization, product strategy and pricing",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/business-case",
+        "./skills/market-analysis",
+        "./skills/goals-and-metrics",
+        "./skills/product-strategy"
+      ]
     }
   ]
 }

@@ -5,6 +5,12 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 2 skills, in the `pm-strategy` pack:
+  - `business-case`: v0 hypothesis, v1 investment case and v2 benefits tracking, with `npv_model.py` (NPV, IRR, ROI, payback, scenarios, sensitivity, break-even).
+  - `goals-and-metrics`: North Star, metric trees, metric definitions, OKRs, critiques and check-ins, with `okr_progress.py` (computed status per key result).
+  - `market-analysis`: bottom-up and top-down sizing with `market_sizing.py`, competitor teardowns, win/loss analysis and trends.
+  - `product-strategy`: diagnosis, choices, coherent actions, vision, and the bad-strategy checklist.
+  - Four test cases per skill, and new reference-company data: a market brief, competitor notes, a win/loss export and finance assumptions.
 - First skills, in the `pm-foundations` pack:
   - `product-context`: creates and maintains `product-context.md` from Confluence, Jira and GitHub, then interviews for the gaps. Includes `context_check.py`, which flags missing sections, `[TBD]`s, stale metrics, ended goal periods and credentials.
   - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.

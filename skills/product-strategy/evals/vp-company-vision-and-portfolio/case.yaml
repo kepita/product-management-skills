@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: vp-company-vision-and-portfolio
+expected_outcome: |
+  A company-altitude one-pager: a customer-centric vision, a diagnosis with evidence, portfolio choices for Dispatch,
+  Field and the Portal (where to invest more or less), what the company won't do, coherent actions, measures linked to
+  the North Star and business outcomes (e.g. NRR, win rate), what must be true, and [TBD] where the inputs lack
+  evidence (e.g. Field metrics).
+context:
+  scaffold_script: place-files.sh

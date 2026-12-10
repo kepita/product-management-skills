@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: exec-view-on-uk-entry
+expected_outcome: |
+  A one-page, company-altitude view that frames the UK decision honestly: the inputs contain no UK data, so it does not
+  invent UK market sizes, competitors or prices; it uses the known regions as context (and the current strategy's
+  mid-market focus), states what would need to be true, lists the research needed with likely sources, and gives a
+  conditional recommendation or next step.
+context:
+  scaffold_script: place-files.sh
