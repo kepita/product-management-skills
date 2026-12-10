@@ -4,6 +4,7 @@ Use the checklist for the document type, plus the general checklist.
 
 ## General (every document)
 - The purpose and the ask are clear in the first lines.
+- The most important information (status, blocker, decision needed) is where readers look first. If something important is buried, say so explicitly as a finding about placement, not only in a rewrite.
 - Claims that matter have sources and dates.
 - Risks have owners; open questions are listed.
 - Length and vocabulary fit the audience.
@@ -45,6 +46,7 @@ Use the checklist for the document type, plus the general checklist.
 
 ## Stakeholder update
 - The headline states status, the key change and the ask.
+- It reports outcomes, not activity: a list of ticket keys or "worked on X" isn't progress. Ask what changed for users or the business.
 - Status is honest (no "watermelon": green outside, red inside); blockers are visible above the fold.
 - Numbers have sources and dates; risks have owners and dates; asks name who, what and by when.
 

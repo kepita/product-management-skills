@@ -218,7 +218,21 @@ Each skill has at least three cases in `evals/<case-name>/`, in the layout `clau
 3. an altitude switch (the same job for a PO and for a VP);
 4. a trap: a request to invent evidence, or a near miss that belongs to a sibling skill.
 
-Graders are single statements a reader can verify ("The update cites a Jira key for every completed item"). Inputs come from the [reference company](../fixtures/reference-company/README.md): copy the files a case needs into its `files/` folder. Never use real company or customer data.
+Graders are single statements a reader can verify ("The update cites a Jira key for every completed item"). The judge sees the final response and only the last part of the run, so when a statement is about a file the skill writes, point the grader at the file:
+
+```markdown
+---
+type: llm
+focus:
+  source: file
+  path: product-context.md
+weight: 1
+---
+
+The metrics section gives a source and a date for every value.
+```
+
+Keep `focus: trace` for statements about the reply itself (questions asked, explanations, refusals). Inputs come from the [reference company](../fixtures/reference-company/README.md): copy the files a case needs into its `files/` folder. Never use real company or customer data.
 
 ## 11. Writing the skill itself
 

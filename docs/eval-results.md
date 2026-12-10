@@ -19,4 +19,32 @@ Changes made between rounds:
 - a blocker that drives a status is named in its status-table row, with its owner and date
 - notes for the author go after the update, not before
 
-Total spend for stakeholder-update: $3.61 (cap: $10). Running locally needs the sandbox tools `bubblewrap` and `socat`.
+Total spend for stakeholder-update: $3.61 (cap: $10).
+
+## product-context
+
+| Round | Date | With skill | Without | Cost | Notes |
+|---|---|---|---|---|---|
+| 1 | 2026-12-10 | 87% | 65% | $1.25 | File-content checks failed because the judge only saw the end of the run, not the file |
+| 2 | 2026-12-10 | **95%** | 83% | $1.06 | File checks now read `product-context.md` directly; VP case's per-product table check is noisy on a long file |
+
+Per case in round 2: create from Confluence, Jira and GitHub 100% vs 67%; refresh a stale file 100% vs 83%; VP org-wide context 80% vs 80%; "fill metrics with benchmarks" trap 100% vs 100%.
+
+## red-team-review
+
+| Round | Date | With skill | Without | Cost | Notes |
+|---|---|---|---|---|---|
+| 1 | 2026-12-10 | **95%** | 82% | $1.05 | Missed "ticket list is activity, not outcomes" in the flawed update |
+| 2 (flawed update only) | 2026-12-10 | 60% | 80% | $0.23 | Strong review (status contradicted with sources, a rewrite), but it didn't name the ticket list or the buried blocker as findings; the baseline phrased both closer to the graders this time |
+
+Per case in round 1: one-pager before leadership 100% vs 67%; flawed weekly update 80% vs 60%; strategy for the board 100% vs 100%; "just tell me it's great" trap 100% vs 100%.
+
+## Lessons
+
+- The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
+- For long files, LLM judges get noisy; split big checks into smaller ones or use a regex grader.
+- Some cases don't discriminate yet (both arms score 100%): the two trap cases for product-context and red-team-review, and the board-strategy review. Make them harder so they show what the skill adds.
+- One run per case is cheap but noisy; use `--runs 3` before a release.
+- Running locally needs the sandbox tools `bubblewrap` and `socat`.
+
+Total spend so far across the three skills: about $7.25.
