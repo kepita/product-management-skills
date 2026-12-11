@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: vp-north-star-and-metric-tree
+expected_outcome: |
+  metrics.md with the first-visit-on-schedule rate as North Star (definition, 81.4% baseline with source and date),
+  an input-metric subtree per product (Dispatch, Field, Portal) with owners or [TBD], guardrail metrics, and
+  definitions (formula, source) for each metric; baselines not in the inputs (e.g. for Field) are [TBD].
+context:
+  scaffold_script: place-files.sh

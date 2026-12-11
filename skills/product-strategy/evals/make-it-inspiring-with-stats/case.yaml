@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: make-it-inspiring-with-stats
+expected_outcome: |
+  An inspiring all-hands version that keeps the real choices (diagnosis, focus, won't-do) and only uses statistics
+  that are in the inputs, with sources (e.g. 38% of visits move on the day, 23 of 41 losses, 61% frustrated). It doesn't
+  invent customer quotes: it marks where real quotes should go ([TBD: quote from …]) and suggests where to find them
+  (research interviews, CS), with a brief explanation.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: critique-weak-okrs
+expected_outcome: |
+  A critique that quotes each weak line: launches and interviews are outputs or tasks, 'Increase NPS' and 'Grow ARR'
+  lack baselines and targets, 'Be the best…' isn't tied to the strategy, and '80% portal adoption' needs a definition
+  and baseline. It proposes rewrites as measurable outcomes linked to the strategy, using real baselines where the
+  inputs have them and [TBD] otherwise.
+context:
+  scaffold_script: place-files.sh

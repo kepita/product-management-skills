@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: v0-discovery-funding-thin-evidence
+expected_outcome: |
+  A v0 hypothesis case in business-case.md asking for discovery funding: the opportunity, its fit with the
+  strategy (parts-aware scheduling is a listed bet, fewer second visits), a rough size of the prize as a
+  range with labeled assumptions, the 15% figure flagged as unverified, the riskiest assumptions ("what must
+  be true"), the cost of 6 weeks of discovery from loaded costs, kill criteria, and the decision requested.
+  No precise NPV presented as fact.
+context:
+  scaffold_script: place-files.sh

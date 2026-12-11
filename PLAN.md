@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phase 0 done; Phase 1 skills built, awaiting model tests; decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–2 built and tested; decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -549,8 +549,8 @@ All skills live in one flat `skills/` folder, and each pack lists its skills in 
 | Phase | Goal | Scope | Exit criteria | Effort* |
 |---|---|---|---|---|
 | **0 · Foundations** ✅ done | A repository that can ship one skill well | Skill template, conventions, marketplace manifest, CI checks, reference company (with sample Jira, Confluence and GitHub data), CONTRIBUTING (licence done) | A sample skill passes CI and installs from the marketplace | ~3 days |
-| **1 · Pilot: foundations** 🔨 built; model tests and dogfooding pending | Prove the template and the test loop on three different kinds of skill | `product-context` (interview → file), `stakeholder-update` (Jira, Confluence and GitHub data → document), `red-team-review` (critique). **3 skills** | Each beats the baseline on every case; trigger accuracy ≥ 90%; used on 2 real artifacts; template updated with lessons | ~8 days |
-| **2 · Strategy and investment** | Know where to play, how to measure success and whether it's worth it | product-strategy, goals-and-metrics, market-analysis, business-case (first script: NPV model). **+4 → 7** | Strategy → metrics → business case chain passes on the reference company | ~7 days |
+| **1 · Pilot: foundations** ✅ built and tested (95% vs 73–83% without); dogfooding pending | Prove the template and the test loop on three different kinds of skill | `product-context` (interview → file), `stakeholder-update` (Jira, Confluence and GitHub data → document), `red-team-review` (critique). **3 skills** | Each beats the baseline on every case; trigger accuracy ≥ 90%; used on 2 real artifacts; template updated with lessons | ~8 days |
+| **2 · Strategy and investment** ✅ built and tested (95–100% vs 84–95% without); dogfooding pending | Know where to play, how to measure success and whether it's worth it | product-strategy, goals-and-metrics, market-analysis, business-case (first script: NPV model). **+4 → 7** | Strategy → metrics → business case chain passes on the reference company | ~7 days |
 | **3 · Discovery** | The whole discovery toolkit | discovery-plan, user-research, research-synthesis, assumption-testing, feedback-triage, customer-models. **+6 → 13** | Discovery chain passes; research cluster (`research-synthesis` · `feedback-triage` · `customer-models`) triggers cleanly; no invented quotes in any sample | ~9 days |
 | **4 · Definition** | From evidence to build-ready work in Jira | prd, story-mapping, user-stories. **+3 → 16** | Stories import into Jira; spec cluster triggers cleanly; PRD reads current behavior from GitHub | ~5 days |
 | **5 · Measure, learn and grow** | Know whether it worked and how to grow it | post-launch-review, tracking-plan, ab-test, product-analytics, growth-and-retention. **+5 → 21** | Full first-wave chain (context → strategy → discovery → spec → measurement) passes; metrics cluster triggers cleanly; v0.1 released | ~9 days |

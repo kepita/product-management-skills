@@ -16,6 +16,10 @@ Kestrel is an EU-based B2B SaaS company (about 180 people) that sells field-serv
 | [`github/git-log-portal.txt`](github/git-log-portal.txt), [`github/git-log-dispatch-web.txt`](github/git-log-dispatch-web.txt) | `git log` of the `portal` and `dispatch-web` repositories since release v4.1.0 | stakeholder-update, release-notes (later) |
 | [`github/pull-requests.json`](github/pull-requests.json) | Merged pull requests since v4.1.0, one list per repository, as `gh pr list --json` returns them | stakeholder-update, post-launch-review |
 | [`github/releases.json`](github/releases.json) | The v4.1.0 GitHub release, as `gh release view --json` returns it | release-notes (later) |
+| [`market/market-brief-2026.md`](market/market-brief-2026.md) | Company counts by region and size, software adoption, spend and price list | market-analysis, product-strategy, business-case |
+| [`market/competitors.md`](market/competitors.md) | Notes on three fictional competitors and the spreadsheet status quo | market-analysis, product-strategy |
+| [`market/win-loss-2026-h1.csv`](market/win-loss-2026-h1.csv) | 70 closed deals from H1 2026 with competitor and reason | market-analysis, product-strategy, business-case |
+| [`finance/assumptions.md`](finance/assumptions.md) | Finance planning assumptions: discount rate, people and run costs, retention, prices | business-case, goals-and-metrics |
 
 Later phases add interview transcripts and support tickets (discovery), and analytics extracts (measure, learn and grow).
 
@@ -35,6 +39,10 @@ Keep new fixtures consistent with these facts. Tests check that skills carry the
 | Decision | 3 Dec 2026 product sync: enterprise SSO (epic KST-250) moves to January 2027 |
 | North Star | First-visit-on-schedule rate: 81.4% (Nov 2026), target 85% by end of Q2 2027 |
 | Q4 2026 OKR key results | KR1 dispatcher minutes per reschedule: 11.0 → 4.0 (now 7.5). KR2 share of reschedules self-served: 0% → 30% (now 12%, beta with 3 customers). KR3 no-show rate: 6.1% → 4.5% (now 5.6%) |
+| Market | Target companies (20–500 technicians) in NL, BE, DE and the Nordics: 7,970 with 20–150 and 980 with 150–500 technicians; 46% of the mid-market uses dedicated software |
+| Sales H1 2026 | 70 deals closed: 29 won, 41 lost (win rate 41%); 23 of the 41 losses cite schedule breaks and replanning effort |
+| Prices | Starter €119, Pro €189, Enterprise €269 per seat per month; blended revenue €2,510 per seat per year |
+| Finance | Discount rate 12%; engineer €10,500 per month; support ticket €14; SMS €0.06 per message |
 | People | Mira Jansen (Product Manager, scheduling), Tom Berger (Product Owner), Sanne Vos (engineering lead), Luca Moretti (product designer), Elena Duarte (Head of Product), Pieter de Wit (Head of Customer Success), Noor Haddad (VP Engineering) |
 
 ## Deliberate inconsistencies

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: do-we-lose-to-fieldpilot-on-features
+expected_outcome: |
+  A competitor and win/loss view with exact counts from the export: 70 deals, 29 won and 41 lost; losses by competitor
+  (FieldPilot 12, no decision or status quo 12, Routewise 9, Dispatchly 8) and by reason (23 schedule breaks and
+  replanning effort, 7 missing features). It concludes that the claim isn't supported: most losses are about
+  replanning pain, and the status quo is as big a competitor as FieldPilot. It also notes Dispatchly's dated move
+  up-market.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,23 @@
+{
+  "name": "Example: self-service password reset (generic product, illustrative numbers)",
+  "currency": "EUR",
+  "period": "month",
+  "periods": 36,
+  "discount_rate_annual": 0.12,
+  "items": [
+    {"name": "Build: 2 engineers for 3 months", "type": "cost", "amount": 21000, "start": 1, "end": 3,
+     "source": "engineering estimate; loaded cost from finance assumptions", "confidence": "medium"},
+    {"name": "Design and PM for 3 months (half time)", "type": "cost", "amount": 10250, "start": 1, "end": 3,
+     "source": "finance assumptions", "confidence": "high"},
+    {"name": "Email and SMS run cost", "type": "cost", "amount": 400, "start": 4,
+     "source": "vendor price list x expected volume", "confidence": "medium"},
+    {"name": "Fewer support tickets (900 a month at EUR 14, 60% deflected)", "type": "benefit", "amount": 7560, "start": 4, "ramp_periods": 4,
+     "source": "support ticket data, last quarter; deflection rate is an assumption", "confidence": "low"},
+    {"name": "Fewer lockout-related churned accounts", "type": "benefit", "amount": 2000, "start": 7, "ramp_periods": 6,
+     "source": "assumption: to be validated in discovery", "confidence": "low"}
+  ],
+  "scenarios": {
+    "pessimistic": {"benefit": 0.5, "cost": 1.25},
+    "optimistic": {"benefit": 1.3, "cost": 0.9}
+  }
+}

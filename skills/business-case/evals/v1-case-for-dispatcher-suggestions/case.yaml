@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: v1-case-for-dispatcher-suggestions
+expected_outcome: |
+  A v1 business case in business-case.md (plus a model JSON) for continuing KST-140: a recommendation and
+  decision first; options including do nothing; build costs from the finance assumptions (engineers at
+  €10,500 a month, designer and PM shares) plus the €1,800 monthly run cost; benefits with mechanisms and
+  sources or labeled assumptions (support tickets at €14, churn reduction, win rate, customer time);
+  scenarios with NPV and payback at the 12% discount rate; the main drivers and how to validate them
+  (performance spike KST-147, adoption); and success measures with baselines and targets.
+context:
+  scaffold_script: place-files.sh

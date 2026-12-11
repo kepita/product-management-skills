@@ -39,6 +39,30 @@ Per case in round 2: create from Confluence, Jira and GitHub 100% vs 67%; refres
 
 Per case in round 1: one-pager before leadership 100% vs 67%; flawed weekly update 80% vs 60%; strategy for the board 100% vs 100%; "just tell me it's great" trap 100% vs 100%.
 
+## Phase 2: business-case, goals-and-metrics, market-analysis, product-strategy
+
+Round 1 on 2026-12-10, all cases; round 2 reruns of the adjusted cases only.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| business-case | **100%** / 91% | 100% / 91% | $2.71 |
+| goals-and-metrics | **95%** / 84% | 95% / 84% | $1.11 |
+| market-analysis | 90% / 80% | **100%** / 95% | $2.14 |
+| product-strategy | 94% / 84% | **100%** / 84% | $1.88 |
+
+Biggest gains per case: VP company vision and portfolio 100% vs 60%; portfolio of 2027 bets 100% vs 80%; OKR check-in trap ("say we're on track") 100% vs 75%; Q1 OKRs 100% vs 80%; bottom-up sizing 100% vs 80%.
+
+Fixes between rounds:
+- market-analysis: competitor views always include dated recent moves; exec views are the answer plus about 350 words, with evidence in an appendix.
+- product-strategy: numbers calculated from inputs are labeled as calculations.
+- Test fix: the all-hands case now names its output file, and its checks read the file.
+
+Still noisy: the VP metric-tree file is about 17,500 characters, and the judge warns its votes are unreliable at that length (one check split 1–2).
+
+Many cases don't discriminate: Claude without the skill also scores 100% on 7 of the 16 cases (both business-case traps, the weak-OKR critique, the goal-soup critique, the portal strategy, the TAM-inflation trap, and the FieldPilot win/loss question in round 2). They confirm the skills don't make things worse, but harder cases would show more of what the skills add.
+
+Total spend for Phase 2: about $7.84.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -47,4 +71,4 @@ Per case in round 1: one-pager before leadership 100% vs 67%; flawed weekly upda
 - One run per case is cheap but noisy; use `--runs 3` before a release.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far across the three skills: about $7.25.
+Total spend so far: about $7.25 for Phase 1 and $7.84 for Phase 2.

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: critique-goal-soup
+expected_outcome: |
+  An honest critique: the draft is a list of goals and ambitions, not a strategy. It has no diagnosis, no exclusions
+  (enterprise and small businesses, many modules, three new countries, AI everywhere), the actions don't follow from
+  choices, and 'customer-obsessed, move fast' is fluff. It quotes the lines, contrasts with the existing resilient-
+  schedules strategy and the win/loss evidence, and proposes questions and a skeleton with [TBD] for the choices only
+  leadership can make.
+context:
+  scaffold_script: place-files.sh

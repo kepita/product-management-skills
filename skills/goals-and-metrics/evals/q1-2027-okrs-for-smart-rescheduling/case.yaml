@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: q1-2027-okrs-for-smart-rescheduling
+expected_outcome: |
+  okrs-q1-2027.md with at most three objectives tied to the resilient-schedules strategy; key results that are
+  measurable outcomes (not launches) with baselines taken from the latest Q4 values (7.5 minutes, 12%, 5.6%) with
+  source and date, targets and deadlines; at least one guardrail; owners or [TBD].
+context:
+  scaffold_script: place-files.sh
