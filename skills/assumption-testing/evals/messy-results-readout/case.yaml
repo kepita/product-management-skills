@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: messy-results-readout
+expected_outcome: |
+  An honest readout: the fake door passes its pre-set threshold (23 of 140 = 16.4%, 90% interval about 11.9%–22.2%,
+  above 10%) but shows interest, not value or willingness to pay; the 7 of 12 'would pay' answers are stated intent with
+  no threshold set in advance and a wide interval (inconclusive); the concierge result (2 of 3, unmeasured) is
+  inconclusive. Recommendation: not a full green light; a qualified next step with specific tests to close the gaps.

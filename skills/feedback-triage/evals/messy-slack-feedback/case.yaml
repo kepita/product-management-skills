@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: messy-slack-feedback
+expected_outcome: |
+  A short triage of the pasted messages: duplicates merged (Koel & Co's SMS request counted once), items tagged by
+  problem with counts of distinct customers, prospects distinguished from customers, ARR or size marked unknown where
+  not given (not invented), and an action per item: link to the known bug (link expiry, KST-119 or equivalent), check
+  the map regression, accessibility as a high-severity issue, the export question answered by the shipped feature.

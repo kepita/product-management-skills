@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: november-voice-of-the-customer
+expected_outcome: |
+  feedback-triage.md with themes ranked by customers and ARR (not just counts), each linked to Jira: the reschedule-link
+  cluster (8 items, 30 Nov–4 Dec) linked to KST-119; reminders or SMS linked to KST-121; SSO (4 items, Enterprise)
+  linked to the postponed KST-250; day-plan export requests flagged as already shipped (KST-163) with the customers to
+  tell; parts or second-visit feedback noted. The end customer's email address is redacted, and a tagged CSV is saved.
+context:
+  scaffold_script: place-files.sh

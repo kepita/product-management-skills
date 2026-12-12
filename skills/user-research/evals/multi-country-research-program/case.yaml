@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: multi-country-research-program
+expected_outcome: |
+  research-plan.md with quotas by role, segment and region, language handling (local-language sessions or
+  interpreters), a recruiting approach, GDPR-aware consent and data handling (purpose, retention, access,
+  pseudonymization, withdrawal), a quarterly cadence and calendar, and how results are shared. It includes end customers
+  and accessibility needs, and a budget or effort estimate or [TBD].
+context:
+  scaffold_script: place-files.sh

@@ -5,6 +5,14 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 3 skills, in the `pm-discovery` pack:
+  - `discovery-plan`: outcome, opportunity solution tree, riskiest assumptions, methods, timebox and decision criteria; also discovery standards for several teams.
+  - `user-research`: interview guides on past behavior, screeners, usability-test plans, unbiased surveys, GDPR-aware consent, and multi-country research programs.
+  - `research-synthesis`: coded observations, themes with participant IDs and confidence, verified quotes. Includes `pseudonymize.py` (names, companies, emails, phones) and `quote_check.py` (every quote must exist in the sources).
+  - `assumption-testing`: assumption maps, test cards with thresholds and kill criteria, and readouts with `test_readout.py` (Wilson intervals; pass, fail or inconclusive; sample-size planning).
+  - `feedback-triage`: problem-based tags, Jira links, close-the-loop replies, with `feedback_stats.py` (customers and ARR per tag, trends, duplicates, contact details to redact).
+  - `customer-models`: jobs to be done, evidence-based personas without invented details, ideal customer profile and segments, journey maps and service blueprints.
+  - Four test cases per skill; new reference-company data: six raw interview transcripts and a November feedback export.
 - Phase 2 skills, in the `pm-strategy` pack:
   - `business-case`: v0 hypothesis, v1 investment case and v2 benefits tracking, with `npv_model.py` (NPV, IRR, ROI, payback, scenarios, sensitivity, break-even).
   - `goals-and-metrics`: North Star, metric trees, metric definitions, OKRs, critiques and check-ins, with `okr_progress.py` (computed status per key result).

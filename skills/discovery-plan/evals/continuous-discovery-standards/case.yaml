@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: continuous-discovery-standards
+expected_outcome: |
+  discovery-standards.md for three teams: a weekly cadence (customer touchpoints per trio), roles (trio), how
+  opportunity solution trees and assumptions are kept, research operations (recruiting, consent, pseudonymization,
+  repository), how learnings are shared and reviewed, and how discovery connects to decisions and the roadmap. Light
+  enough to adopt, with a way to check it's working.
+context:
+  scaffold_script: place-files.sh

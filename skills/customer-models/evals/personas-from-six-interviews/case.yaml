@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: personas-from-six-interviews
+expected_outcome: |
+  Two to four behavior-based personas (e.g. dispatcher or planner, service or operations manager, technician) built
+  from goals, behaviors, pains and workarounds, each listing the participant IDs it rests on and a confidence note
+  (small sample), with real verbatim quotes only and no invented names, ages, hobbies or photos.
+context:
+  scaffold_script: place-files.sh

@@ -20,6 +20,8 @@ Kestrel is an EU-based B2B SaaS company (about 180 people) that sells field-serv
 | [`market/competitors.md`](market/competitors.md) | Notes on three fictional competitors and the spreadsheet status quo | market-analysis, product-strategy |
 | [`market/win-loss-2026-h1.csv`](market/win-loss-2026-h1.csv) | 70 closed deals from H1 2026 with competitor and reason | market-analysis, product-strategy, business-case |
 | [`finance/assumptions.md`](finance/assumptions.md) | Finance planning assumptions: discount rate, people and run costs, retention, prices | business-case, goals-and-metrics |
+| [`research/interviews/`](research/interviews/) | Six raw interview transcripts on second visits (16–23 Nov 2026), with participants' real-looking names and contact details for pseudonymization tests | research-synthesis, customer-models, discovery-plan, assumption-testing |
+| [`feedback/feedback-2026-11.csv`](feedback/feedback-2026-11.csv) | 48 feedback items from November 2026: support tickets, NPS comments, sales notes and app reviews, with customer, segment and ARR | feedback-triage, research-synthesis |
 
 Later phases add interview transcripts and support tickets (discovery), and analytics extracts (measure, learn and grow).
 
@@ -43,6 +45,8 @@ Keep new fixtures consistent with these facts. Tests check that skills carry the
 | Sales H1 2026 | 70 deals closed: 29 won, 41 lost (win rate 41%); 23 of the 41 losses cite schedule breaks and replanning effort |
 | Prices | Starter €119, Pro €189, Enterprise €269 per seat per month; blended revenue €2,510 per seat per year |
 | Finance | Discount rate 12%; engineer €10,500 per month; support ticket €14; SMS €0.06 per message |
+| Interviews on second visits | Missing parts drive second visits for P01, P02 and P04; poor fault information at intake for P03 and P05; site access is the top cause for P06 and also named by P01, P02 and P04. Nobody in Kestrel measures it: P03 tags return visits (about 7% of jobs last quarter), P02 reports first-time fix of about 78% (target 85%). P02 would pay for parts-aware planning; P05 would not. Sales' "15% of jobs" is unverified |
+| November feedback | Biggest clusters: reschedule link expired (8 tickets, 30 Nov–4 Dec, matches KST-119), SMS requests (6), SSO (4, all Enterprise), parts or second visits (5), day-plan export (4, already shipped as KST-163) |
 | People | Mira Jansen (Product Manager, scheduling), Tom Berger (Product Owner), Sanne Vos (engineering lead), Luca Moretti (product designer), Elena Duarte (Head of Product), Pieter de Wit (Head of Customer Success), Noor Haddad (VP Engineering) |
 
 ## Deliberate inconsistencies

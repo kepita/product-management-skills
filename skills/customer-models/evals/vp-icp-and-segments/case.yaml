@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: vp-icp-and-segments
+expected_outcome: |
+  icp.md: an ICP defined by observable attributes (mid-market maintenance companies, 20–150 technicians, at least 2
+  dispatchers, planned-maintenance contracts, replanning pain) with evidence (market counts, win rates by segment from
+  the win/loss data, ARR share by segment, churn data), segments sized with sources, and implications for focus. No
+  invented figures.
+context:
+  scaffold_script: place-files.sh

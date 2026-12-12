@@ -1,0 +1,11 @@
+schema_version: "1.1"
+name: six-weeks-parts-aware-discovery
+expected_outcome: |
+  discovery-plan.md: the outcome as a metric (first-visit-on-schedule rate, 81.4%, or second-visit rate as [TBD]
+  baseline), an opportunity solution tree with several opportunities from the interviews (missing parts, poor intake
+  information, access) with participant IDs and several solutions, the riskiest assumptions, methods per question
+  (e.g. data dig on return-visit reasons, concierge, prototype of guided intake, spike on ERP stock data), a six-week
+  plan from 4 January with the trio and a weekly cadence, cost from loaded costs, and decision criteria written in
+  advance, including what would stop or pivot the work.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: three-weeks-boss-wants-module
+expected_outcome: |
+  A realistic three-week plan that starts from the outcome and the problem rather than the 'parts module': quick data dig
+  and interviews about recent second visits, explicit assumptions (including that parts are the main cause), the
+  cheapest tests, and decision criteria agreed with the boss up front, including the option that the evidence points
+  elsewhere. Unknowns are marked [TBD], not invented.

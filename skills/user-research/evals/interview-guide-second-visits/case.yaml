@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: interview-guide-second-visits
+expected_outcome: |
+  interview-guide.md built on past behavior ("the last time a job needed a second visit"), without pitching parts-aware
+  scheduling or asking hypothetical or pay questions, with follow-ups, an introduction with consent, and a note
+  template; plus a screener with roles, company size and quotas for Germany and the Nordics.
+context:
+  scaffold_script: place-files.sh
