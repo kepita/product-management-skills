@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: vp-one-page-voice-of-customer
+expected_outcome: |
+  A one-page, company-altitude view: the top themes with distinct customers and ARR (each customer counted once),
+  segment mix, what's already in hand (fixes, shipped features), and two or three decisions for the VP (e.g. SSO timing
+  for Enterprise renewals, the SMS contract, parts-aware scheduling). No individual tickets listed in the main view.
+context:
+  scaffold_script: place-files.sh

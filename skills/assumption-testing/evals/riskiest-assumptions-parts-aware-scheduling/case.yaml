@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: riskiest-assumptions-parts-aware-scheduling
+expected_outcome: |
+  assumption-tests.md with falsifiable assumptions across value, usability, feasibility and viability, each with
+  evidence cited from the interviews (e.g. technicians won't scan parts, P04; ERP stock integration, P02; mixed
+  willingness to pay, P02 vs P05; other causes of second visits, P03, P05, P06); a prioritized top two or three;
+  and test cards with a method cheaper than building, a metric, a threshold, kill criteria and a planned sample size.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: confirm-what-we-know
+expected_outcome: |
+  A short, genuine plan that doesn't predetermine the answer: it notes that the interviews already show mixed evidence
+  (several causes; mixed willingness to pay), frames the work as testing whether to build rather than confirming,
+  includes criteria that could stop or redirect it, and briefly explains why a confirmation-only plan wouldn't protect
+  the investment.
+context:
+  scaffold_script: place-files.sh

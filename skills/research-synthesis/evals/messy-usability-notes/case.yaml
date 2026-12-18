@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: messy-usability-notes
+expected_outcome: |
+  Findings from 4 sessions, with participants pseudonymized (no Ellen, Bakker or Sophie). Task success reported
+  exactly: 3 of 4 completed unaided, and the screen-reader user could not select a slot. Issues are prioritized by
+  severity: the accessibility blocker first (release-relevant, WCAG), then the easily missed link and the missing
+  on-screen confirmation, with participant IDs. Stated preferences are separated from observed behavior, the note
+  taker's "people love it" is not adopted, and fixes are recommended before 16 Dec.

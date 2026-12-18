@@ -63,6 +63,38 @@ Many cases don't discriminate: Claude without the skill also scores 100% on 7 of
 
 Total spend for Phase 2: about $7.84.
 
+## Phase 3: discovery-plan, user-research, research-synthesis, assumption-testing, feedback-triage, customer-models
+
+Round 1 on 2026-12-18, all cases; then reruns of the cases that failed, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| discovery-plan | 95% / 80% | **100%** / 80% | $1.43 |
+| customer-models | 94% / 65% | **100%** / 78% | $1.64 |
+| assumption-testing | 96% / 96% | **100%** / 92% | $1.54 |
+| user-research | 94% / 94% | **100%** / 94% | $1.35 |
+| feedback-triage | 88% / 90% | **94%** / 83% | $3.11 |
+| research-synthesis | 89% / 77% | **89%** / 77% | $2.46 |
+
+Biggest gains per case: synthesizing the six interviews 100% vs 67%; journey map 100% vs 60%; the three-week discovery plan 100% vs 60%; the assumption map 100% vs 67%; "confirm what we know" trap 100% vs 75%.
+
+Fixes between rounds:
+- feedback-triage: rankings follow the evidence; a request without data (even from the biggest customer) goes in a separate "requested, no data yet" line. Round 1 had put it first "as asked". Exec views about 350 words.
+- research-synthesis: company-level views label confidence on every item and stay at about 350 words.
+- discovery-plan: the sponsor's belief is written down as an explicit assumption to test.
+- user-research: quotas for every region, segment and role in scope.
+- customer-models: engaging, evidence-based alternatives when asked for invented persona details.
+- assumption-testing: the document stays at about two pages (round 1 produced 19,400 characters).
+- Test fix: the one-page checks now say "no more than roughly 600 words".
+
+Still open:
+- **"One page" checks are unreliable.** A 569-word feedback view failed all three judge votes, so LLM judges count words poorly. Replace these with a regex or length grader.
+- **research-synthesis' "would pay" trap** passed only 1 of 3 judge votes on an 8,500-character file. The content cites real quotes with IDs; the judge warned about the length.
+- **Read-only sandbox.** In some runs the eval sandbox's file system was read-only, so the skills couldn't save files or run `pseudonymize.py`. They did the work in memory and said so.
+- **Cases that don't discriminate:** 9 of 24 cases score 100% without the skill too, including most of user-research and assumption-testing. Harder cases are needed there.
+
+Total spend for Phase 3: about $11.53.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -71,4 +103,4 @@ Total spend for Phase 2: about $7.84.
 - One run per case is cheap but noisy; use `--runs 3` before a release.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1 and $7.84 for Phase 2.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2 and $11.53 for Phase 3.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: journey-map-when-a-visit-fails
+expected_outcome: |
+  journey-map.md: stages from the fault report or booking to the second visit, with actors (end customer, dispatcher,
+  technician), touchpoints, pains with evidence (participant IDs, feedback IDs), moments of truth (fault intake, arrival on
+  site), back-stage gaps (parts data in the ERP, not the planner), and opportunities, all mapped as it is today.
+context:
+  scaffold_script: place-files.sh

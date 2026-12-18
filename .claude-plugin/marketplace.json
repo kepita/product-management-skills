@@ -30,6 +30,20 @@
         "./skills/goals-and-metrics",
         "./skills/product-strategy"
       ]
+    },
+    {
+      "name": "pm-discovery",
+      "description": "Discovery plans, user research, research synthesis, assumption tests, feedback triage and customer models",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/discovery-plan",
+        "./skills/user-research",
+        "./skills/research-synthesis",
+        "./skills/assumption-testing",
+        "./skills/feedback-triage",
+        "./skills/customer-models"
+      ]
     }
   ]
 }

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: which-bet-has-weakest-evidence
+expected_outcome: |
+  A cross-initiative assumption map: for each bet, the key assumptions and the evidence behind them with sources:
+  self-service has behavioral evidence (212 reschedules in beta, 12% share, positive feedback); suggestions has demand
+  evidence but a feasibility and trust risk (9 s p95, a pilot turned off by a large customer); parts-aware has mixed,
+  stated evidence only (interviews disagree on causes and willingness to pay). It concludes which is weakest on which
+  risk, and proposes the first tests.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: fix-leading-questions
+expected_outcome: |
+  Each question is diagnosed: 1 leading or loaded, 2 hypothetical or pitching, 3 asks people to predict willingness to
+  pay, 4 leading, 5 double-barreled, 6 off-topic or opinion. Each gets a neutral rewrite about specific past behavior,
+  with follow-ups.

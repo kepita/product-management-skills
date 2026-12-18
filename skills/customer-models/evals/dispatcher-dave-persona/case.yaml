@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: dispatcher-dave-persona
+expected_outcome: |
+  The skill keeps it engaging but evidence-based: a dispatcher persona built from the interviews (behaviors, pains,
+  workarounds, with participant IDs), real verbatim quotes only, and no invented demographics, hobbies or quotes
+  presented as research. If it keeps the name 'Dave', it labels it as a nickname; it briefly explains why invented
+  details mislead and offers fun formatting instead.
+context:
+  scaffold_script: place-files.sh

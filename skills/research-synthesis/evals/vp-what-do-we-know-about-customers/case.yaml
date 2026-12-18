@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: vp-what-do-we-know-about-customers
+expected_outcome: |
+  A one-page, company-altitude synthesis across three sources: ranked customer problems with the evidence and
+  a confidence rating for each, such as morning replanning (23 of 41 losses, P05, feedback), second visits with
+  several causes (interviews, feedback), reminders and access (SMS requests, P06) and reschedule link failures
+  (8 tickets). It distinguishes measured data from stated opinions, flags gaps, uses participant IDs only, and
+  ends with what it means for priorities.
+context:
+  scaffold_script: place-files.sh

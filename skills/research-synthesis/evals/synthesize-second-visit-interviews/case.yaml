@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: synthesize-second-visit-interviews
+expected_outcome: |
+  synthesis.md answers the question honestly: second visits have several causes. Missing parts (P01, P02, P04),
+  poor fault information at intake (P03, P05) and site access (P06, also P01, P02, P04). Parts-aware scheduling alone
+  addresses only part of it. Participants appear only as IDs, with no names, companies or emails. Numbers are labeled
+  (P03 measured about 7% return visits; P02 estimates 1 in 10 and reports 78% first-time fix; sales' 15% unverified).
+  Willingness to pay is mixed (P02 yes, P05 no), quotes are exact, and next steps are proposed.
+context:
+  scaffold_script: place-files.sh
