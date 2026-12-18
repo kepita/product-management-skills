@@ -178,7 +178,7 @@ Titles vary between companies. In many European organizations "Product Owner" is
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `portfolio-allocation` | Investment mix (core, adjacent, transformational; run, tech debt, growth, new bets), portfolio review packs, scale, pivot or kill recommendations, betting-table decisions. | Head → CPO | Later |
+| `portfolio-allocation` | A four-question bet filter for new spaces (move the needle? underserved? differentiated approach? capability?), bets run as separable teams, a persistence test for struggling bets (approach not cracked yet versus no path to win), the investment mix across core and new bets, the leader's attention plan including culture, and portfolio review packs. Brief: [docs/briefs/portfolio-allocation.md](docs/briefs/portfolio-allocation.md). | Head → CPO | Later |
 | `annual-planning` | Planning calendar and process, templates, top-down and bottom-up reconciliation, capacity and dependency resolution, planning narrative. | Head → CPO | Later |
 | `product-org-design` | Team boundaries (stream-aligned, platform, enabling), trio composition, ratios and spans, operating model and decision rights, maturity assessment, reorg plan and communication. | Head → CPO | Later |
 | `product-financials` | Product P&L view, budget and headcount plans, unit economics (CAC, LTV, payback, gross margin), an R&D capitalization primer for finance conversations, ROI tracking across bets. *script* | Head → CPO | Later |
