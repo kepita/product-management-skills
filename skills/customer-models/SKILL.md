@@ -81,6 +81,8 @@ Help teams share an accurate picture of their customers: what they're trying to 
 - **The happy-path journey:** mapping how it should work instead of how it does.
 - **Models nobody uses:** beautiful posters disconnected from decisions.
 
+When someone asks for invented details "to make it fun", say briefly why they mislead, then make the evidence engaging: a memorable role label or nickname clearly marked as such, a "day in the life" built from real observations, real quotes with IDs, and a visual one-page layout for the wall.
+
 ## Hand-offs
 
 - `research-synthesis`: when there isn't enough analyzed evidence yet.

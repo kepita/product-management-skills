@@ -46,7 +46,7 @@ Discovery is how a team reduces risk before spending real money. A good plan sta
    - **Opportunities:** customer problems, needs and desires that drive the outcome, each with its evidence and source.
    - **Solutions:** several candidates for the most promising opportunities, not just the favored one.
    - Show what you know and what you don't. A favored solution goes on the tree like any other.
-3. **Find the riskiest assumptions** for the leading solutions (value, usability, feasibility, viability), and note the evidence you already have. Hand detail to `assumption-testing`.
+3. **Find the riskiest assumptions** for the leading solutions (value, usability, feasibility, viability), and note the evidence you already have. Write the belief behind the favored solution, or the sponsor's request, as an explicit assumption in the list (e.g. "Missing parts are the main cause of second visits"), so the plan visibly tests it. Hand detail to `assumption-testing`.
 4. **Choose methods** with [references/methods-by-question.md](references/methods-by-question.md). Match each open question to the cheapest method that can answer it: data dig, interviews, prototype test, fake door, concierge, technical spike.
 5. **Set the plan:**
    - **Timebox:** weeks, with milestones.

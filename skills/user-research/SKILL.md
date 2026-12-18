@@ -42,7 +42,7 @@ Good research depends on asking the right people the right way. People are poor 
 ## Workflow
 
 1. **Turn the research question into learning goals:** what you need to know for the decision. Then pick the method: interviews about past behavior, a usability test, a survey or a diary study. See [references/methods.md](references/methods.md).
-2. **Define who.** Segments, roles and quotas (e.g. "4 dispatchers and 4 service managers, at least 2 Enterprise"), plus inclusion and exclusion criteria. Include people who'll stretch your thinking, such as churned customers and accessibility needs. Write a screener with [assets/screener-template.md](assets/screener-template.md).
+2. **Define who.** Segments, roles and quotas (e.g. "4 dispatchers and 4 service managers, at least 2 Enterprise"), with quotas for **every region, segment and role in scope** (e.g. "3 per role in Germany, 3 per role in the Nordics"), plus inclusion and exclusion criteria. Include people who'll stretch your thinking, such as churned customers and accessibility needs. Write a screener with [assets/screener-template.md](assets/screener-template.md).
 3. **Write the instrument:**
    - **Interviews:** [assets/interview-guide-template.md](assets/interview-guide-template.md), following [references/interview-principles.md](references/interview-principles.md). Ask about the last specific time, not "usually". Ask about behavior, not opinions. No pitching, no hypotheticals ("would you…"), no leading questions.
    - **Usability tests:** realistic tasks with success criteria, think-aloud instructions, and what to observe. Include assistive-technology users where relevant.

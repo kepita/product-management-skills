@@ -58,7 +58,7 @@ Make the constant flow of feedback useful: group it into a small set of clear to
    - **Already fixed or shipped:** these customers can be told now.
    - **Planned:** link the issue and add the new evidence to it.
    - **Unknown:** propose a new issue, in Jira-importable CSV, and create it only after the user confirms.
-6. **Interpret.** Rank by impact, not volume: customers and ARR affected, segment fit with the strategy, trend, and severity. A spike after a release usually means a bug. A request from a few large accounts can matter more than many small ones, and vice versa; say which applies and why.
+6. **Interpret.** Rank by impact, not volume. **The ranking follows the evidence, not who asks:** a request that isn't in the data, even from an important customer or executive, goes in a separate "requested, no data yet" line with its source and ARR, never at the top of the ranking. Explain why, and show what that customer did raise. Rank by customers and ARR affected, segment fit with the strategy, trend, and severity. A spike after a release usually means a bug. A request from a few large accounts can matter more than many small ones, and vice versa; say which applies and why.
 7. **Write the report** with [assets/triage-report-template.md](assets/triage-report-template.md): the top themes with numbers, what's already handled, decisions or new issues needed, and gaps in the data.
 8. **Close the loop:** draft short replies for customers whose request is fixed, shipped or decided, using [references/closing-the-loop.md](references/closing-the-loop.md). Send nothing yourself.
 
@@ -75,6 +75,8 @@ Make the constant flow of feedback useful: group it into a small set of clear to
 - Tags describe problems, not solutions; bugs, questions, requests and praise are separated.
 - Contact details and end-customer names are redacted in anything shared.
 - The report says what the data can't tell (one source dominates, missing ARR, a short period).
+- Rankings are never changed on request without evidence; unsupported requests appear separately as "requested, no data yet".
+- **Exec views** (company altitude): the headline plus a table of at most five themes and two or three decisions; about 350 words. Detail goes in an appendix.
 
 ## Anti-patterns
 

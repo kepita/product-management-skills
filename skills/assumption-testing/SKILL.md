@@ -63,7 +63,7 @@ Every product idea rests on assumptions about customers, value, usability, feasi
 
 ## Output
 
-`assumption-tests.md` (with the artifact header from the conventions), containing the assumption map, the test cards and, after the tests, the readouts and learning cards.
+`assumption-tests.md` (with the artifact header from the conventions), containing the assumption map, the test cards and, after the tests, the readouts and learning cards. Keep it a working document of about two pages: the map and the test cards as tables, with the cited evidence in a short column; move long reasoning to an appendix.
 
 ## Quality bar
 
