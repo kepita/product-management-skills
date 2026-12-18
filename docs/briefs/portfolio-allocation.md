@@ -93,10 +93,9 @@ For a struggling bet, first re-check the four questions.
 ## Risks and open questions
 - Keep the method company-neutral: Amazon's scale and examples illustrate it but shouldn't be presented as rules every company should copy.
 - Avoid survivorship bias: Marketplace persisting and succeeding doesn't mean persistence is always right. The persistence test needs explicit stop signals.
-- **[TBD]:** confirm the interview's title, programme and date for the citation.
 
 ## Source material
-Andy Jassy (Amazon CEO), interview segment 00:57:36–01:05:43, as summarized by the maintainer. Paraphrased here; no transcript text is copied. Points used:
+Andy Jassy (Amazon CEO), interviewed by David Friedberg on the *All-In* podcast, "Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight" (16 Dec 2026, 1 h 6 min), segment 00:57:36–01:05:43, as summarized by the maintainer. Paraphrased here; no transcript text is copied. Points used:
 - **Four questions before entering a space,** even far from the core: could it move the needle? Is it well served today? Do we have a differentiated approach? Do we have the expertise, or can we get it quickly? The unifying thread across Amazon's businesses is making customers' lives easier and better every day.
 - **Decentralized, separable teams** with their own engineering, product and business owners, so teams don't depend on each other. Leadership looks for ways to say yes by spinning out a dedicated team, rather than saying no for lack of bandwidth.
 - **Long-term persistence:** if conviction in the four questions holds, failures are tolerated. The question is whether the approach hasn't been cracked yet, or whether the world has changed with no path to win.

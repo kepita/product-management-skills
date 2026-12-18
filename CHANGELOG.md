@@ -5,7 +5,7 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
-- Skill brief for `portfolio-allocation` (`docs/briefs/portfolio-allocation.md`): bet filter, separable teams, persistence test, investment mix and leader attention, based on an Andy Jassy interview.
+- Skill brief for `portfolio-allocation` (`docs/briefs/portfolio-allocation.md`): bet filter, separable teams, persistence test, investment mix and leader attention, based on Andy Jassy's interview on the All-In podcast (16 Dec 2026).
 - Phase 3 skills, in the `pm-discovery` pack:
   - `discovery-plan`: outcome, opportunity solution tree, riskiest assumptions, methods, timebox and decision criteria; also discovery standards for several teams.
   - `user-research`: interview guides on past behavior, screeners, usability-test plans, unbiased surveys, GDPR-aware consent, and multi-country research programs.
