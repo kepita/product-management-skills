@@ -40,7 +40,7 @@ Turn what people said and did into findings a team can trust and act on. Good sy
 |---|---|---|
 | Team (PO, PM) | One study for one decision | Themes with evidence, implications, next research steps |
 | Product line (Lead PM, Head) | Several studies or a research program | Cross-study themes, how confident we are, decisions affected across teams |
-| Company (VP, CPO) | Customer understanding behind a strategy | One page: ranked problems, **each with a confidence label** (high, medium, low) and its main evidence; what it changes |
+| Company (VP, CPO) | Customer understanding behind a strategy | One page of about 350 words: ranked problems, **each with a confidence label** (high, medium, low) and its main evidence, and what it changes; supporting detail goes in an appendix |
 
 ## Workflow
 
