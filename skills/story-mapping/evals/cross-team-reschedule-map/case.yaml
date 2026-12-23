@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: cross-team-reschedule-map
+expected_outcome: |
+  story-map.md with lanes per team (portal, Dispatch, Field), steps from disruption or customer request to the visit,
+  stories mapped to Jira keys, slices for v4.2.0 and v4.3.0 consistent with the fix versions, and dependencies and risks
+  marked (SMS blocked on the contract KST-121, suggestions performance KST-142/KST-147, cut-off KST-115 and link fix
+  KST-119 needed for 16 Dec).
+context:
+  scaffold_script: place-files.sh

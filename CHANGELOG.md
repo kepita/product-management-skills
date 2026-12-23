@@ -5,6 +5,12 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 4 skills, in the `pm-build` pack:
+  - `prd`: one-pager, PRD, Shape Up pitch or PR/FAQ; reads current behavior from the code on GitHub; non-functional checklist (privacy, accessibility); critique mode; `prd_check.py` checks sections, metrics, requirement IDs and priorities, and owners of open questions.
+  - `story-mapping`: backbone for every actor, stories traced to requirements, release slices from a walking skeleton, dependencies; exports to Jira CSV.
+  - `user-stories`: INVEST stories with Given/When/Then acceptance criteria and edge cases, splitting patterns, definition-of-ready checks; estimates left to the team.
+  - Shared `jira_csv.py`: validates stories (acceptance criteria, Given/When/Then, size, duplicates, epic keys) and writes a CSV for Jira's importer; it never writes to Jira.
+  - Four test cases per skill; new reference-company data: a portal source snapshot and the approved guided-intake PRD.
 - Skill brief for `portfolio-allocation` (`docs/briefs/portfolio-allocation.md`): bet filter, separable teams, persistence test, investment mix and leader attention, based on Andy Jassy's interview on the All-In podcast (16 Dec 2026).
 - Phase 3 skills, in the `pm-discovery` pack:
   - `discovery-plan`: outcome, opportunity solution tree, riskiest assumptions, methods, timebox and decision criteria; also discovery standards for several teams.
@@ -25,7 +31,7 @@ All notable changes to this library are documented here. The format follows [Kee
   - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.
   - `red-team-review`: multi-perspective critique of product documents, with an evidence audit, a verdict and ranked fixes.
   - Four test cases per skill, built on the reference company.
-- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%.
+- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%.
 - The plan for the library ([PLAN.md](PLAN.md)): 52 skills in 10 domains, a 21-skill first wave, packs, role guides, quality approach and roadmap.
 - Repository foundations (Phase 0):
   - skill catalog (`catalog.yaml`)

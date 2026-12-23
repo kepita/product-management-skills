@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: map-guided-intake
+expected_outcome: |
+  story-map.md: a backbone covering every actor (end customer, helpdesk or dispatcher, technician, admin) from reporting
+  a fault to the technician reading the intake; stories under each step traced to R1–R8; a walking skeleton for the
+  beta that completes the journey end to end; later slices for the 'Should' items (R7, R8) or reasons to include them;
+  slice goals with metrics; gaps and dependencies (photo storage, DPIA).
+context:
+  scaffold_script: place-files.sh

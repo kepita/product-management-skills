@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: definition-of-ready-check
+expected_outcome: |
+  A table per issue with what's missing against the definition of ready, from the Jira data: KST-122 has no assignee
+  and no acceptance criteria in Given/When/Then; KST-123 has no description or acceptance criteria; KST-143 has no
+  description or acceptance criteria; KST-144 has no description, no estimate and no sprint. Each gets proposed
+  acceptance criteria or questions, with estimates left to the team.
+context:
+  scaffold_script: place-files.sh

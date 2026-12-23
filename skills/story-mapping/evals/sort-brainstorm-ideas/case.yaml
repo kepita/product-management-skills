@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: sort-brainstorm-ideas
+expected_outcome: |
+  A story map that organizes the ideas into a backbone of user activities and steps (not components), merges the
+  duplicate photo-upload ideas, places AI-from-photo outside the first slice (a PRD non-goal), identifies gaps in the
+  journey, and proposes a first release that completes the journey end to end with the reasoning.
+context:
+  scaffold_script: place-files.sh

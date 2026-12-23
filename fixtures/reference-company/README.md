@@ -16,6 +16,8 @@ Kestrel is an EU-based B2B SaaS company (about 180 people) that sells field-serv
 | [`github/git-log-portal.txt`](github/git-log-portal.txt), [`github/git-log-dispatch-web.txt`](github/git-log-dispatch-web.txt) | `git log` of the `portal` and `dispatch-web` repositories since release v4.1.0 | stakeholder-update, release-notes (later) |
 | [`github/pull-requests.json`](github/pull-requests.json) | Merged pull requests since v4.1.0, one list per repository, as `gh pr list --json` returns them | stakeholder-update, post-launch-review |
 | [`github/releases.json`](github/releases.json) | The v4.1.0 GitHub release, as `gh release view --json` returns it | release-notes (later) |
+| [`github/portal-snapshot/`](github/portal-snapshot/) | A trimmed snapshot of the portal's source at `main` (7 Dec 2026): booking intake (free text only), reschedule config, notification channels, architecture notes | prd, user-stories |
+| [`confluence/prd-guided-intake.md`](confluence/prd-guided-intake.md) | The approved PRD for guided fault intake (v1.0, 17 Dec 2026), requirements R1–R8 | story-mapping, user-stories |
 | [`market/market-brief-2026.md`](market/market-brief-2026.md) | Company counts by region and size, software adoption, spend and price list | market-analysis, product-strategy, business-case |
 | [`market/competitors.md`](market/competitors.md) | Notes on three fictional competitors and the spreadsheet status quo | market-analysis, product-strategy |
 | [`market/win-loss-2026-h1.csv`](market/win-loss-2026-h1.csv) | 70 closed deals from H1 2026 with competitor and reason | market-analysis, product-strategy, business-case |
@@ -47,6 +49,8 @@ Keep new fixtures consistent with these facts. Tests check that skills carry the
 | Finance | Discount rate 12%; engineer €10,500 per month; support ticket €14; SMS €0.06 per message |
 | Interviews on second visits | Missing parts drive second visits for P01, P02 and P04; poor fault information at intake for P03 and P05; site access is the top cause for P06 and also named by P01, P02 and P04. Nobody in Kestrel measures it: P03 tags return visits (about 7% of jobs last quarter), P02 reports first-time fix of about 78% (target 85%). P02 would pay for parts-aware planning; P05 would not. Sales' "15% of jobs" is unverified |
 | November feedback | Biggest clusters: reschedule link expired (8 tickets, 30 Nov–4 Dec, matches KST-119), SMS requests (6), SSO (4, all Enterprise), parts or second visits (5), day-plan export (4, already shipped as KST-163) |
+| Current portal behavior (code) | Booking intake is free text only (max 2,000 characters), with no installation type, model, error code or photos. Slot window 14 days; link validity 168 hours; cut-off fixed at 24 hours (per-company setting is KST-115, not merged); SMS built but disabled (flag `sms_notifications`, KST-121). The Field app stores photos in the EU (max 10 MB, 24-month retention) |
+| Guided intake PRD | Approved 17 Dec 2026; beta with 3 customers in February 2027 behind flag `guided_intake`; R1–R6 must, R7–R8 should |
 | People | Mira Jansen (Product Manager, scheduling), Tom Berger (Product Owner), Sanne Vos (engineering lead), Luca Moretti (product designer), Elena Duarte (Head of Product), Pieter de Wit (Head of Customer Success), Noor Haddad (VP Engineering) |
 
 ## Deliberate inconsistencies

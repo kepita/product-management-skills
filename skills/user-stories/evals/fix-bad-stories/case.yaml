@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: fix-bad-stories
+expected_outcome: |
+  Each item is diagnosed and fixed: the refactor becomes a technical task or enabler (not a user story); the 21-point
+  mega-story is split with a named pattern (workflow steps, interfaces or data); 'Photos' becomes a proper story with
+  acceptance criteria and limits (R2); 'AC: it works' is replaced by testable Given/When/Then criteria; 'fast and
+  user-friendly' becomes measurable non-functional criteria (e.g. load under 2 s on 4G, WCAG 2.2 AA).
+context:
+  scaffold_script: place-files.sh
