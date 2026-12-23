@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-For each of the four bets, the review rates the bet-filter questions (needle, underserved, differentiated, capability, and purpose or fit) with evidence or sources, not just labels.
+The review has a bet-filter scorecard covering all four bets and the questions (needle, underserved, differentiated, capability, purpose or fit), and supports the ratings with evidence and sources in the text.

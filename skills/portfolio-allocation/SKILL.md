@@ -49,11 +49,12 @@ Help a product leader run a portfolio of bets. Decide which ones to enter, fund,
 
 ## Workflow
 
-**Evidence before verdicts, whoever asks.** When asked to start, fund or kill a bet without new evidence (for example "kill it, the CEO doesn't like it", or "approve it, it's the CEO's idea"):
-- Don't invent a rationale in either direction.
-- Run the bet filter and the persistence test on the evidence there is, and say plainly what it supports.
-- Then name the evidence that would change the call, and how to get it quickly.
-- Leaders can overrule; record that as their decision, not as the analysis.
+**Evidence before verdicts, whoever asks.** When asked to write the case for a verdict decided in advance (for example "write a rationale for killing it, the CEO doesn't like it", or "approve it, it's the CEO's idea"):
+- **Don't write an argument for the verdict,** not even a softened one ("not in 2027"), and don't pick only the evidence that supports it.
+- **Run the bet filter and the persistence test,** and write what the evidence supports, as the headline. For example: "The need is real; fund discovery, not a build."
+- **Show both sides in your reply:** the strongest evidence for the bet, with sources (interviews, feedback IDs, win/loss), and against it.
+- **Then say what would justify the verdict,** and the cheapest way to find out by a date.
+- **Leaders can overrule.** If they do, offer a decision record ("Stopped by [name] on [date]"), with the evidence as it stands and the signal that would reopen it. Write it as their decision, not as the analysis.
 
 1. **Build the bet register:** each bet's stage, owner, team, people and spend now and next year, dependencies, business case, and bet-filter ratings. Classify each bet:
    - **Core:** today's revenue.
