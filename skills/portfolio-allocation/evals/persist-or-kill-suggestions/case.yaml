@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: persist-or-kill-suggestions
+expected_outcome: |
+  The persistence test: the four questions still hold (replanning is still the top loss reason; competitors' engines are
+  complex or slow to implement; the team has the core scheduling expertise), and the failure is in the approach (performance
+  on large schedules). Call: persist and change the approach, e.g. fix performance (the 3-day spike), limit to schedules where
+  it's fast, or precompute. Name the evidence that would show it working (p95 under a target on 200+ technicians, Climatech
+  re-enabling), a review date, and a stop signal. Not classified as 'the world changed'.
+context:
+  scaffold_script: place-files.sh

@@ -68,6 +68,15 @@
         "./skills/product-analytics",
         "./skills/growth-and-retention"
       ]
+    },
+    {
+      "name": "pm-leadership",
+      "description": "Portfolio allocation, annual planning, org design, product financials, board communication and due diligence",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/portfolio-allocation"
+      ]
     }
   ]
 }

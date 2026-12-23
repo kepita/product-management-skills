@@ -1,0 +1,71 @@
+deal_id,closed,segment,region,outcome,competitor,primary_reason,seats
+D-1018,2026-01-05,Mid-market,Nordics,Lost,Routewise,Other,58
+D-1015,2026-01-06,Mid-market,Belgium,Lost,Dispatchly,Price,41
+D-1024,2026-01-07,Enterprise,Nordics,Lost,FieldPilot,Missing feature,257
+D-1103,2026-01-08,Mid-market,Netherlands,Won,Routewise,Price,68
+D-1025,2026-01-11,Mid-market,Netherlands,Lost,FieldPilot,Schedule breaks daily / replanning effort,42
+D-1125,2026-01-13,Enterprise,Nordics,Won,Dispatchly,Fast replanning,266
+D-1008,2026-01-16,Mid-market,Netherlands,Lost,Dispatchly,Schedule breaks daily / replanning effort,100
+D-1026,2026-01-19,Mid-market,Belgium,Lost,FieldPilot,Missing feature,35
+D-1037,2026-01-23,Mid-market,Germany,Lost,FieldPilot,Schedule breaks daily / replanning effort,104
+D-1117,2026-01-25,Mid-market,Belgium,Won,Routewise,Customer portal,99
+D-1127,2026-01-25,Mid-market,Belgium,Won,Dispatchly,Customer portal,122
+D-1111,2026-02-01,Mid-market,Netherlands,Won,FieldPilot,Fast implementation,92
+D-1120,2026-02-07,Enterprise,Germany,Won,FieldPilot,Fast replanning,174
+D-1113,2026-02-10,Mid-market,Belgium,Won,Dispatchly,Ease of use,54
+D-1112,2026-02-14,Mid-market,Belgium,Won,Routewise,Fast replanning,117
+D-1126,2026-02-14,Mid-market,Netherlands,Won,Routewise,Ease of use,107
+D-1011,2026-02-15,Mid-market,Nordics,Lost,Routewise,Missing feature,32
+D-1128,2026-02-15,Mid-market,Belgium,Won,FieldPilot,Price,54
+D-1109,2026-02-19,Mid-market,Nordics,Won,Routewise,Fast implementation,25
+D-1028,2026-02-20,Mid-market,Nordics,Lost,No decision / status quo,Price,31
+D-1040,2026-02-20,Mid-market,Belgium,Lost,Dispatchly,Schedule breaks daily / replanning effort,103
+D-1012,2026-02-27,Enterprise,Nordics,Lost,FieldPilot,Schedule breaks daily / replanning effort,302
+D-1100,2026-02-27,Enterprise,Nordics,Won,Routewise,Customer portal,366
+D-1032,2026-03-03,Mid-market,Belgium,Lost,Dispatchly,Implementation time,83
+D-1009,2026-03-05,Mid-market,Belgium,Lost,No decision / status quo,Price,49
+D-1038,2026-03-06,Mid-market,Germany,Lost,No decision / status quo,Missing feature,88
+D-1102,2026-03-07,Mid-market,Germany,Won,No decision / status quo,Ease of use,82
+D-1104,2026-03-07,Mid-market,Nordics,Won,FieldPilot,Price,47
+D-1030,2026-03-16,Mid-market,Netherlands,Lost,Routewise,Schedule breaks daily / replanning effort,99
+D-1124,2026-03-18,Mid-market,Belgium,Won,No decision / status quo,Customer portal,134
+D-1019,2026-03-20,Mid-market,Germany,Lost,Dispatchly,Price,90
+D-1027,2026-03-20,Enterprise,Netherlands,Lost,FieldPilot,Missing feature,211
+D-1105,2026-03-26,Enterprise,Netherlands,Won,FieldPilot,Price,327
+D-1002,2026-04-03,Mid-market,Netherlands,Lost,No decision / status quo,Schedule breaks daily / replanning effort,96
+D-1007,2026-04-12,Mid-market,Belgium,Lost,Dispatchly,Schedule breaks daily / replanning effort,24
+D-1101,2026-04-12,Mid-market,Netherlands,Won,FieldPilot,Ease of use,88
+D-1022,2026-04-13,Mid-market,Netherlands,Lost,Dispatchly,Missing feature,72
+D-1031,2026-04-15,Mid-market,Nordics,Lost,Routewise,Schedule breaks daily / replanning effort,36
+D-1121,2026-04-18,Mid-market,Netherlands,Won,FieldPilot,Price,86
+D-1003,2026-04-23,Enterprise,Netherlands,Lost,FieldPilot,Other,298
+D-1114,2026-04-27,Mid-market,Belgium,Won,FieldPilot,Ease of use,91
+D-1010,2026-04-28,Mid-market,Nordics,Lost,FieldPilot,Implementation time,72
+D-1036,2026-05-01,Mid-market,Germany,Lost,No decision / status quo,Schedule breaks daily / replanning effort,110
+D-1017,2026-05-06,Mid-market,Germany,Lost,Routewise,Schedule breaks daily / replanning effort,84
+D-1013,2026-05-09,Mid-market,Nordics,Lost,Routewise,Schedule breaks daily / replanning effort,132
+D-1035,2026-05-12,Mid-market,Belgium,Lost,FieldPilot,Price,48
+D-1110,2026-05-16,Enterprise,Germany,Won,Routewise,Fast implementation,371
+D-1116,2026-05-17,Mid-market,Netherlands,Won,No decision / status quo,Customer portal,41
+D-1119,2026-05-17,Mid-market,Nordics,Won,FieldPilot,Fast implementation,109
+D-1122,2026-05-17,Mid-market,Belgium,Won,Dispatchly,Price,63
+D-1039,2026-05-18,Enterprise,Germany,Lost,FieldPilot,Schedule breaks daily / replanning effort,274
+D-1000,2026-05-19,Mid-market,Germany,Lost,No decision / status quo,Schedule breaks daily / replanning effort,119
+D-1005,2026-05-22,Mid-market,Nordics,Lost,No decision / status quo,Schedule breaks daily / replanning effort,104
+D-1118,2026-05-24,Mid-market,Netherlands,Won,FieldPilot,Ease of use,82
+D-1123,2026-05-26,Mid-market,Nordics,Won,Routewise,Fast implementation,87
+D-1108,2026-06-03,Mid-market,Belgium,Won,Routewise,Customer portal,73
+D-1034,2026-06-06,Mid-market,Netherlands,Lost,Routewise,Schedule breaks daily / replanning effort,83
+D-1016,2026-06-08,Mid-market,Netherlands,Lost,FieldPilot,Schedule breaks daily / replanning effort,51
+D-1029,2026-06-09,Mid-market,Germany,Lost,Routewise,Schedule breaks daily / replanning effort,41
+D-1033,2026-06-11,Mid-market,Germany,Lost,No decision / status quo,Missing feature,35
+D-1107,2026-06-11,Mid-market,Netherlands,Won,No decision / status quo,Price,77
+D-1001,2026-06-12,Mid-market,Nordics,Lost,Routewise,Schedule breaks daily / replanning effort,65
+D-1006,2026-06-13,Mid-market,Germany,Lost,No decision / status quo,Schedule breaks daily / replanning effort,58
+D-1014,2026-06-13,Mid-market,Belgium,Lost,No decision / status quo,Schedule breaks daily / replanning effort,67
+D-1023,2026-06-13,Mid-market,Netherlands,Lost,Dispatchly,Schedule breaks daily / replanning effort,83
+D-1115,2026-06-19,Enterprise,Nordics,Won,Routewise,Fast implementation,277
+D-1004,2026-06-23,Mid-market,Germany,Lost,No decision / status quo,Other,29
+D-1106,2026-06-25,Mid-market,Belgium,Won,No decision / status quo,Customer portal,122
+D-1021,2026-06-26,Enterprise,Nordics,Lost,FieldPilot,Price,393
+D-1020,2026-06-28,Mid-market,Netherlands,Lost,No decision / status quo,Schedule breaks daily / replanning effort,38

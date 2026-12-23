@@ -1,0 +1,3 @@
+bet,stage,owner,team,people_now,people_next,spend_now,spend_next,arr,depends_on,business_case,needle,underserved,differentiated,capability,purpose,note
+Example core product,core,Name,Team A,20,20,300,320,10000,,,strong,medium,strong,strong,strong,
+Example new bet,new,Name,Team B,0,5,0,40,,Team A (shared API),link to business case,medium,strong,medium,strong,strong,

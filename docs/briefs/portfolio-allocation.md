@@ -5,7 +5,7 @@
 | **Pack and domain** | `pm-leadership` · product-leadership |
 | **Levels** | Head of Product, VP Product, CPO (used most by VP and CPO) |
 | **Phase** | Later (backlog), from `catalog.yaml` |
-| **Status** | Brief drafted 18 Dec 2026 with source input from an Andy Jassy interview (below); not yet built |
+| **Status** | Brief drafted 18 Dec 2026 with source input from an Andy Jassy interview (below); built 23 Dec 2026 as [`skills/portfolio-allocation`](../../skills/portfolio-allocation/SKILL.md) |
 
 ## Job to be done
 When a product leader runs several products or bets at different stages, they want to decide which bets to start, keep funding, change or stop, and how to spread money, people and their own attention across them, so the portfolio grows the company without starving the core or dragging out bets that can't win.

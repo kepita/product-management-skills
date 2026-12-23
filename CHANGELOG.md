@@ -5,6 +5,7 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- `portfolio-allocation`, the first skill of the `pm-leadership` pack, built from its brief ahead of its phase: a bet filter (needle, underserved, differentiated, capability, purpose), separable teams, a persistence test for struggling bets, a capacity-checked investment mix, and the leader's attention plan including culture. `portfolio_mix.py` reports the mix by stage and checks capacity, dependencies, missing business cases and weak filter ratings. Reference company gains a 2027 bet register, the Kestrel Pay proposal and a leadership time analysis.
 - Phase 5 skills, in the `pm-grow` pack:
   - `post-launch-review`: results against the pre-launch targets, guardrails and business case, with attribution, early-read labels and a scale, iterate, stop or wait decision.
   - `tracking-plan`: question-led event design, naming and privacy rules, QA checklist and dashboard spec; `tracking_plan_lint.py` finds naming problems, duplicate meanings, personal data and unlinked events.
@@ -39,7 +40,7 @@ All notable changes to this library are documented here. The format follows [Kee
   - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.
   - `red-team-review`: multi-perspective critique of product documents, with an evidence audit, a verdict and ranked fixes.
   - Four test cases per skill, built on the reference company.
-- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%; `post-launch-review` 100% vs 81%, `tracking-plan` 100% vs 68%, `ab-test` 100% vs 94%, `product-analytics` 100% vs 100%, `growth-and-retention` 100% vs 83%.
+- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%; `post-launch-review` 100% vs 81%, `tracking-plan` 100% vs 68%, `ab-test` 100% vs 94%, `product-analytics` 100% vs 100%, `growth-and-retention` 100% vs 83%; `portfolio-allocation` 95% vs 81%.
 - The plan for the library ([PLAN.md](PLAN.md)): 52 skills in 10 domains, a 21-skill first wave, packs, role guides, quality approach and roadmap.
 - Repository foundations (Phase 0):
   - skill catalog (`catalog.yaml`)

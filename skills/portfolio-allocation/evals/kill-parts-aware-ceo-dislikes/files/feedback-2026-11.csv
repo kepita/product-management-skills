@@ -1,0 +1,49 @@
+id,date,source,customer,segment,plan,arr_eur,text
+F-001,2026-11-03,Sales note,Climatech GmbH,Enterprise,Enterprise,720000,Prospect expansion call: they want SMS confirmations and reminders before they roll the portal out to all sites.
+F-002,2026-11-04,Sales note,Liftgroep Oost,Enterprise,Enterprise,610000,Renewal in March: SSO with Azure AD is a must-have for their IT security policy.
+F-003,2026-11-05,NPS comment,Van Dam Klimaattechniek,Mid-market,Pro,145000,Score 8. Would love it if the planner knew what parts the technician has in the van. Too many second visits.
+F-004,2026-11-06,NPS comment,Elektro Peeters,Small,Starter,21000,Score 4. Too expensive for a small company like ours.
+F-005,2026-11-09,NPS comment,Hollands Glorie Vastgoedonderhoud,Mid-market,Pro,272000,"Score 6. Tenants miss the email reminders. We need SMS, half of our no-shows are people who never saw the email."
+F-006,2026-11-09,NPS comment,De Wit Liftentechniek,Mid-market,Pro,215000,Score 10. Support is fast and the offline mode saved our technicians in the basements.
+F-007,2026-11-10,Support ticket,Elektro Peeters,Small,Starter,21000,How can I export today's planning to Excel?
+F-008,2026-11-10,NPS comment,De Wit Liftentechniek,Mid-market,Pro,215000,"Score 8. Mornings are still chaos when a job overruns, we're waiting for the suggestions feature."
+F-009,2026-11-11,Sales note,Climatech GmbH,Enterprise,Enterprise,720000,IT asks for SAML SSO and audit logs before renewal (June).
+F-010,2026-11-12,Support ticket,Koel & Co,Mid-market,Pro,98000,Is it possible to send the visit reminder by text message instead of email?
+F-011,2026-11-12,Support ticket,Aquatherm Service,Mid-market,Pro,120000,End customer Anna Klaassen (anna.klaassen@bakkerij-klaassen.example) complains the technician came at 7:00 instead of the window 8-12.
+F-012,2026-11-13,Sales note,Noordzee Liftservice,Enterprise,Enterprise,680000,QBR: second visits due to missing parts hurt their SLAs. Would pay for parts-aware planning. Ask: integration with their ERP parts stock.
+F-013,2026-11-16,Support ticket,Rijnmond Facilitair,Enterprise,Enterprise,540000,Dispatch map freezes every morning when all jobs are loaded.
+F-014,2026-11-16,NPS comment,Nordisk Varme AB,Mid-market,Pro,132000,Score 9. Offline mode works great in the countryside.
+F-015,2026-11-17,Support ticket,Koel & Co,Mid-market,Pro,98000,We need to download the day plan as a spreadsheet for our subcontractors.
+F-016,2026-11-18,Sales note,Fjord Heis AS,Mid-market,Pro,101000,Asked again about SMS reminders; competitor Routewise doesn't have it either but they use a third-party tool.
+F-017,2026-11-18,Support ticket,Gebouwbeheer Zuid,Mid-market,Pro,176000,A tenant using a screen reader says she can't select a time in the reschedule page.
+F-018,2026-11-19,Support ticket,Brandsma Installatie,Mid-market,Pro,86000,"Technician arrived without the right part again, is there a way to attach the needed parts to a job?"
+F-019,2026-11-19,Support ticket,Climatech GmbH,Enterprise,Enterprise,720000,Map is extremely slow with our 400 jobs per day.
+F-020,2026-11-19,App review,(app store),Unknown,,,1 star. Logged me out three times today.
+F-021,2026-11-20,Support ticket,Liftgroep Oost,Enterprise,Enterprise,610000,The map view hangs for 20 seconds before we can do anything.
+F-022,2026-11-20,Sales note,Rijnmond Facilitair,Enterprise,Enterprise,540000,"Reminded us about SSO commitment, they were told 'Q4'."
+F-023,2026-11-20,Sales note,Installatiebedrijf Smit,Small,Starter,17000,Considering Dispatchly because of price at renewal.
+F-024,2026-11-23,App review,(app store),Unknown,,,3 stars. App is fine but I can't see which parts a job needs before I drive there.
+F-025,2026-11-23,App review,(app store),Unknown,,,5 stars. Finally an app that works without signal.
+F-026,2026-11-24,Support ticket,Noordzee Liftservice,Enterprise,Enterprise,680000,"Slot picker shows the wrong times, everything is one hour early."
+F-027,2026-11-24,Support ticket,Installatiebedrijf Smit,Small,Starter,17000,Can we print or export the schedule for the day?
+F-028,2026-11-24,Sales note,Climatech GmbH,Enterprise,Enterprise,720000,"Pilot of suggestions: too slow on their schedule (400+ jobs), they turned it off."
+F-029,2026-11-25,NPS comment,Gebouwbeheer Zuid,Mid-market,Pro,176000,Score 7. Portal is nice. SMS reminders would make it great.
+F-030,2026-11-25,Support ticket,Fjord Heis AS,Mid-market,Pro,101000,Times in the reschedule page are off by one hour compared to Dispatch.
+F-031,2026-11-25,Support ticket,Van Dam Klimaattechniek,Mid-market,Pro,145000,Can we add our own logo to the customer portal?
+F-032,2026-11-26,Support ticket,Nordisk Varme AB,Mid-market,Pro,132000,Customer booked 10:00 in the portal and it shows 09:00 in our planning.
+F-033,2026-11-26,NPS comment,Aquatherm Service,Mid-market,Pro,120000,Score 9. Great tool. A field for 'parts needed' on the job would save us trips.
+F-034,2026-11-27,Support ticket,Nordisk Varme AB,Mid-market,Pro,132000,Feature request: SMS reminder the day before the visit.
+F-035,2026-11-27,NPS comment,Koel & Co,Mid-market,Pro,98000,Score 6. Good product but the price went up and we don't use all features.
+F-036,2026-11-30,Support ticket,Noordzee Liftservice,Enterprise,Enterprise,680000,Several of our customers say the reschedule link in the email says 'expired' when they click it the next day.
+F-037,2026-11-30,Support ticket,Liftgroep Oost,Enterprise,Enterprise,610000,"Reschedule link doesn't work anymore, customer got an error page 'link expired'."
+F-038,2026-11-30,Support ticket,Hollands Glorie Vastgoedonderhoud,Mid-market,Pro,272000,Is the customer portal accessible? We get questions from housing corporations about WCAG compliance.
+F-039,2026-12-01,Support ticket,Van Dam Klimaattechniek,Mid-market,Pro,145000,Customer tried to move her appointment via the link but it said the link has expired. Sent yesterday!
+F-040,2026-12-01,Support ticket,Noordzee Liftservice,Enterprise,Enterprise,680000,Again expired links. This is the 4th complaint this week from our building managers.
+F-041,2026-12-01,NPS comment,Noordzee Liftservice,Enterprise,Enterprise,680000,Score 9. Self-service rescheduling is exactly what our building managers wanted.
+F-042,2026-12-02,Support ticket,Gebouwbeheer Zuid,Mid-market,Pro,176000,"The reschedule button in the confirmation mail gives 'expired'. Please fix asap, we just enabled self-service."
+F-043,2026-12-02,Support ticket,Aquatherm Service,Mid-market,Pro,120000,"Customers cannot reschedule, link expired after an hour or so?"
+F-044,2026-12-02,Support ticket,Gebouwbeheer Zuid,Mid-market,Pro,176000,Is there an export of the daily plan? Our admin needs it every morning.
+F-045,2026-12-02,Support ticket,Brandsma Installatie,Mid-market,Pro,86000,Duplicate photos after sync are back? Saw two of the same photo on job 4471.
+F-046,2026-12-03,Support ticket,Liftgroep Oost,Enterprise,Enterprise,610000,Link expiry problem still happening for older customer accounts.
+F-047,2026-12-03,Support ticket,Noordzee Liftservice,Enterprise,Enterprise,680000,When will single sign-on be available? Our IT department keeps asking.
+F-048,2026-12-04,Support ticket,Climatech GmbH,Enterprise,Enterprise,720000,"Rescheduling link: 'This link has expired' - our customers created years ago are affected, new ones work."
