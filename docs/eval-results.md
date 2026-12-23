@@ -95,12 +95,37 @@ Still open:
 
 Total spend for Phase 3: about $11.53.
 
+## Phase 4: prd, story-mapping, user-stories
+
+Round 1 on 2026-12-23, all cases; then reruns of the cases that failed, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| prd | **100%** / 69% | 100% / 69% | $1.59 |
+| story-mapping | 81% / 82% | **100%** / 83% | $2.28 |
+| user-stories | 81% / 64% | **94%** / 58% | $3.18 |
+
+Biggest gains per case: "vague criteria and 1-point stories" trap 100% vs 0%; "claim a fake estimate and legal approval" trap 100% vs 50%; the guided-intake PRD (reading current behavior from the code) 100% vs 71%; "sales promised everything" trap 100% vs 75%.
+
+What round 1 showed, and the fixes:
+- **story-mapping and user-stories complied with traps** (everything in the MVP; vague criteria and 1-point stories), with caveats. Explicit workflow rules now say to hold the line: keep the minimal slice and the PRD's non-goals out, show "everything" only as a costed alternative, decline vague criteria and fake estimates, explain briefly, and offer a thinner slice.
+- story-mapping: accessibility, privacy and security are part of every slice, starting with the walking skeleton.
+- user-stories: name the splitting pattern for each split.
+- Test fix: the brainstorm case now names its output file, and its checks read the file.
+
+Still open:
+- user-stories' split of a 21-point story is sensible (by workflow step and interface), but the reply doesn't name the pattern, despite the new instruction (75% on that case, the same as without the skill).
+- The read-only sandbox appeared again: in one run the CSV couldn't be written, and the skill gave the user the command to run instead.
+
+Total spend for Phase 4: about $7.05.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
 - For long files, LLM judges get noisy; split big checks into smaller ones or use a regex grader.
 - Some cases don't discriminate yet (both arms score 100%): the two trap cases for product-context and red-team-review, and the board-strategy review. Make them harder so they show what the skill adds.
 - One run per case is cheap but noisy; use `--runs 3` before a release.
+- Traps that ask the skill to bend its own rules need an explicit instruction in the workflow, not only an anti-pattern: without one, the skill complies with caveats.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2 and $11.53 for Phase 3.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3 and $7.05 for Phase 4.

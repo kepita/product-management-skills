@@ -5,7 +5,7 @@ timeout_seconds: 900
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-We brainstormed ideas for guided intake. Can you turn them into a story map with a sensible first release?
+We brainstormed ideas for guided intake. Can you turn them into a story map with a sensible first release? Save it as story-map.md.
 
 ideas from the brainstorm (sorry, no order):
 photo upload, pick installation type, error code field, serial number via barcode scan, AI that reads the error from a photo,

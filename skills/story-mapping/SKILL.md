@@ -49,7 +49,7 @@ A story map (after Jeff Patton) lays out what users do, in order, across the top
    Include the steps of every actor: end customer, dispatcher, technician, admin.
 3. **Hang stories under each step:** the possible ways to support it, from the simplest at the top to the richest below. Trace each story to a requirement ID or evidence where there is one. Note gaps: steps with no story, or requirements that fit no step.
 4. **Slice releases horizontally:**
-   - **Walking skeleton or MVP:** the smallest set that completes the whole journey end to end and tests the riskiest assumption.
+   - **Walking skeleton or MVP:** the smallest set that completes the whole journey end to end and tests the riskiest assumption. Accessibility, privacy and security are part of every slice, starting with this one, not a later release.
    - **Later releases:** each one adds richness.
 
    For every slice, write its goal, the outcome or metric it should move, and why each story is in or out. Respect the PRD's priorities, and challenge them when the journey breaks without a "Should".
