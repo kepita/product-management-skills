@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-Levers have impact estimates with a stated formula or assumptions and a range.
+The top-ranked levers have impact estimates with a stated formula or assumptions and a range (a lower-ranked lever may be marked [TBD] with a reason).

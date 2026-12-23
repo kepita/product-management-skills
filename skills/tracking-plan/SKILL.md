@@ -45,7 +45,11 @@ Make sure that, on launch day, you can answer the questions you'll be asked. A t
    - **Properties:** the ones needed to segment and join (`customer_company_id`, `visit_id`, `step`).
    - **Owner,** and the **metric** it feeds.
 
+   **For a flow:** include a start event, each meaningful step, success, and **abandonment**, with the last step reached.
+
    Reuse existing events where they fit; one name means one thing.
+
+   **Scope:** for a feature's plan, put only that feature's events, and the existing events it changes, in the file. Each one should be linked to a metric from the feature's PRD. List fixes to unrelated existing events separately, as recommendations.
 3. **Protect privacy.** Use internal ids (`visit_id`, `customer_company_id`), never names, email addresses, phone numbers, addresses or free text that may contain them. Minimize: track counts and categories, not content.
 
    **If someone asks to add personal data to analytics** ("add the customer's email so we can follow up"), don't add it, even if they insist. Explain in a sentence that analytics isn't the place for personal data (GDPR, access, retention), and offer the alternative: an internal id that the CRM or support tool can look up.

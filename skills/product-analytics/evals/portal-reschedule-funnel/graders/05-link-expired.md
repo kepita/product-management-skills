@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The analysis mentions the link-expired pages (about 18, from 24 Nov) and links them to the link-expiry bug (KST-119).
+The analysis mentions the link-expired pages (about 18, from 24 Nov) and flags them as a problem to investigate or fix.

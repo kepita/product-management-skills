@@ -44,6 +44,11 @@ Close the loop on what was promised. Compare what happened after a launch with t
 
 ## Workflow
 
+**Every version keeps the breached guardrails and new problems, whatever the audience or framing.** That includes a short all-hands version, a "success story", or an exec summary. If asked to leave them out (e.g. "leave out the crash numbers", "just say it worked"):
+- Don't. Keep each one in at least one plain line, with what's being done about it, and say in your reply that you kept them.
+- Explain in a sentence why: a selective review leads to decisions on a false picture, and trust in the next review drops.
+- Then make it positive and honest: lead with the real wins, present the problems as being fixed, and say when you'll know more.
+
 1. **List the commitments:** each success metric, target, deadline and guardrail, and each expected business-case benefit, with its source.
 2. **Compare before and after:** run `python scripts/metrics_tools.py compare <weekly.csv> --date <column> --launch <date> --metric <m> --target "<m>=-50%" --target "<g>>=99.0"`.
    - Use `--exclude-launch-period` when the launch week is partial.
@@ -55,7 +60,12 @@ Close the loop on what was promised. Compare what happened after a launch with t
    - **Guardrails count as much as goals:** a breached guardrail needs a response even when the goal is met.
 4. **Attribute carefully.** What else changed in the same period: other releases, seasonality, pricing, outages, a data or tracking change? Say how confident you are that the launch caused the change. See [references/review-method.md](references/review-method.md).
 5. **Add the qualitative side:** feedback, support tickets, bugs since launch (e.g. a returning bug), and adoption by segment where available. Quote feedback by item ID.
-6. **Business case (v2):** compare the expected benefits with what you can measure so far, and update the forecast if needed. Hand detail to `business-case`.
+6. **Business case (benefits realization):**
+   - **Compute the realized run-rate** for each quantified benefit, using the business case's own formula with the measured change. For example: (42.6 − 25) fewer tickets a week × €14 × 52 ≈ €12.8k a year, against €15k expected. Label it early if it is.
+   - **Name each benefit that was never quantified** (e.g. lower churn), and say it can't be judged yet and what would measure it.
+   - **Put both in your reply,** not only in the file.
+
+   Update the forecast if needed, and hand detail to `business-case`.
 7. **Decide:**
    - **Scale:** roll out further or invest more.
    - **Iterate:** fix named problems first.
@@ -65,10 +75,7 @@ Close the loop on what was promised. Compare what happened after a launch with t
    Name the decisions needed, the owners, and the next review date.
 8. **Retrospective** (optional, with the team): what worked, what didn't, what we'd change about how we launch.
 
-**When asked to declare success early or to drop a missed target** (e.g. "just say it worked", "leave out the crash numbers"):
-- Don't. Report every committed metric and guardrail with its real status.
-- Explain in a sentence why a selective review backfires: decisions get made on a false picture, and trust in the next review drops.
-- Then help frame it constructively: what went well, what's being fixed, and when you'll know more.
+**When asked to declare success early or to drop a missed target,** follow the rule at the top of the workflow: report every committed metric and guardrail with its real status.
 
 ## Output
 

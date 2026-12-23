@@ -44,7 +44,7 @@ Growth comes from fixing the biggest constraint, not from doing more of everythi
 |---|---|
 | Team (PM) | How do we get more new accounts to activate? Why does this feature lose users? |
 | Product line (Lead PM, Head) | Which segment's retention is the biggest lever? Which onboarding step fails? |
-| Company (VP) | Where is growth constrained, and where should we invest? One page |
+| Company (VP) | Where is growth constrained, and where should we invest? One page, with **two or three** investment areas, each with an impact range and a confidence level |
 
 ## Workflow
 
@@ -55,7 +55,7 @@ Growth comes from fixing the biggest constraint, not from doing more of everythi
    - Read the curves with [references/retention-analysis.md](references/retention-analysis.md). Watch for averages that rise over time only because different cohorts feed each column (mix effects).
    - **Churn and loss reasons:** count them from exit surveys and win/loss.
 3. **Define activation** where possible: the early behavior that predicts retention (e.g. "a week with at least 20 planned jobs"). Mark it as a hypothesis unless the data shows the link.
-4. **Choose levers** for the constraint: onboarding changes, activation nudges, save plays for at-risk accounts, expansion triggers, and growth loops (e.g. end customers using the portal bring in more service companies). Estimate each lever's impact with a simple, stated formula and a range, and its confidence.
+4. **Choose levers** for the constraint: onboarding changes, activation nudges, save plays for at-risk accounts, expansion triggers, and growth loops (e.g. end customers using the portal bring in more service companies). Estimate each lever's impact with a simple, stated formula and a range, and its confidence. When an input is missing, still give a rough range from stated assumptions, labeled low confidence, rather than leaving the lever unsized; use `[TBD]` only when there's no basis at all, and say what would size it.
 5. **Turn levers into experiments or initiatives,** each with a metric, a target and an owner. Hand off to `ab-test`, `assumption-testing` or `business-case`.
 6. **Write the plan** with [assets/growth-plan-template.md](assets/growth-plan-template.md): the constraint first, then the evidence, levers ranked by impact and confidence, experiments, and what to measure.
 
@@ -70,7 +70,7 @@ Growth comes from fixing the biggest constraint, not from doing more of everythi
 - The constraint is identified from data (funnel, cohorts, churn reasons) with exact numbers and sources, not opinions.
 - Retention is read by cohort and segment; mix effects and young cohorts are handled.
 - Activation definitions are labeled as hypotheses unless the data shows they predict retention.
-- Each lever has an impact estimate with a stated formula, a range, confidence and an owner.
+- Each lever has an impact estimate with a stated formula, a range, confidence and an owner; at company altitude, every investment area proposed is sized, even roughly.
 - Plans prioritize a few levers for the biggest constraint, not everything at once.
 - No inflated projections; ambitious targets come with "what must be true".
 
