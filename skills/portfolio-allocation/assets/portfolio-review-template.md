@@ -20,10 +20,10 @@ upstream: []
 |---|---|---|---|---|---|
 
 ## Bet filter
+Each cell: the rating, then the key evidence and its source, e.g. "Strong: top loss reason, 23 of 41 (win/loss H1)".
+
 | Bet | Needle | Underserved | Differentiated | Capability | Purpose | Call |
 |---|---|---|---|---|---|---|
-
-[Evidence and sources for each rating, below or in an appendix.]
 
 ## Persist, change or stop
 | Bet | Questions still hold? | Classification | Call | What changes | Review date | Reversal signal |

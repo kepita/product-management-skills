@@ -68,7 +68,7 @@ Help a product leader run a portfolio of bets. Decide which ones to enter, fund,
    - **Capability:** do we have the expertise, or can we get it quickly?
    - **Purpose:** does it serve the company's unifying customer purpose?
 
-   Rate each question strong, medium, weak or unknown, with the evidence and its source. Conviction alone isn't evidence; "unknown" is an honest answer and becomes a question to resolve.
+   Rate each question strong, medium, weak or unknown, with the evidence and its source. Put the key evidence in the scorecard cell itself, next to the rating, so the table can be read on its own. Conviction alone isn't evidence; "unknown" is an honest answer and becomes a question to resolve.
 
    **Table-stakes work** (for example security or compliance features that customers require) isn't judged on differentiation. Judge it on the revenue at risk, with dates.
 3. **Check separability,** using [references/separable-teams.md](references/separable-teams.md). Can each bet have its own team, with an engineering, product and business owner, without waiting on other teams' roadmaps? Name each dependency that would make a bet a victim of other priorities, and propose how to remove it. Separable teams make it possible to "default to yes" to strong bets, as long as capacity exists to fund them. Hand org detail to `product-org-design`.
