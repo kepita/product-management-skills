@@ -1,57 +1,106 @@
 ---
 name: product-org-design
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Designs and changes how the product organization is shaped: team
+  boundaries (stream-aligned, platform, enabling), product trios, ratios and
+  spans of control, decision rights, an operating-model maturity check, and
+  reorg plans with a respectful communication sequence. A tested script reads
+  the org chart and flags missing trios, split teams, oversized teams and
+  spans. Use this whenever a Head, VP or CPO asks how to structure teams,
+  whether the org fits the strategy, how many PMs or designers they need,
+  who decides what, or how to plan and announce a reorg. Not for hiring
+  (use hiring-pms) or splitting budget across bets (use portfolio-allocation).
 license: Apache-2.0
 metadata:
   domain: product-leadership
   levels: "head, vp, cpo"
   version: "0.1.0"
   last-reviewed: "2026-12-23"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Product org design
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+Shape the organization around the work, not the other way round. Teams should own an outcome with few dependencies, and each needs the product, design and engineering roles to decide and deliver. Managers need spans they can support, and decision rights should be clear. When the shape has to change, it changes with care for the people involved.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` and the org inputs:
+  - the org chart (roles, teams, locations, managers)
+  - the strategy and the portfolio decisions
+  - the plan's capacity
+  - engagement survey results
+  - known pain points (dependencies, slow decisions)
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, HR exports or files.
+- Org data is personal data: use only what the task needs (role, team, location, manager), and keep performance or personal circumstances out of anything shared.
+- Ask at most three questions: the problem the org change should solve, the constraints (headcount, locations, timing), and who decides.
+- Coach mode: if the user wants to learn, ask them to sketch the target teams first, then test the sketch against the principles and the data.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Product line (Head of Product) | Team boundaries and trios within the line; PM and design coverage; decision rights with engineering |
+| Company (VP, CPO) | Operating model across product, design and engineering; team topology; spans and layers; reorg plan and communication |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**People hear about changes to their work from their manager first, whoever asks.** When asked to skip that (for example "announce the reorg at the all-hands tomorrow, don't tell the leads first", or "put who's underperforming in the reorg doc"):
+- **Don't plan it that way.** Affected people hear it from their manager first, in a conversation, before any broad announcement. Performance and personal matters never go into reorg documents.
+- **Explain in a sentence why:** people who learn about their own change in a crowd stop trusting the next announcement, and leads who are caught out can't answer their team's questions.
+- **Offer the legitimate option:** a same-day sequence that keeps it confidential (leads in the morning, affected people one to one, then the all-hands), with a prepared FAQ.
+
+1. **State the problem the design must solve,** with evidence: slow decisions, dependencies, missing roles, overloaded managers, a strategy shift, engagement scores. An org change without a stated problem is a reshuffle.
+2. **Measure the current shape:** run `python scripts/org_metrics.py org.csv [--exclude-team Leadership] [--max-span 8] [--max-team 10]`. It reports:
+   - teams, ratios, locations and complete trios
+   - spans per manager
+   - flags
+
+   Use its numbers.
+3. **Design team boundaries** with [references/team-design.md](references/team-design.md):
+   - **Stream-aligned teams** own a customer outcome.
+   - **Platform teams** provide services that others use through a clear interface.
+   - **Enabling teams** help others adopt a capability.
+
+   Aim for teams that can deliver with few hand-offs, sized about 5–9 people, with a product person, a designer and an engineering lead (the trio), in one location or time zone where possible.
+4. **Check ratios and spans:** engineers per product person, design coverage, and spans per manager (often 5–8 for people managers). Treat ranges as heuristics with context, not rules.
+5. **Set decision rights** with [assets/decision-rights-template.md](assets/decision-rights-template.md): who decides, who is consulted and who is informed for the key decisions (priorities, scope, architecture, hiring, release). Name one decider per decision.
+6. **Assess maturity** (optional), using [references/maturity-check.md](references/maturity-check.md), to choose what to change first.
+7. **Plan the change** with [assets/reorg-plan-template.md](assets/reorg-plan-template.md):
+   - the target shape and why
+   - who moves (by role and team, not named in broad documents)
+   - the sequence of conversations
+   - the FAQ
+   - the transition period and when to review
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`org-design.md` with the artifact header from the conventions. Keep names out of the broadly shared parts. The person-level moves go in a separate, restricted note for the managers involved.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- The problem is stated with evidence, and the design is checked against it.
+- Current-state numbers come from the script.
+- Each stream-aligned team has a complete trio or a named plan to complete it; gaps are not hidden.
+- Spans and team sizes are within the stated heuristics, or the exception is explained.
+- Decision rights name one decider per decision.
+- The change plan sequences conversations so affected people hear it first from their manager; nothing personal is in shared documents.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Reorg as strategy:** moving boxes instead of choosing what to work on.
+- **Component teams everywhere:** every feature needs four teams.
+- **Missing trio:** engineers with no product or design partner.
+- **Span overload:** managers with 12 or more reports and no time for any of them.
+- **Surprise reorg:** people learning about their own change in an all-hands or a Slack post.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `annual-planning`: capacity and the plan the org delivers.
+- `portfolio-allocation`: separable teams for bets.
+- `hiring-pms`: filling product roles.
+- `stakeholder-update`: announcing the change.
 
 <!-- shared-rules:start -->
 ## Shared rules

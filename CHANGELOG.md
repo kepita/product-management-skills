@@ -5,6 +5,13 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- The rest of the `pm-leadership` pack, built ahead of its phase:
+  - `product-financials`: unit economics, headcount cost and run-rate, product P&L allocations, ROI across bets, and an R&D capitalization primer; `unit_economics.py` computes CAC, payback, NRR, LTV with a capped life, and the Rule of 40.
+  - `annual-planning`: process and calendar, top-down frame and bottom-up asks, a visible cut line with the floor funded first, dependency resolution and the plan narrative; `plan_reconcile.py` funds asks in rank order within capacity and flags broken dependencies and unfunded goals.
+  - `product-org-design`: team types and trios, ratios and spans, decision rights, a maturity check, and reorg plans where people hear first from their manager; `org_metrics.py` reads the org chart and flags gaps.
+  - `board-and-exec-comms`: board sections, narrative memos, QBRs and investor updates, with last meeting's commitments tracked, bad news stated plainly and a tough-questions bank.
+  - `product-due-diligence`: a checklist, red flags with severity, information requests, a recommendation with conditions and a 100-day plan; `dd_checks.py` screens licences and customer concentration.
+  - Reference-company data: the 2026 P&L, 2027 planning asks and draft goals, an org chart, board prep notes and the PartsLink data room. Signups in the activation funnel were rescaled to match win/loss.
 - `portfolio-allocation`, the first skill of the `pm-leadership` pack, built from its brief ahead of its phase: a bet filter (needle, underserved, differentiated, capability, purpose), separable teams, a persistence test for struggling bets, a capacity-checked investment mix, and the leader's attention plan including culture. `portfolio_mix.py` reports the mix by stage and checks capacity, dependencies, missing business cases and weak filter ratings. Reference company gains a 2027 bet register, the Kestrel Pay proposal and a leadership time analysis.
 - Phase 5 skills, in the `pm-grow` pack:
   - `post-launch-review`: results against the pre-launch targets, guardrails and business case, with attribution, early-read labels and a scale, iterate, stop or wait decision.

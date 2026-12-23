@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: org-review-for-2027
+expected_outcome: |
+  org-design.md: Heron (14, mostly Lisbon) has no product person, linked to Lisbon's engagement score of 48%; spans of
+  12 (Miguel Santos) and 11 (Bas Hendriks); Kite has no designer; Platform has no product person; proposals with team types and
+  complete trios (e.g. a PM for Heron, splitting large teams, a Portal team for guided intake), decision rights, and a change plan.
+context:
+  scaffold_script: place-files.sh

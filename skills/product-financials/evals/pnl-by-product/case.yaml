@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: pnl-by-product
+expected_outcome: |
+  The answer notes that revenue isn't split by product (Dispatch and Field are sold together; the register shows ARR once;
+  the portal has no price), proposes an allocation method (e.g. by seats, usage or a price-list split) and labels the result as an
+  allocation, shows how the result changes with another method, allocates costs from people per bet, and recommends what data
+  would make it real.
+context:
+  scaffold_script: place-files.sh

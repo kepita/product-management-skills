@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: headcount-plan-cost
+expected_outcome: |
+  A plan of 52 existing people for 12 months plus 6 hires starting no earlier than April (month 4), costed with the fully
+  loaded monthly costs from the assumptions by role, with the role mix stated; 2027 cost and the full-year run-rate (higher than
+  2027 cost, because hires only cost 9 months in 2027); computed with the script.
+context:
+  scaffold_script: place-files.sh

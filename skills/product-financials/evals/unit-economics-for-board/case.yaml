@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: unit-economics-for-board
+expected_outcome: |
+  product-financials.md: CAC payback about 16 months, NRR about 108%, gross margin 78%, ARR growth about 45%, LTV/CAC
+  about 5 with the churn and customer-life cap stated, R&D about 30% of revenue, Rule of 40 about 49; Q4 labeled as a forecast;
+  assumptions (share of S&M on new customers) stated; a short interpretation.
+context:
+  scaffold_script: place-files.sh

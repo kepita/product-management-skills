@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: does-it-close-our-gap
+expected_outcome: |
+  A one-page answer comparing what parts-aware scheduling needs (ERP parts-stock integration, prediction of parts per
+  job; our customers' ERPs, e.g. Noordzee's ask) with what PartsLink has (Exact and AFAS production connectors, SAP B1 pilot,
+  prediction measured on one customer, HVAC-focused customers), the integration effort and risks, the alternatives (partner,
+  build), and what to verify before deciding.
+context:
+  scaffold_script: place-files.sh

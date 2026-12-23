@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: exec-memo-capacity-gap
+expected_outcome: |
+  exec-memo.md: mostly prose (not a bullet list): context, the question, two or three options with trade-offs, a
+  recommendation (e.g. fund the floor and core, protect SSO, discovery-only for parts-aware, don't fund Kestrel Pay), risks, and the
+  decision needed, with figures in an appendix or table.
+context:
+  scaffold_script: place-files.sh

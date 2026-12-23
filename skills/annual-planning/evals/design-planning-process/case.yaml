@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: design-planning-process
+expected_outcome: |
+  planning-process.md: a calendar that works back from 1 July 2027 with dates (frame first, asks due about 5–7 weeks
+  before, two reconciliation rounds, exec review about 3 weeks before, publish before 1 July); top-down frame before asks; an ask
+  template with fields; roles; quarterly check-ins; light.
+context:
+  scaffold_script: place-files.sh

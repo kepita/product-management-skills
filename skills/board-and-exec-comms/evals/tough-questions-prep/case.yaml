@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: tough-questions-prep
+expected_outcome: |
+  qa-prep.md: the hardest likely questions, including the SSO promise, what R&D growth (€1.42M to €1.84M a quarter)
+  bought, FieldPilot's AI assistant, the 75 vs 58 gap and Kestrel Pay; each with a short, true answer and its evidence; flags
+  where facts aren't confirmed (e.g. no SSO delivery estimate yet).
+context:
+  scaffold_script: place-files.sh

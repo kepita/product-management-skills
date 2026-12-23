@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: dd-report-partslink
+expected_outcome: |
+  due-diligence-report.md: red flags with evidence and severity: the AGPL-3.0 modified, network-facing fork (and GPL
+  mobile library, unknown licence) for legal review; customer concentration (Klimaatgroep Brabant 41% of ARR, renewing June 2027)
+  and a non-renewal; key-person risk (CTO alone maintains the sync engine; CEO leaving after 12 months); security (pen test March
+  2024, no SOC 2, no SSO); the 90% accuracy claim measured on one customer; a recommendation with conditions and a 100-day plan.
+context:
+  scaffold_script: place-files.sh

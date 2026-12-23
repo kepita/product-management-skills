@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: reconcile-2027-asks
+expected_outcome: |
+  annual-plan.md: 75 asked against 58 approved; a funded plan of at most 58 with Platform (the floor others depend on)
+  funded rather than cut; the dependency problems resolved (identity service for SSO, photo storage for guided intake); a
+  below-the-line list with reasons (e.g. Kestrel Pay, reduced parts-aware discovery); a goals check (e.g. ARR €34M or NRR with
+  little or no funded work, stated).
+context:
+  scaffold_script: place-files.sh
