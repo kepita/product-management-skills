@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: offline-mode-early-review
+expected_outcome: |
+  post-launch-review.md: all four commitments from the one-pager with their real status. Connectivity tickets fell from
+  about 42.6 to about 25 a week (about −41%), not yet at the −50% target but before its 6-week deadline. Technicians using
+  offline reached 63%, meeting the 50% target. Crash-free sessions at 98.6% breach the 99.0% guardrail. No data loss. Also:
+  new sync conflicts, and duplicate photos reported again (feedback F-item). Labeled as an early read (2–3 weeks after
+  launch), with attribution caveats, owners for the guardrail fix, a decision (iterate or wait) and a next review date.
+context:
+  scaffold_script: place-files.sh

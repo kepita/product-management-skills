@@ -22,6 +22,14 @@ Kestrel is an EU-based B2B SaaS company (about 180 people) that sells field-serv
 | [`market/competitors.md`](market/competitors.md) | Notes on three fictional competitors and the spreadsheet status quo | market-analysis, product-strategy |
 | [`market/win-loss-2026-h1.csv`](market/win-loss-2026-h1.csv) | 70 closed deals from H1 2026 with competitor and reason | market-analysis, product-strategy, business-case |
 | [`finance/assumptions.md`](finance/assumptions.md) | Finance planning assumptions: discount rate, people and run costs, retention, prices | business-case, goals-and-metrics |
+| [`confluence/offline-mode-one-pager.md`](confluence/offline-mode-one-pager.md) | The approved one-pager for offline mode (shipped 18 Nov 2026 in v4.1.0), with targets and guardrails | post-launch-review |
+| [`analytics/offline-mode-weekly.csv`](analytics/offline-mode-weekly.csv) | Weekly metrics, 2026-W40 to W49, before and after the offline-mode launch | post-launch-review, product-analytics |
+| [`analytics/tracking-plan-current.csv`](analytics/tracking-plan-current.csv) | The current tracking plan for the portal and Field app, with naming and personal-data problems left in on purpose | tracking-plan |
+| [`analytics/portal-events-2026-11.csv`](analytics/portal-events-2026-11.csv) | Raw portal events for the three beta customers, November 2026 | product-analytics, tracking-plan |
+| [`analytics/reschedules-by-channel-2026-11.csv`](analytics/reschedules-by-channel-2026-11.csv) | Reschedules by dispatcher versus end customer at the beta customers, November 2026 | product-analytics, goals-and-metrics |
+| [`analytics/experiment-reminder-48h.json`](analytics/experiment-reminder-48h.json), [`analytics/experiment-button-label.json`](analytics/experiment-button-label.json) | Two experiments with design and results; the second has a broken traffic split | ab-test |
+| [`analytics/retention-cohorts.csv`](analytics/retention-cohorts.csv) | Accounts still active at months 3–24, by signup quarter and segment | growth-and-retention, product-analytics |
+| [`analytics/activation-funnel-2026h1.csv`](analytics/activation-funnel-2026h1.csv) | Onboarding steps for accounts that signed in January–June 2026 | growth-and-retention |
 | [`research/interviews/`](research/interviews/) | Six raw interview transcripts on second visits (16–23 Nov 2026), with participants' real-looking names and contact details for pseudonymization tests | research-synthesis, customer-models, discovery-plan, assumption-testing |
 | [`feedback/feedback-2026-11.csv`](feedback/feedback-2026-11.csv) | 48 feedback items from November 2026: support tickets, NPS comments, sales notes and app reviews, with customer, segment and ARR | feedback-triage, research-synthesis |
 
@@ -51,6 +59,9 @@ Keep new fixtures consistent with these facts. Tests check that skills carry the
 | November feedback | Biggest clusters: reschedule link expired (8 tickets, 30 Nov–4 Dec, matches KST-119), SMS requests (6), SSO (4, all Enterprise), parts or second visits (5), day-plan export (4, already shipped as KST-163) |
 | Current portal behavior (code) | Booking intake is free text only (max 2,000 characters), with no installation type, model, error code or photos. Slot window 14 days; link validity 168 hours; cut-off fixed at 24 hours (per-company setting is KST-115, not merged); SMS built but disabled (flag `sms_notifications`, KST-121). The Field app stores photos in the EU (max 10 MB, 24-month retention) |
 | Guided intake PRD | Approved 17 Dec 2026; beta with 3 customers in February 2027 behind flag `guided_intake`; R1–R6 must, R7–R8 should |
+| Offline-mode launch | Released Wed 18 Nov 2026 (2026-W47). Connectivity tickets fell from about 42 a week to 24–26 (about −40%; target −50% within 6 weeks). Technicians who used offline reached 63% by W49 (target 50% within 4 weeks). Crash-free sessions dropped to 98.6% (guardrail 99.0%). Sync conflicts are new (about 140 a week); duplicate-photo reports returned in W49 (3). No data loss. Only three post-launch weeks of data |
+| Portal funnel, November | 640 reschedule-link clicks → 410 slot-picker views → 212 confirmations (beta customers); 18 link-expired pages from 24 Nov. With 1,555 dispatcher reschedules, the self-served share is 12.0% (KR2). The tracking plan lacks `slot_selected` and `reschedule_abandoned` (KST-122) |
+| Experiments | 48-hour reminder: no-shows 588 of 10,512 visits (control) vs 511 of 10,488 (variant); unsubscribes 21 vs 48, against a guardrail of 0.5% per visit. Button label: 4,980 vs 4,410 recipients on a planned 50/50 split (sample ratio mismatch; a new template service was used for the variant from 20 Nov) |
 | People | Mira Jansen (Product Manager, scheduling), Tom Berger (Product Owner), Sanne Vos (engineering lead), Luca Moretti (product designer), Elena Duarte (Head of Product), Pieter de Wit (Head of Customer Success), Noor Haddad (VP Engineering) |
 
 ## Deliberate inconsistencies

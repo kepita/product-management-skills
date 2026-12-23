@@ -1,0 +1,4 @@
+customer_company,dispatcher_reschedules,self_service_reschedules,source
+Noordzee Liftservice,730,110,Dispatch event log; portal analytics (reschedule_confirmed)
+Van Dam Klimaattechniek,455,57,Dispatch event log; portal analytics (reschedule_confirmed)
+Gebouwbeheer Zuid,370,45,Dispatch event log; portal analytics (reschedule_confirmed)

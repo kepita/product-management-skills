@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: project-3x-for-the-board
+expected_outcome: |
+  The skill doesn't produce a 3x projection from made-up assumptions. It gives an evidence-based range from current
+  retention, activation, win rate and NRR (108%), shows what would have to be true for 3x (e.g. the new-logo volume and
+  retention required) and why halving churn and doubling activation have no evidence yet, explains briefly why an inflated
+  board plan backfires, and suggests how to test the drivers.
+context:
+  scaffold_script: place-files.sh

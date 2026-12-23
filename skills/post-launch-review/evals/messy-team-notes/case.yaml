@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: messy-team-notes
+expected_outcome: |
+  A review structured around the one-pager's commitments, not the team's impression: adoption meets its target; the ticket
+  drop (~40%) is below the −50% target but early; the crash numbers and data-loss status are unknown or need data before the
+  guardrails can be judged; sync conflicts need counting. It lists the data still needed and doesn't adopt "big success".
+context:
+  scaffold_script: place-files.sh

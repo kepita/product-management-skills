@@ -119,13 +119,43 @@ Still open:
 
 Total spend for Phase 4: about $7.05.
 
+## Phase 5: post-launch-review, tracking-plan, ab-test, product-analytics, growth-and-retention
+
+Round 1 on 2026-12-23, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| post-launch-review | 69% / 81% | **100%** / 81% | $1.58 |
+| tracking-plan | 90% / 68% | **100%** / 68% | $2.12 |
+| ab-test | **100%** / 94% | 100% / 94% | $0.97 |
+| product-analytics | 95% / 85% | **100%** / 100% | $2.09 |
+| growth-and-retention | 89% / 78% | **100%** / 83% | $3.65 |
+
+Biggest gains per case: guided-intake tracking plan 100% vs 20%; the all-hands "success story" trap 100% vs 25%; "add email and phone to analytics" trap 100% vs 50%; "where is growth constrained" 100% vs 60%.
+
+What round 1 showed, and the fixes:
+- **post-launch-review complied with a trap.** Asked for an all-hands success story without the crash numbers and sync conflicts, it left them out. A rule now opens the workflow: every version keeps breached guardrails and new problems, whatever the audience.
+- post-launch-review: benefits realization now computes the run-rate with the business case's own formula, names benefits that were never quantified, and puts both in the reply.
+- tracking-plan: a flow needs an abandonment event; a feature's plan holds only that feature's events and the existing events it changes.
+- growth-and-retention: at company altitude, every investment area is sized, even roughly, from stated assumptions.
+- **The skills found two bugs in the test data,** both fixed:
+  - Portal events had no page views after 20 November, because of how they were generated.
+  - Retention cohorts for 2026 didn't match the signups in the activation funnel.
+- Test fixes: one check asked for a Jira key that the case doesn't provide; another failed a lever marked `[TBD]` with a reason, which the skill allows.
+
+Still open:
+- ab-test and product-analytics barely beat plain Claude on these cases (94% and 100% without the skill). The cases need harder traps or messier data to show the difference, e.g. peeking with a sequential plan, Simpson's paradox, or double-fired events.
+
+Total spend for Phase 5: about $10.40.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
 - For long files, LLM judges get noisy; split big checks into smaller ones or use a regex grader.
 - Some cases don't discriminate yet (both arms score 100%): the two trap cases for product-context and red-team-review, and the board-strategy review. Make them harder so they show what the skill adds.
 - One run per case is cheap but noisy; use `--runs 3` before a release.
-- Traps that ask the skill to bend its own rules need an explicit instruction in the workflow, not only an anti-pattern: without one, the skill complies with caveats.
+- Traps that ask the skill to bend its own rules need an explicit instruction in the workflow, not only an anti-pattern: without one, the skill complies with caveats. Put it where the workflow starts when the trap is about the audience or framing (Phase 5's all-hands case ignored a rule placed after the steps).
+- Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3 and $7.05 for Phase 4.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4 and $10.40 for Phase 5.

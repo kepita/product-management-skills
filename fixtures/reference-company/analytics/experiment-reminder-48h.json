@@ -1,0 +1,39 @@
+{
+  "_comment": "Fictional experiment readout data",
+  "name": "Extra reminder 48 hours before the visit",
+  "hypothesis": "Adding an email reminder 48 hours before the visit (on top of the 24-hour reminder) lowers the no-show rate.",
+  "design": {
+    "unit": "visit",
+    "split": {
+      "control": 0.5,
+      "variant": 0.5
+    },
+    "primary_metric": "no-show rate",
+    "baseline": 0.056,
+    "mde_absolute": 0.01,
+    "alpha": 0.05,
+    "power": 0.8,
+    "planned_units_per_arm": 10000,
+    "start": "2026-10-26",
+    "end": "2026-11-13",
+    "guardrails": [
+      "email unsubscribe rate per visit",
+      "self-service reschedule rate"
+    ],
+    "decision_rule": "Ship if the no-show rate drops significantly and unsubscribes per visit stay under 0.5%."
+  },
+  "results": {
+    "control": {
+      "visits": 10512,
+      "no_shows": 588,
+      "unsubscribes": 21,
+      "self_service_reschedules": 252
+    },
+    "variant": {
+      "visits": 10488,
+      "no_shows": 511,
+      "unsubscribes": 48,
+      "self_service_reschedules": 325
+    }
+  }
+}

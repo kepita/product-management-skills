@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: why-did-tickets-drop
+expected_outcome: |
+  An answer that shows the timing (tickets fall from about 42–43 a week to 24–26 right after the 18 Nov launch, as offline
+  jobs rise), calls the link plausible but not proven (only two or three weeks; other causes not ruled out), reports adoption
+  (63% of technicians by W49 against a 50% target), and notes the crash-free and sync-conflict side effects.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: design-guided-intake-test
+expected_outcome: |
+  experiment-plan.md: a hypothesis; a randomization unit chosen with reasons (e.g. customer company or booking, noting that
+  technicians and dispatchers see both variants if randomized by booking); a primary metric that's measurable in time (e.g.
+  second visits for missing information needs R7's reason list, or completion of intake as a leading metric); guardrails
+  (booking completion, time to book); sample size and duration from the script with the baseline assumption stated; whole
+  weeks; and a decision rule.
+context:
+  scaffold_script: place-files.sh

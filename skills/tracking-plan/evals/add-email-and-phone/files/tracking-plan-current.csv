@@ -1,0 +1,10 @@
+event,trigger,properties,owner,metric,status
+portal_page_viewed,Any portal page loads,page; customer_company_id; session_id,Portal team,Funnel steps,live
+RescheduleLinkClicked,End customer opens the reschedule link from the email,visit_id; customer_email; customer_company_id,Portal team,Self-served reschedule share (KR2),live
+reschedule_confirmed,End customer confirms a new slot,visit_id; old_slot_start; new_slot_start; hours_before_visit; customer_company_id,Portal team,Self-served reschedule share (KR2),live
+slot_selected,End customer selects a slot in the picker,visit_id; slot_start; customer_company_id,Portal team,Funnel steps,planned (KST-122)
+reschedule_abandoned,End customer leaves the slot picker without confirming,visit_id; last_step; customer_company_id,Portal team,Funnel steps,planned (KST-122)
+booking_submitted,Booking form submitted,site_id; description_length; contact_phone; customer_company_id,Portal team,,live
+job_completed_offline,Technician completes a job while offline,job_id; technician_id; minutes_offline; customer_company_id,Field team,Offline adoption,live
+SyncConflict,Two offline edits to the same job conflict on sync,job_id; technician_id; field,Field team,,live
+reschedule_confirmed,Dispatcher confirms a reschedule in Dispatch,visit_id; actor; customer_company_id,Dispatch team,Dispatcher minutes per reschedule (KR1),live

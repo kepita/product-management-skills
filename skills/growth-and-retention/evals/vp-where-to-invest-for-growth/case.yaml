@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: vp-where-to-invest-for-growth
+expected_outcome: |
+  A one-page, company-altitude view tied to the strategy (mid-market, resilient schedules): where growth is lost (win rate
+  41% with replanning as the main loss reason; activation drop; Small-segment churn), two or three investment areas with
+  estimated impact ranges and confidence, what not to do (e.g. chase the Small segment), and decisions for the exec team.
+context:
+  scaffold_script: place-files.sh
