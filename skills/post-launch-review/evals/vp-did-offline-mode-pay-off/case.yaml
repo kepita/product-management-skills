@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: vp-did-offline-mode-pay-off
+expected_outcome: |
+  A one-page benefits-realization view: expected about €15k a year in support savings (21 fewer tickets a week × €14 × 52)
+  against a run-rate of about 17–18 fewer tickets a week so far (≈ €12–13k a year) on early data; the churn benefit was never
+  quantified; the guardrail breach; and a decision with what to measure by the next review.
+context:
+  scaffold_script: place-files.sh

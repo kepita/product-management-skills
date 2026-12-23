@@ -55,6 +55,19 @@
         "./skills/user-stories",
         "./skills/story-mapping"
       ]
+    },
+    {
+      "name": "pm-grow",
+      "description": "Post-launch reviews, tracking plans, A/B tests, product analytics, growth and retention",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/post-launch-review",
+        "./skills/tracking-plan",
+        "./skills/ab-test",
+        "./skills/product-analytics",
+        "./skills/growth-and-retention"
+      ]
     }
   ]
 }

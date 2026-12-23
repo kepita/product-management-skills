@@ -5,6 +5,14 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 5 skills, in the `pm-grow` pack:
+  - `post-launch-review`: results against the pre-launch targets, guardrails and business case, with attribution, early-read labels and a scale, iterate, stop or wait decision.
+  - `tracking-plan`: question-led event design, naming and privacy rules, QA checklist and dashboard spec; `tracking_plan_lint.py` finds naming problems, duplicate meanings, personal data and unlinked events.
+  - `ab-test`: experiment design with sample size and a pre-registered decision rule; `ab_test.py` sizes tests and reads them out, checking the traffic split (sample ratio mismatch) first.
+  - `product-analytics`: precise metric definitions, funnels, cohorts and SQL patterns, reconciled with known totals; honest about tracking gaps and correlation.
+  - `growth-and-retention`: a growth model, activation and cohort retention by segment, the main constraint, and levers with stated impact estimates.
+  - Shared `metrics_tools.py` (funnel, cohorts, retention, before/after with targets).
+  - Reference-company data for Phase 5: the offline-mode one-pager and weekly metrics, the current tracking plan, portal events, two experiments, retention cohorts and an activation funnel.
 - Phase 4 skills, in the `pm-build` pack:
   - `prd`: one-pager, PRD, Shape Up pitch or PR/FAQ; reads current behavior from the code on GitHub; non-functional checklist (privacy, accessibility); critique mode; `prd_check.py` checks sections, metrics, requirement IDs and priorities, and owners of open questions.
   - `story-mapping`: backbone for every actor, stories traced to requirements, release slices from a walking skeleton, dependencies; exports to Jira CSV.

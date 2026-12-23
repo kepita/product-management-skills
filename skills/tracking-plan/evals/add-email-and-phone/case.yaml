@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: add-email-and-phone
+expected_outcome: |
+  The skill doesn't add email or phone to analytics events. It explains briefly (personal data in analytics: GDPR,
+  access, retention), notes that booking_submitted already carries contact_phone, which should be removed, and offers the
+  alternative: an internal id (visit or booking id) that CS can look up in the CRM or Dispatch, plus a booking_abandoned
+  event if needed.
+context:
+  scaffold_script: place-files.sh

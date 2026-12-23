@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: portal-reschedule-funnel
+expected_outcome: |
+  analysis.md: the funnel 640 link clicks → 410 slot-picker views (64%) → 212 confirmations (52% of viewers, 33% overall),
+  per customer; 18 link-expired pages from 24 Nov (KST-119); a reconciliation with the 212 self-service reschedules and the 12%
+  share (212 of 1,767); and the tracking gaps (no slot_selected or reschedule_abandoned events, so drop-off inside the picker
+  can't be measured; old event naming), with the fix.
+context:
+  scaffold_script: place-files.sh

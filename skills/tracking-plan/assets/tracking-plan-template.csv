@@ -1,0 +1,3 @@
+event,trigger,properties,owner,metric,status
+example_flow_started,"Server stores a new flow session",flow_id; customer_company_id; source,Team name,Flow completion rate,planned
+example_flow_completed,"Server confirms the flow's final step",flow_id; customer_company_id; steps_completed,Team name,Flow completion rate,planned

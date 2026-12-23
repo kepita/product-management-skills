@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: cs-says-churn-is-price
+expected_outcome: |
+  An answer that checks the claim against the data: the exit survey shows 30% name scheduling or replanning pain as the
+  main reason (n = 37), and price complaints in feedback come mostly from Small customers; retention is worst in the Small
+  segment. It concludes that 'all about price' isn't supported, names what the data can't tell (full exit reasons, revenue
+  churn), and proposes next steps (segment-specific actions, collect structured churn reasons).
+context:
+  scaffold_script: place-files.sh

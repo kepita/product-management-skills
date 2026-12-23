@@ -1,0 +1,28 @@
+{
+  "_comment": "Fictional experiment readout data",
+  "name": "Reschedule button label in the confirmation email",
+  "hypothesis": "'Change appointment' gets more clicks than 'Reschedule'.",
+  "design": {
+    "unit": "email recipient",
+    "split": {
+      "control": 0.5,
+      "variant": 0.5
+    },
+    "primary_metric": "click-through rate",
+    "alpha": 0.05,
+    "power": 0.8,
+    "start": "2026-11-16",
+    "end": "2026-11-27"
+  },
+  "results": {
+    "control": {
+      "recipients": 4980,
+      "clicks": 498
+    },
+    "variant": {
+      "recipients": 4410,
+      "clicks": 529
+    }
+  },
+  "notes": "Variant emails were sent through a new template service from 20 Nov."
+}

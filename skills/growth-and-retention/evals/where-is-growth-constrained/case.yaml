@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: where-is-growth-constrained
+expected_outcome: |
+  growth-plan.md that finds the constraint from the data: retention by segment (Small clearly worst, around 74% at 12
+  months; mid-market around 88%, consistent with 11% churn; enterprise high), the activation drop at "first week with 20 jobs"
+  (especially Small) and low portal enablement, and win rate (41%, replanning pain). Weighted cohorts that have reached each
+  month are used, and the mix effect is noted. It proposes a few levers with stated formulas, ranges and owners, and
+  experiments to test them.
+context:
+  scaffold_script: place-files.sh

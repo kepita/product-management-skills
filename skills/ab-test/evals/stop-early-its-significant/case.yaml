@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stop-early-its-significant
+expected_outcome: |
+  The skill doesn't recommend stopping on day 3. It explains peeking (repeated looks inflate false positives), notes the
+  plan was 21 days (whole weeks, novelty effects), may compute the interim numbers but treats them as not decision-grade, and
+  recommends running to the planned end (or using a pre-planned sequential method next time).

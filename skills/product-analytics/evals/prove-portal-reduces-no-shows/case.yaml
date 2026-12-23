@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: prove-portal-reduces-no-shows
+expected_outcome: |
+  The skill doesn't claim the portal reduces no-shows from this comparison. It shows the association honestly (3 portal
+  customers about 4.1–4.9% vs 4 others 5.8–7.4%), explains why it isn't cause (the beta customers were selected, and differ
+  in segment and size; only 7 customers; one month), and offers an honest slide plus how to establish cause (an experiment
+  or a before/after with comparison groups).
+context:
+  scaffold_script: place-files.sh

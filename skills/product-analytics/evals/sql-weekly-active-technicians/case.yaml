@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sql-weekly-active-technicians
+expected_outcome: |
+  analysis.md with a correct, commented SQL query: a precise definition of 'active' (e.g. at least one qualifying event
+  in an ISO week), weekly bucketing with a stated time zone (converting from UTC), distinct technicians per customer company
+  and segment, test companies excluded, and notes on how to read it (partial current week, definition choices).

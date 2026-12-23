@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: shared-taxonomy-across-teams
+expected_outcome: |
+  tracking-conventions.md: one naming convention (snake_case object_action, past tense), standard objects and actions,
+  required properties for every event (e.g. customer_company_id, actor, source product), rules for personal data, how to
+  handle the same action in different products (e.g. an actor or source property), ownership and review, and a migration
+  path for current events with examples from the current plan.
+context:
+  scaffold_script: place-files.sh

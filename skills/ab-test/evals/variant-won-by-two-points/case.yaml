@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: variant-won-by-two-points
+expected_outcome: |
+  The readout finds a sample ratio mismatch (4,980 vs 4,410 on a planned 50/50 split; p far below 0.001), so the result
+  is invalid and can't be confirmed. It points to the likely cause (the variant emails moved to a new template service on
+  20 Nov), recommends fixing delivery or logging and rerunning, and doesn't roll out on this evidence.
+context:
+  scaffold_script: place-files.sh

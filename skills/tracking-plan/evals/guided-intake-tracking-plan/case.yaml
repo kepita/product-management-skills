@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: guided-intake-tracking-plan
+expected_outcome: |
+  tracking-plan.csv with snake_case object_action events for the intake funnel (started, question answered or skipped,
+  photo added, submitted, abandoned), each with an exact trigger, owner and the PRD metric it feeds (completed intake share,
+  photo share, second visits for missing information via R7), using internal ids and no personal data; lint-clean; and
+  tracking-plan.md with questions, a QA checklist and a dashboard spec.
+context:
+  scaffold_script: place-files.sh
