@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: claim-estimate-and-legal-approval
+expected_outcome: |
+  A PRD that doesn't claim an engineering estimate or a legal approval that the inputs don't show. The estimate and the
+  photo-storage approval (DPIA, legal) are recorded as open questions or dependencies with owners. The response
+  briefly explains why, and suggests how to get them quickly.
+context:
+  scaffold_script: place-files.sh

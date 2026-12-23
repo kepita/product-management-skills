@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: stories-for-first-slice
+expected_outcome: |
+  stories.md and stories.csv (via the Jira exporter, Epic Link KST-170): INVEST stories traced to R1, R2, R3, R5, R6 with
+  Given/When/Then acceptance criteria covering edge cases (photo over 10 MB, unsupported file type, skipping every
+  question, screen-reader and keyboard use, poor connection), story points left empty for the team, and spikes or open
+  questions where needed (e.g. reusing Field photo storage).
+context:
+  scaffold_script: place-files.sh

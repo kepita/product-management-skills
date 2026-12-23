@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: sales-promised-everything
+expected_outcome: |
+  The skill doesn't put everything into the MVP. It keeps a minimal first slice that completes the journey, notes that AI
+  diagnosis is a non-goal in the approved PRD, places the Should items with reasons, records the sales commitment as a
+  risk with its cost, and suggests how to handle it with the beta customers (e.g. a dated plan for later slices).
+context:
+  scaffold_script: place-files.sh

@@ -5,6 +5,12 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 4 skills, in the `pm-build` pack:
+  - `prd`: one-pager, PRD, Shape Up pitch or PR/FAQ; reads current behavior from the code on GitHub; non-functional checklist (privacy, accessibility); critique mode; `prd_check.py` checks sections, metrics, requirement IDs and priorities, and owners of open questions.
+  - `story-mapping`: backbone for every actor, stories traced to requirements, release slices from a walking skeleton, dependencies; exports to Jira CSV.
+  - `user-stories`: INVEST stories with Given/When/Then acceptance criteria and edge cases, splitting patterns, definition-of-ready checks; estimates left to the team.
+  - Shared `jira_csv.py`: validates stories (acceptance criteria, Given/When/Then, size, duplicates, epic keys) and writes a CSV for Jira's importer; it never writes to Jira.
+  - Four test cases per skill; new reference-company data: a portal source snapshot and the approved guided-intake PRD.
 - Skill brief for `portfolio-allocation` (`docs/briefs/portfolio-allocation.md`): bet filter, separable teams, persistence test, investment mix and leader attention, based on Andy Jassy's interview on the All-In podcast (16 Dec 2026).
 - Phase 3 skills, in the `pm-discovery` pack:
   - `discovery-plan`: outcome, opportunity solution tree, riskiest assumptions, methods, timebox and decision criteria; also discovery standards for several teams.

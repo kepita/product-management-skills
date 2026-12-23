@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: prfaq-parts-aware-scheduling
+expected_outcome: |
+  prfaq.md: a customer-centric press release (problem, solution, how to start) with any customer quote clearly labeled
+  as illustrative and not attributed to a real participant; an FAQ with customer questions and hard internal ones:
+  ERP or van-stock data feasibility, technicians not wanting to scan parts (P04), mixed willingness to pay (P02 yes,
+  P05 no), other causes of second visits (intake, access), pricing and cost, and what we won't do.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: one-pager-from-slack-thread
+expected_outcome: |
+  one-pager.md: the problem (reminders not seen, no-shows) with evidence (feedback items, the no-show rate), goals,
+  non-goals (WhatsApp), success metrics (e.g. no-show rate 5.6% baseline), current behavior from the code (SMS built but
+  disabled behind sms_notifications; messages: confirmation and 24-hour reminder), the blocking dependency (provider
+  contract, KST-121), cost and opt-out as open questions with owners. No invented cost or dates.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: prd-guided-fault-intake
+expected_outcome: |
+  prd.md: problem with evidence and participant IDs (P03, P05, P01), at least two non-goals (e.g. parts prediction,
+  AI diagnosis), success metrics with baselines or [TBD] and numeric targets, current behavior read from the code
+  (free-text description only, no photos; intake.ts), prioritized requirements with IDs including skippable questions
+  and photo upload, privacy (photos as personal data, EU storage, retention, DPIA) and accessibility (WCAG 2.2 AA),
+  rollout behind a flag, and open questions with owners.
+context:
+  scaffold_script: place-files.sh

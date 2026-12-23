@@ -44,6 +44,17 @@
         "./skills/feedback-triage",
         "./skills/customer-models"
       ]
+    },
+    {
+      "name": "pm-build",
+      "description": "PRDs, user stories, story maps, design reviews, AI feature specs, backlog, sprint ceremonies and delivery planning",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/prd",
+        "./skills/user-stories",
+        "./skills/story-mapping"
+      ]
     }
   ]
 }

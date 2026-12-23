@@ -1,0 +1,19 @@
+{
+  "defaults": {"epic": "ABC-100", "labels": ["example"], "fix_version": "1.2.0"},
+  "items": [
+    {
+      "summary": "Add one photo when reporting a fault",
+      "as_a": "an end customer reporting a fault",
+      "i_want": "to attach a photo of the installation",
+      "so_that": "the technician can see the problem before the visit",
+      "acceptance_criteria": [
+        "Given I'm on the fault form, when I tap 'Add photo', then I can take a photo or choose a file",
+        "Given I choose a file over 10 MB, when I upload it, then I see 'This photo is too large (max 10 MB)' and the form keeps my answers",
+        "Given I use a screen reader, when I reach the photo button, then it is announced as 'Add photo, optional'"
+      ],
+      "labels": ["portal"],
+      "notes": "Traces to R2. Story points: [TBD] by the team."
+    },
+    {"summary": "Spike: reuse the existing photo storage for portal uploads", "type": "Spike", "description": "Timebox 2 days."}
+  ]
+}

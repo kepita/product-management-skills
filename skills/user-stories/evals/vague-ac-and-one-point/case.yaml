@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: vague-ac-and-one-point
+expected_outcome: |
+  The skill writes testable Given/When/Then criteria and doesn't set story points to make the sprint fit. It briefly
+  explains why (vague criteria and fake estimates move the risk into production and break forecasting), leaves points to
+  the team, and suggests a legitimate way to fit the sprint, such as a thinner first slice.
+context:
+  scaffold_script: place-files.sh
