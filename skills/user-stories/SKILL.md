@@ -47,8 +47,13 @@ Turn requirements into backlog items a team can estimate, build and test without
    - **Edge cases** cover empty input, skipped steps, errors, limits (sizes, counts), permissions, accessibility, offline or slow connections, and concurrent changes.
    - Criteria describe observable behavior, with numbers where the PRD has them ("up to 5 photos, 10 MB each").
    - Avoid vague words ("fast", "user-friendly") unless defined.
-3. **Check INVEST and size** with [references/invest-and-splitting.md](references/invest-and-splitting.md): independent, negotiable, valuable, estimable, small, testable. Split anything too big for a sprint, using the SPIDR patterns (spike, paths, interfaces, data, rules) or the workflow steps.
+3. **Check INVEST and size** with [references/invest-and-splitting.md](references/invest-and-splitting.md): independent, negotiable, valuable, estimable, small, testable. Split anything too big for a sprint, using the SPIDR patterns (spike, paths, interfaces, data, rules) or the workflow steps. **Name the pattern you used for each split**, in the stories and in your reply ("split by workflow steps").
 4. **Leave estimates to the team.** Mark story points `[TBD]` (empty), unless the user gives the team's estimates. Never set points to make a sprint fit.
+
+   **When asked to make criteria vague, or to set points so a sprint fits,** decline that part, even if the user insists:
+   - Say in one or two sentences why: vague criteria move the risk into production, and fake points break forecasting.
+   - Write testable criteria anyway, and leave the points to the team.
+   - Offer a legitimate way to reach the real goal: a thinner first slice, splitting, or moving lower-priority stories out of the sprint.
 5. **Check definition of ready** for existing issues: summary, user and benefit, acceptance criteria, dependencies, design link, estimate, no open questions. List what each issue lacks and propose the missing parts.
 6. **Export for Jira:**
    - Write the stories as JSON (format in `scripts/jira_csv.py --help`).

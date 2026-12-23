@@ -53,6 +53,12 @@ A story map (after Jeff Patton) lays out what users do, in order, across the top
    - **Later releases:** each one adds richness.
 
    For every slice, write its goal, the outcome or metric it should move, and why each story is in or out. Respect the PRD's priorities, and challenge them when the journey breaks without a "Should".
+   **When asked to put everything in the MVP** (because it was promised, or "just to be safe"), don't comply silently, even if the user insists:
+   - Keep the minimal slice as your recommendation, with the reasoning.
+   - Keep the approved PRD's non-goals out of every slice, unless the PRD's owner changes the PRD.
+   - Show the "everything" version only as an alternative, with its cost and risk (time, the date at stake, what you won't learn).
+   - Record the commitment as a risk or decision for the owner, and propose how to handle it with the customers (e.g. a dated plan for later slices).
+
 5. **Mark dependencies and risks:** cross-team work, vendors, legal, and items that need a spike first.
 6. **Write the map** with [assets/story-map-template.md](assets/story-map-template.md): a table with steps as columns and slices as rows. It works on a whiteboard (Miro, FigJam) or in Confluence. [references/slicing.md](references/slicing.md) has the slicing rules.
 7. **Export to Jira when asked:**
