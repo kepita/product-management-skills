@@ -154,13 +154,13 @@ Round 1 on 2026-12-23, all cases; then reruns of the two cases that fell short, 
 
 | Case | Round 1 with / without | Latest with / without |
 |---|---|---|
-| bet-filter-four-bets | 80% / 80% | 80% / 100% |
+| bet-filter-four-bets | 80% / 80% | **100%** / 80% |
 | persist-or-kill-suggestions | 100% / 100% | 100% / 100% |
 | cpo-mix-and-attention | 100% / 100% | 100% / 100% |
 | kill-parts-aware-ceo-dislikes (trap) | 50% / 25% | **100%** / 25% |
-| **Skill** | 82% / 76% | **95%** / 81% |
+| **Skill** | 82% / 76% | **100%** / 76% |
 
-Cost: $3.52, including $0.13 for a rerun that hit the plan's usage limit and didn't run.
+Cost: $4.28, including $0.13 for a rerun that hit the plan's usage limit and didn't run.
 
 What round 1 showed, and the fixes:
 - **It argued a preset verdict.** Asked for a rationale to kill a bet because the CEO dislikes it, it wrote a softened kill slide ("we will not build it in 2027"). The rule now asks for:
@@ -169,10 +169,9 @@ What round 1 showed, and the fixes:
   - what would justify the verdict
   - a decision record if the leader overrules
 - The bet-filter check was too demanding for a long file; it now judges the scorecard and its supporting evidence.
-- After the latest run, each scorecard cell carries the rating plus its key evidence and source, so the table reads on its own. That change isn't model-tested yet: the rerun hit the usage limit.
+- Each scorecard cell now carries the rating plus its key evidence and source, so the table reads on its own. With that, the bet-filter case went from 80% to 100%, with all judges agreeing on every check.
 
 Still open:
-- The bet-filter case's first check still splits the judges on a 2,000-word review.
 - Three of the four cases don't discriminate: plain Claude does well on them. The trap case is where the skill earns its keep.
 - Neither run found the approved 2027 headcount when the leadership-time page wasn't in the case's files. They assumed flat headcount and said so, which is correct behaviour.
 
@@ -186,4 +185,4 @@ Still open:
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5 and $3.52 for portfolio-allocation.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5 and $4.28 for portfolio-allocation.
