@@ -75,7 +75,12 @@
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/portfolio-allocation"
+        "./skills/portfolio-allocation",
+        "./skills/annual-planning",
+        "./skills/product-org-design",
+        "./skills/product-financials",
+        "./skills/board-and-exec-comms",
+        "./skills/product-due-diligence"
       ]
     }
   ]

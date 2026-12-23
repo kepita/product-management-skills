@@ -1,0 +1,53 @@
+person_id,name,role,team,location,manager
+P01,Daan Kuipers,CPO,Leadership,Utrecht,"Hanna Lind (CEO, outside product and engineering)"
+P02,Noor Haddad,VP Engineering,Leadership,Utrecht,"Hanna Lind (CEO, outside product and engineering)"
+P03,Elena Duarte,Head of Product,Leadership,Utrecht,P01
+P04,Fleur de Graaf,Design lead,Design,Utrecht,P01
+P05,Mira Jansen,Product manager,Falcon,Utrecht,P03
+P06,Tom Berger,Product owner,Falcon,Utrecht,P03
+P07,Joost Bakker,Product manager,Kite,Utrecht,P03
+P08,Luca Moretti,Product designer,Falcon,Utrecht,P04
+P09,Ines Carvalho,Product designer,Heron,Lisbon,P04
+P10,Emma de Boer,UX researcher,Design,Utrecht,P04
+P11,Yusuf Demir,Principal engineer,Leadership,Utrecht,P02
+P12,Sanne Vos,Engineering lead,Falcon,Utrecht,P02
+P13,Bas Hendriks,Engineering manager,Kite,Utrecht,P02
+P14,Miguel Santos,Engineering manager,Heron,Lisbon,P02
+P15,Karel Visser,Engineering manager,Platform,Utrecht,P02
+P16,Julia Nowak,Engineer,Falcon,Utrecht,P12
+P17,Ruben Smits,Engineer,Falcon,Utrecht,P12
+P18,Eva Kramer,Engineer,Falcon,Utrecht,P12
+P19,Daniel Oliveira,Engineer,Falcon,Utrecht,P12
+P20,Lars Meijer,Engineer,Falcon,Utrecht,P12
+P21,Nina Bos,Engineer,Kite,Utrecht,P13
+P22,Thijs Willems,Engineer,Kite,Utrecht,P13
+P23,Sara Lopes,Engineer,Kite,Utrecht,P13
+P24,Ahmed Benali,Engineer,Kite,Utrecht,P13
+P25,Femke Dekker,Engineer,Kite,Utrecht,P13
+P26,Pedro Costa,Engineer,Kite,Utrecht,P13
+P27,Marta Silva,Engineer,Kite,Utrecht,P13
+P28,Jonas Vermeer,Engineer,Kite,Utrecht,P13
+P29,Chloe Martin,Engineer,Kite,Utrecht,P13
+P30,Sem van Leeuwen,Engineer,Kite,Utrecht,P13
+P31,Lucas Ferreira,Engineer,Kite,Utrecht,P13
+P32,Iris Hoekstra,Engineer,Heron,Lisbon,P14
+P33,Tiago Rocha,Engineer,Heron,Lisbon,P14
+P34,Milan de Jong,Engineer,Heron,Lisbon,P14
+P35,Rosa Brouwer,Engineer,Heron,Lisbon,P14
+P36,Joao Pereira,Engineer,Heron,Lisbon,P14
+P37,Hugo Peeters,Engineer,Heron,Lisbon,P14
+P38,Ana Sousa,Engineer,Heron,Lisbon,P14
+P39,Max Koster,Engineer,Heron,Lisbon,P14
+P40,Beatriz Gomes,Engineer,Heron,Lisbon,P14
+P41,Finn Jacobs,Engineer,Heron,Lisbon,P14
+P42,Lieke Prins,Engineer,Heron,Utrecht,P14
+P43,Rafael Alves,Engineer,Platform,Utrecht,P15
+P44,Owen Clarke,Engineer,Platform,Utrecht,P15
+P45,Zoe Wouters,Engineer,Platform,Utrecht,P15
+P46,Diogo Ribeiro,Engineer,Platform,Utrecht,P15
+P47,Noah Huisman,Engineer,Platform,Utrecht,P15
+P48,Mila Postma,Engineer,Platform,Utrecht,P15
+P49,Anouk Peters,Data scientist,Platform,Utrecht,P15
+P50,Kevin Schouten,Data analyst,Platform,Utrecht,P15
+P51,Ivo Mertens,Engineer,Platform,Utrecht,P15
+P52,Carla Nunes,Engineer,Heron,Lisbon,P14
