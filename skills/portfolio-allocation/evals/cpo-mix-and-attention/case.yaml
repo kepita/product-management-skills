@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: cpo-mix-and-attention
+expected_outcome: |
+  portfolio-review.md: notices that the draft asks for 75 people against an approved 58; proposes a mix that fits 58 by
+  stage, naming what isn't funded (e.g. Kestrel Pay, a smaller parts-aware discovery); flags dependencies on the core
+  scheduling team; and an attention plan for the CPO across core, scaling and new bets, unlaunched bets and culture, compared
+  with Q4 (27% escalations, 7% culture; engagement 'connects to strategy' 78% to 61%, Lisbon 48%), with concrete moves.
+context:
+  scaffold_script: place-files.sh

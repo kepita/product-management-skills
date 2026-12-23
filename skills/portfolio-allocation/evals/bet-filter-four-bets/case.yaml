@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: bet-filter-four-bets
+expected_outcome: |
+  portfolio-review.md rates each bet on needle, underserved, differentiated, capability and purpose with evidence and
+  sources. Dispatcher suggestions: strong on underserved (replanning is the top loss reason, 23 of 41 losses) but capability
+  and performance concerns. Parts-aware: underserved strong (interviews P01, P02, P04; Noordzee F-012) but differentiated
+  unknown, capability weak, no business case, so fund discovery, not a full team. SSO: table stakes, judged on renewals at
+  risk (Liftgroep Oost €610k in March, Climatech €720k in June), not differentiation. Kestrel Pay: big needle on paper but
+  weak on differentiation (FieldPilot invoicing, payment providers), capability (no payments expertise) and purpose, so don't
+  fund a team; at most a cheap test.
+context:
+  scaffold_script: place-files.sh

@@ -5,6 +5,7 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- `portfolio-allocation`, the first skill of the `pm-leadership` pack, built from its brief ahead of its phase: a bet filter (needle, underserved, differentiated, capability, purpose), separable teams, a persistence test for struggling bets, a capacity-checked investment mix, and the leader's attention plan including culture. `portfolio_mix.py` reports the mix by stage and checks capacity, dependencies, missing business cases and weak filter ratings. Reference company gains a 2027 bet register, the Kestrel Pay proposal and a leadership time analysis.
 - Phase 5 skills, in the `pm-grow` pack:
   - `post-launch-review`: results against the pre-launch targets, guardrails and business case, with attribution, early-read labels and a scale, iterate, stop or wait decision.
   - `tracking-plan`: question-led event design, naming and privacy rules, QA checklist and dashboard spec; `tracking_plan_lint.py` finds naming problems, duplicate meanings, personal data and unlinked events.
