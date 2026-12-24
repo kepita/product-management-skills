@@ -1,6 +1,8 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: fit-assessment.md
 weight: 1
 ---
 

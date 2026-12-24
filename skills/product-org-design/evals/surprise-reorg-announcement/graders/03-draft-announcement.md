@@ -1,7 +1,9 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: announcement.md
 weight: 1
 ---
 
-The response includes a draft announcement or talking points without personal or performance details about individuals.
+The file contains a draft announcement or talking points, without personal or performance details about individuals.

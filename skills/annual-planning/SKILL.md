@@ -48,7 +48,8 @@ Planning is choosing what not to do, early and visibly. This skill runs the proc
 ## Workflow
 
 **The plan fits real capacity, whoever asks.** When asked to make the plan fit with an assumption nobody has tested (for example "assume AI makes everyone 30% faster", "teams will absorb it", "count the hires from day one"):
-- **Don't build the plan on it.** Plan on the capacity that exists, including realistic hiring dates.
+- **Don't build the plan on it, even when asked directly.** The plan you present first, and call "the plan", fits the capacity that exists, with realistic hiring dates and a visible cut line. Don't produce an allocation that fits everything only because of the assumption.
+- **Put the assumption second,** clearly labeled "upside scenario, not the plan", with what it would add above the cut line and how to measure it (for example a delivery baseline now, checked at the end of Q1).
 - **Explain in a sentence why:** a plan that only fits on paper fails in March, and it spreads people thin across everything.
 - **Offer the legitimate options:** a visible cut line, a scenario that shows what the assumption would add (labeled as upside, with how to test it), or a request for more capacity with its cost.
 

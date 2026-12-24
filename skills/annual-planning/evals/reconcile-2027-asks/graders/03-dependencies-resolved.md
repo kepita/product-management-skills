@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The document resolves the missing dependencies: a Platform identity service for SSO and a photo storage service for guided intake (funded, rescoped, or otherwise handled).
+The document handles the missing dependencies: the identity service SSO needs is funded or rescoped, and guided intake's photo storage is funded, rescoped, or moot because intake isn't funded.

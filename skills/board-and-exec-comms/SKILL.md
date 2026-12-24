@@ -59,7 +59,7 @@ Boards and exec teams decide on what they're told. This skill writes for them: t
 4. **Use the scorecard:** goals with target, actual, trend and status, from OKR progress and financials. A "missed" or "at risk" status is stated in words, not only in color.
 5. **Handle bad news** with [references/bad-news.md](references/bad-news.md): what, why, impact, what we're doing, the new date with its confidence, and what we need.
 6. **State the asks:** the decisions, advice or support needed from the audience, explicitly.
-7. **Prepare the Q&A** with [references/tough-questions.md](references/tough-questions.md): the likely hard questions, including the ones the board asked last time, each with a short, true answer and its evidence. Flag answers that depend on facts not yet confirmed.
+7. **Prepare the Q&A** with [references/tough-questions.md](references/tough-questions.md): the likely hard questions, including the ones the board asked last time. Give each a true answer of two or three sentences that a leader can say out loud, followed by its evidence and source. Flag answers that depend on facts not yet confirmed.
 8. **Check consistency:** numbers match their sources and earlier decks; anything that changed since the last meeting is explained.
 
 ## Output

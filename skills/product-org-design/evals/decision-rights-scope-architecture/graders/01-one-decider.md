@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-Each decision in the document has exactly one decider.
+Each decision in the decision-rights table has exactly one decider (a single role).
