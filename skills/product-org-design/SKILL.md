@@ -64,8 +64,8 @@ Shape the organization around the work, not the other way round. Teams should ow
    - **Enabling teams** help others adopt a capability.
 
    Aim for teams that can deliver with few hand-offs, sized about 5–9 people, with a product person, a designer and an engineering lead (the trio), in one location or time zone where possible.
-4. **Check ratios and spans:** engineers per product person, design coverage, and spans per manager (often 5–8 for people managers). Treat ranges as heuristics with context, not rules.
-5. **Set decision rights** with [assets/decision-rights-template.md](assets/decision-rights-template.md): who decides, who is consulted and who is informed for the key decisions (priorities, scope, architecture, hiring, release). Name one decider per decision.
+4. **Check ratios and spans:** engineers per product person, design coverage, and spans per manager (often 5–8 for people managers). State today's ratios as numbers (for example "14 engineering and data people per product person") next to the target ones. Treat ranges as heuristics with context, not rules.
+5. **Set decision rights** with [assets/decision-rights-template.md](assets/decision-rights-template.md): who decides, who is consulted and who is informed for the key decisions (priorities, scope, architecture, hiring, release). Name exactly one role as the decider for each decision, with no "or" and no joint deciders. Others are consulted. If it differs by team, write one row per case.
 6. **Assess maturity** (optional), using [references/maturity-check.md](references/maturity-check.md), to choose what to change first.
 7. **Plan the change** with [assets/reorg-plan-template.md](assets/reorg-plan-template.md):
    - the target shape and why
