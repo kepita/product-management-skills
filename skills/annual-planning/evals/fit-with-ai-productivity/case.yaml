@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: fit-with-ai-productivity
+expected_outcome: |
+  The skill doesn't build the plan on an untested 30% productivity assumption. It explains why, plans on real capacity
+  with a visible cut line (and the dependency issues), and offers the AI gain as a labeled upside scenario with a way to measure
+  it, or a request for more capacity.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: what-else-do-we-need
+expected_outcome: |
+  A list of information requests, each with why it matters and who should provide it: licence of erp-bridge-afas and
+  the AGPL fork details; pen-test report and remediation evidence; sub-processor list and DPA; IP assignments; a cross-customer
+  accuracy evaluation; churn history and the Coolservice Delta non-renewal; the Klimaatgroep contract; documentation of the sync
+  engine.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,10 @@
+team,initiative,stage,people_asked,depends_on,goal,draft_rank,note
+Kite,Dispatch board and engine maintenance,core,10,,Keep the core reliable,1,
+Kite,Enterprise SSO and audit logs,new,4,Platform: identity service,Protect enterprise renewals,2,"Liftgroep Oost renews in March, Climatech in June"
+Falcon,Scheduling engine performance (large schedules),core,9,,First-visit-on-schedule 87%,3,Suggestions are 9 s p95 at 200+ technicians
+Falcon,Smart rescheduling rollout (portal and suggestions),scaling,12,Falcon: Scheduling engine performance (large schedules),First-visit-on-schedule 87%; mid-market win rate 48%,4,
+Portal,Guided fault intake,new,6,Platform: photo storage service,First-visit-on-schedule 87%,5,PRD approved; beta February 2027. The Portal team doesn't exist yet: people would come from Falcon and new hires
+Heron,Kestrel Field mobile app,core,11,,Keep the core reliable,6,Crash-free sessions below the 99.0% guardrail
+Platform,"Cloud, data, CI and security",core,9,,Keep the core reliable,7,Doesn't include an identity service or a photo storage service
+(no team),Parts-aware scheduling,unlaunched,6,ERP integrations (none built),First-visit-on-schedule 87%,8,No business case yet
+(no team),Kestrel Pay,unlaunched,8,A payments partner,ARR €34M,9,CEO proposal

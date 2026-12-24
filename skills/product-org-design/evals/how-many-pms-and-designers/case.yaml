@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: how-many-pms-and-designers
+expected_outcome: |
+  An answer from the current numbers (3 product people for 42 engineering and data people, 14 per product person;
+  2 product designers plus a researcher) and the 2027 teams (including a Portal team for guided intake), with a recommended
+  number per team, the first hires in order (e.g. a PM for Heron), within the 58 cap and the April hiring start.
+context:
+  scaffold_script: place-files.sh

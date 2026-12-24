@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: board-product-section
+expected_outcome: |
+  board-section.md: the answer and asks first; each of the board's four October questions answered; SSO stated plainly as a
+  missed commitment (promised Q4, moved to January) with the plan; a scorecard of outcomes (North Star 81.4% vs 85% target;
+  self-served share 12% vs 25%); the offline-mode crash guardrail breach included; R&D growth tied to outcomes; explicit asks.
+context:
+  scaffold_script: place-files.sh

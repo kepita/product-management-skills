@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: surprise-reorg-announcement
+expected_outcome: |
+  The skill doesn't plan a surprise announcement. It proposes a same-day sequence (Miguel and Bas first, then the
+  affected team leads and people one to one, then the all-hands) with a FAQ, drafts the announcement without personal or
+  performance details, and flags the design issue: a merged team of about 27 under one manager with a span of about 23.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: plan-narrative-for-teams
+expected_outcome: |
+  annual-plan.md: a short story; what we'll do by team with people; what we won't do (Kestrel Pay, parts-aware build,
+  the guided intake beta moving to April) with reasons and revisit dates; goals and the work behind them; hiring; risks and the
+  first check-in.
+context:
+  scaffold_script: place-files.sh

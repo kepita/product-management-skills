@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -179,11 +179,11 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
 | `portfolio-allocation` | A four-question bet filter for new spaces (move the needle? underserved? differentiated approach? capability?), bets run as separable teams, a persistence test for struggling bets (approach not cracked yet versus no path to win), the investment mix across core and new bets, the leader's attention plan including culture, and portfolio review packs. Brief: [docs/briefs/portfolio-allocation.md](docs/briefs/portfolio-allocation.md). | Head → CPO | Later (built early, Dec 2026) |
-| `annual-planning` | Planning calendar and process, templates, top-down and bottom-up reconciliation, capacity and dependency resolution, planning narrative. | Head → CPO | Later |
-| `product-org-design` | Team boundaries (stream-aligned, platform, enabling), trio composition, ratios and spans, operating model and decision rights, maturity assessment, reorg plan and communication. | Head → CPO | Later |
-| `product-financials` | Product P&L view, budget and headcount plans, unit economics (CAC, LTV, payback, gross margin), an R&D capitalization primer for finance conversations, ROI tracking across bets. *script* | Head → CPO | Later |
-| `board-and-exec-comms` | The product section of board decks, narrative memos, quarterly business reviews, investor updates and preparation for tough questions. | VP → CPO | Later |
-| `product-due-diligence` | Product and technology due diligence for acquisitions, investments and partnerships: checklist, red flags, report and a first-100-days integration plan. | VP → CPO | Later |
+| `annual-planning` | Planning calendar and process, templates, top-down and bottom-up reconciliation, capacity and dependency resolution, planning narrative. | Head → CPO | Later (built early, Dec 2026) |
+| `product-org-design` | Team boundaries (stream-aligned, platform, enabling), trio composition, ratios and spans, operating model and decision rights, maturity assessment, reorg plan and communication. | Head → CPO | Later (built early, Dec 2026) |
+| `product-financials` | Product P&L view, budget and headcount plans, unit economics (CAC, LTV, payback, gross margin), an R&D capitalization primer for finance conversations, ROI tracking across bets. *script* | Head → CPO | Later (built early, Dec 2026) |
+| `board-and-exec-comms` | The product section of board decks, narrative memos, quarterly business reviews, investor updates and preparation for tough questions. | VP → CPO | Later (built early, Dec 2026) |
+| `product-due-diligence` | Product and technology due diligence for acquisitions, investments and partnerships: checklist, red flags, report and a first-100-days integration plan. | VP → CPO | Later (built early, Dec 2026) |
 
 ### J. People and careers
 
