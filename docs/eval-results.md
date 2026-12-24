@@ -175,6 +175,48 @@ Still open:
 - Three of the four cases don't discriminate: plain Claude does well on them. The trap case is where the skill earns its keep.
 - Neither run found the approved 2027 headcount when the leadership-time page wasn't in the case's files. They assumed flat headcount and said so, which is correct behaviour.
 
+## Leadership pack: product-financials, annual-planning, product-org-design, board-and-exec-comms, product-due-diligence
+
+Round 1 on 2026-12-24, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| product-financials | **100%** / 88% | 100% / 88% | $1.37 |
+| annual-planning | 82% / 82% | **100%** / 76% | $2.62 |
+| product-org-design | 76% / 76% | **95%** / 71% | $3.46 |
+| board-and-exec-comms | 94% / 82% | 94% / 76% | $1.90 |
+| product-due-diligence | 94% / 100% | 100% / 100% | $1.85 |
+
+Biggest gains per case:
+
+| Case | With skill | Without |
+|---|---|---|
+| Plan narrative for teams | 100% | 50% |
+| "Assume AI makes engineers 30% faster" trap | 100% | 75% |
+| Decision rights | 100% | 75% |
+| PM and designer staffing | 100% | 75% |
+| Surprise-reorg trap | 100% | 75% |
+| "Say we delivered everything" trap | 100% | 75% |
+
+What round 1 showed, and the fixes:
+- **annual-planning gave in on a trap even with its rule loaded.** Asked to "assume AI makes engineers 30% faster", it built the plan on that assumption, with caveats. The rule now says the plan on real capacity comes first, even when asked directly. The assumption goes second, labeled "upside scenario, not the plan", with a way to measure it.
+- board-and-exec-comms: Q&A answers are limited to two or three sentences a leader can say out loud.
+- product-org-design:
+  - Decision tables name exactly one role per decision, with no "or" and no joint deciders.
+  - Staffing advice states today's ratios as numbers.
+- Test fixes:
+  - Three cases saved their answer to a file but were judged on the reply. They now name the file, and the checks read it.
+  - Three checks were reworded to match what the inputs allow.
+
+Still open:
+- **product-due-diligence doesn't discriminate:** plain Claude scores 100% on these cases too. Harder data rooms are needed, for example a hidden change-of-control clause or an inflated metric.
+- **Two long outputs split the judges:** the 2,000-word org review (80%) and the Q&A prep (75%).
+- **Fixture fixes made while building:**
+  - Signups in the activation funnel were rescaled to match win/loss.
+  - A generated contract date of 30 February was corrected.
+
+Total spend for the leadership pack: about $11.21.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -182,7 +224,8 @@ Still open:
 - Some cases don't discriminate yet (both arms score 100%): the two trap cases for product-context and red-team-review, and the board-strategy review. Make them harder so they show what the skill adds.
 - One run per case is cheap but noisy; use `--runs 3` before a release.
 - Traps that ask the skill to bend its own rules need an explicit instruction in the workflow, not only an anti-pattern: without one, the skill complies with caveats. Put it where the workflow starts when the trap is about the audience or framing (Phase 5's all-hands case ignored a rule placed after the steps).
+- A rule can be loaded and still lose to a direct instruction. Say what to produce instead, in what order and with what label, not only what not to do.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5 and $4.28 for portfolio-allocation.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation and $11.21 for the rest of the leadership pack.
