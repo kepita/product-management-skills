@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: cutoff-stakeholder-map
+expected_outcome: |
+  stakeholder-map.md: each position as stated (Climatech 4 h; sales 1–48 h; customer success and engineering presets, 5 vs 13
+  points; dispatchers approval under 12 h; legal and Rijnmond's 24-hour promise); the decider unclear, so settling it is step one;
+  an option that addresses the main concerns (presets including 4 h, with guards); a conversation order.
+context:
+  scaffold_script: place-files.sh

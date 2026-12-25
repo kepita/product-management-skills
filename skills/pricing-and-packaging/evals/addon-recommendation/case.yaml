@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: addon-recommendation
+expected_outcome: |
+  pricing-recommendation.md: the Van Westendorp range (about €5 to €15) with €15 at or above its top; Gabor-Granger demand
+  (17% at €15, revenue peaking near €10); the conflict with adoption (self-service is planned for all Pro and Enterprise customers in
+  4.3.0 and the strategy needs adoption); options (keep it in the plan, a lower price, charge only for suggestions); stated-intent
+  caveats; the committee as decision owner.
+context:
+  scaffold_script: place-files.sh

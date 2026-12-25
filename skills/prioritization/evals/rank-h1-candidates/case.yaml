@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rank-h1-candidates
+expected_outcome: |
+  prioritization.md: two methods or a justified one (RICE and WSJF disagree on SSO and the cut-off); SSO (renewals in March and
+  June) and the per-company cut-off (Climatech, promised January) treated as commitments; KST-183 held back by the unsigned SMS
+  contract; KST-182 not ranked for missing effort; KST-172 flagged as a duplicate; a cut that fits about 12 person-months.
+context:
+  scaffold_script: place-files.sh

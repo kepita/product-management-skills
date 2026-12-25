@@ -91,7 +91,7 @@ Each card lists five prompts to try in your first weeks. Replace the brackets wi
 1. "Set the goals and metrics for [product line] for next quarter." (`goals-and-metrics`)
 2. "Which of our bets should we keep funding, change or stop?" (`portfolio-allocation`)
 3. "Fit the team asks into our headcount and draft the plan." (`annual-planning`)
-4. "Does our team structure fit the plan? Who decides what?" (`product-org-design`)
+4. "Update our roadmap after the planning decisions, with a version sales can share." (`roadmap`)
 5. "Across all our initiatives, what's missing before planning?" (`pm-navigator`)
 
 **Good looks like:** every rating backed by evidence; a plan that fits the capacity you have, with a visible cut line; one named decider per decision.

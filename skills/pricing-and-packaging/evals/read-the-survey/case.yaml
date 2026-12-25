@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: read-the-survey
+expected_outcome: |
+  The Van Westendorp points overall and by segment (Enterprise higher, Small lower), Gabor-Granger demand per price, and the
+  caveats: 30% response, stated intent, the question bundled suggestions (limited to 150 technicians).
+context:
+  scaffold_script: place-files.sh

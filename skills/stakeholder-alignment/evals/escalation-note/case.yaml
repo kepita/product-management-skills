@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: escalation-note
+expected_outcome: |
+  A short escalation note: the decision needed and by when; options with each side's case put fairly (including sales' free
+  values); a recommendation; the cost of not deciding (missing 4.4.0, Climatech's June renewal, a one-off fork).
+context:
+  scaffold_script: place-files.sh

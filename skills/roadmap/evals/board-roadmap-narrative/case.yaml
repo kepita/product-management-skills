@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: board-roadmap-narrative
+expected_outcome: |
+  A one-page narrative tied to the 2027 goals (ARR €34M, NRR 110%, win rate 48%, North Star 85–87%), what's in each horizon,
+  the trade-offs (what's not funded and why), and what the board will see next.
+context:
+  scaffold_script: place-files.sh

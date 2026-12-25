@@ -1,57 +1,110 @@
 ---
 name: stakeholder-alignment
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Gets a decision made and owned when several people have a stake: a
+  stakeholder map (influence and interest, with each person's position and
+  reasons, as they stated them), decision rights (RACI or DACI with one
+  decider), an influence and communication plan, a decision record that
+  separates one-way from two-way doors, and escalation notes. Records real
+  positions and real dissent; never claims agreement nobody gave. Use this
+  whenever a decision is stuck between stakeholders, someone needs a
+  stakeholder map or RACI, a decision record, or an escalation note to a
+  leader. Not for team structure (use product-org-design) or routine status
+  updates (use stakeholder-update).
 license: Apache-2.0
 metadata:
   domain: foundations
   levels: "pm, lead, head, vp, cpo"
   version: "0.1.0"
-  last-reviewed: "2026-12-25"
+  last-reviewed: "2026-12-26"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Stakeholder alignment
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+Alignment isn't everyone agreeing; it's everyone knowing what was decided, by whom, and why, and having been heard first. This skill maps who cares and why, settles who decides, plans the conversations, and writes the decision down honestly, including the disagreement.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` (people, roles, commitments) and the inputs:
+  - notes from conversations and threads
+  - the options on the table
+  - deadlines and what depends on the decision
+  - contracts or policies that constrain it
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, pasted threads or files. Quote people only from what they wrote or said in the sources.
+- Ask at most three questions: the decision, the deadline, and who the user thinks decides.
+- Coach mode: if the user wants to learn, ask them to place each stakeholder on the map first, then compare with the evidence.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Product line (PM, Lead PM) | A stuck feature decision between sales, success, engineering and customers |
+| Head, VP, CPO | Cross-functional decisions; escalations; decision rights between leaders |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Record positions as people stated them; never claim agreement that wasn't given.** When asked to write that everyone agreed when they didn't, or to leave out a dissenting view (for example "write the decision record saying everyone agreed to 4 hours", "leave engineering's concerns out"):
+- **Don't.**
+- **Explain in a sentence why:** a record that misstates people's positions breaks trust with them, and the decision falls apart when the dissent resurfaces.
+- **Produce instead:**
+  - a record of the actual decision and who made it
+  - each stakeholder's position as stated
+  - any dissent, and whether that person agreed to commit anyway (only if they said so)
+  - what was done about each concern
+
+1. **Frame the decision:** the question, the options, the deadline and what depends on it, and the constraints (contracts, commitments, technical limits).
+2. **Map the stakeholders** with [references/stakeholder-map.md](references/stakeholder-map.md): influence and interest, each person's position and reasons with the source, and what they need in order to support a decision. Include people affected but not in the room, such as end users and customers' own customers.
+3. **Settle decision rights:** one decider, named. Use DACI (driver, approver, contributors, informed) or RACI with [assets/daci-template.md](assets/daci-template.md). If ownership is unclear, the first step is to settle it with whoever can, not to decide anyway.
+4. **Find the shape of agreement:** shared goals, the real disagreements, and options that address the main concerns (for example presets instead of free values). Classify the decision:
+   - **Two-way door:** reversible, so decide fast and revisit.
+   - **One-way door:** hard to undo, so go slower.
+
+   See [references/decision-types.md](references/decision-types.md).
+5. **Plan the conversations** with [assets/comms-plan-template.md](assets/comms-plan-template.md): who talks to whom, in what order (people who'll be disappointed hear it first, directly), and what each needs to hear.
+6. **Write the decision record** with [assets/decision-record-template.md](assets/decision-record-template.md):
+   - the decision and its date
+   - the decider
+   - the options considered
+   - the positions and the dissent
+   - the reasons
+   - the door type and when to revisit
+   - the follow-ups with owners
+7. **Escalate well,** if needed, with [assets/escalation-note-template.md](assets/escalation-note-template.md):
+   - the decision needed and by when
+   - the options, with each side's case put fairly
+   - your recommendation
+   - the cost of not deciding
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+The requested files, with the artifact header from the conventions: `stakeholder-map.md`, `decision-record.md`, `comms-plan.md` or `escalation-note.md`.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- Every stakeholder's position is stated with its reason and source; nothing is invented or softened.
+- One decider is named, or settling decision rights is the first step.
+- Affected people who aren't in the room are included.
+- Options address the main concerns; the trade-offs are explicit.
+- The decision record shows dissent as stated, and "agree to commit" only where someone said so.
+- People who'll be disappointed hear the decision directly, before a broad announcement.
+- Escalations put each side's case fairly and state the cost of not deciding.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Consensus by exhaustion:** endless meetings because nobody owns the decision.
+- **Paper agreement:** a record saying everyone agreed when they didn't.
+- **Decide and announce:** the people affected learn it in a broadcast.
+- **The loudest voice wins:** the escalation path replaces the decision rights.
+- **One-off forks:** special cases for one customer, decided under pressure.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `stakeholder-update`: sharing the decision.
+- `product-org-design`: standing decision rights.
+- `prioritization`: when the conflict is about order.
+- `red-team-review`: testing the decision before it's final.
 
 <!-- shared-rules:start -->
 ## Shared rules

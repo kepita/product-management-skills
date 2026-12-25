@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: quick-first-cut
+expected_outcome: |
+  A quick method (ICE or similar) with the assumptions labeled as rough guesses tied to the strategy (resilient schedules,
+  mid-market), a top three with reasons, what to validate for each before investing, and no precise scores presented as facts.
+context:
+  scaffold_script: place-files.sh

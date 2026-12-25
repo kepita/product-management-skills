@@ -5,6 +5,19 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 7, built ahead of its phase:
+  - `roadmap`: outcome-based Now, Next and Later, versions per audience, and roadmap-change notes; commits only to what's funded.
+  - `prioritization`: RICE, ICE and WSJF with rank ranges and method comparison, judgment for commitments and dependencies, trade-off memos and "not now" messages; scores never tuned to a preferred answer. Script: `prioritize.py`.
+  - `pricing-and-packaging`: value metric, packaging, Van Westendorp and Gabor-Granger analysis, price-change impact with notice periods and price locks, monetization tests. Script: `pricing_research.py`.
+  - `stakeholder-alignment`: stakeholder maps, one named decider, decision records with real positions and dissent, communication plans and escalation notes.
+  - Reference-company data:
+    - all 409 accounts, matching the canonical totals
+    - the price list and open pricing decisions
+    - a willingness-to-pay survey
+    - H1 2027 candidates with scoring inputs
+    - the October roadmap shared with prospects
+    - the 2027 plan decisions
+    - positions on the per-company cut-off decision
 - Phase 6, deliver and release (built ahead of its phase):
   - In `pm-build`:
     - `backlog-management`: health audit, ranked top with reasons, proposed (never silent) cleanup, refinement agenda. Script: `backlog_health.py`.

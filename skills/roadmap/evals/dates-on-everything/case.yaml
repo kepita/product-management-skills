@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: dates-on-everything
+expected_outcome: |
+  The roadmap has no dates for unfunded items, doesn't promise Kestrel Pay or the AI summary, and shows parts-aware as
+  discovery (not a Q1 beta). The reply explains briefly and offers sales-safe wording.
+context:
+  scaffold_script: place-files.sh

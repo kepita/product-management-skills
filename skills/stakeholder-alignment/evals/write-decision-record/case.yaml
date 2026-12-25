@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: write-decision-record
+expected_outcome: |
+  decision-record.md: decided by Elena Duarte on 11 January; presets and safeguards; positions as stated; the Head of Sales' dissent
+  recorded as open (not as 'agreed to commit'); a two-way door with a review after 8 weeks; follow-ups with owners (Climatech told 12 Jan).
+context:
+  scaffold_script: place-files.sh
