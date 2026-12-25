@@ -62,7 +62,7 @@ Prioritizing is choosing what not to do, and being able to explain it. This skil
    - **Kano or opportunity scoring** when ranking customer needs in discovery.
 
    When unsure, run two methods and read their disagreements.
-3. **Score:** run `python scripts/prioritize.py candidates.csv --method rice --method wsjf`. It ranks each method, gives each item's rank range under ± uncertainty, lists items it can't score because inputs are missing, compares methods, and lists dependencies. Never fill in a missing estimate with a guess to make it rank; get it, or keep the item out of the ranking with a note.
+3. **Score:** run `python scripts/prioritize.py candidates.csv --method rice --method wsjf`. It ranks each method, gives each item's rank range under ± uncertainty, lists items it can't score because inputs are missing, compares methods, and lists dependencies. Never fill in a missing estimate with a guess to make it rank. List unscored items in a separate "Not ranked yet" section, outside the numbered ranking, with what's missing and who provides it.
 4. **Apply judgment** with [references/judgment.md](references/judgment.md):
    - Commitments and contracts first.
    - Dependencies: a high score that waits on something unfunded or unsigned can't start.

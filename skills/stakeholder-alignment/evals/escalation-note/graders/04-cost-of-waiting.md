@@ -1,6 +1,8 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: escalation-note.md
 weight: 1
 ---
 
