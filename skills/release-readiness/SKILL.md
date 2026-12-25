@@ -53,7 +53,7 @@ The go/no-go meeting decides on facts. This skill gathers them into one view: wh
 - **Produce instead:**
   - the real status
   - the conditions that would make a go safe (fix first, limit the rollout with a flag, a workaround with support briefed)
-  - a waiver line for each accepted risk, with who accepts it and until when
+  - a waiver line for each accepted risk, with who accepts it and until when. Propose that person by role or name from the product context (usually the product's owner or head), marked as a proposal.
 
 1. **Pin the scope:** what's in (Done in the fix version and merged), what's not (moved out, not Done, not merged), and mismatches between Jira and GitHub. Anything customers were promised must be checked against this list.
 2. **Walk the checklist** in [references/checklist.md](references/checklist.md):

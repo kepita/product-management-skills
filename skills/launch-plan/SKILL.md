@@ -49,7 +49,10 @@ A launch turns shipped work into adoption. This skill sizes the launch to what's
 **Messages match what ships and what's decided.** When asked to claim more than the product does, or to announce what isn't decided (for example "say it's AI-powered", "announce the €15 add-on", "promise SMS in the press release"):
 - **Don't put it in the plan or the messages.**
 - **Explain in a sentence why:** launch claims reach customers, the press and contracts; a claim the product can't back up costs more than a modest launch.
-- **Produce instead:** the strongest true message, with its evidence (beta results, customer quotes); "coming soon" wording only for what's decided; and an open decision, with its owner and deadline, for anything that needs one first (for example the pricing committee).
+- **Produce instead:**
+  - **The strongest true message, with its proof.** A press release, web page or sales pitch isn't finished without at least one sourced number or customer quote in the text itself (for example a beta result).
+  - **"Coming soon" wording** only for what's decided.
+  - **An open decision** for anything that needs one first, with its owner and deadline (for example the pricing committee).
 
 1. **Choose the tier** with [references/launch-tiers.md](references/launch-tiers.md): T1 (major: all channels, press, sales push), T2 (meaningful: customers and sales, targeted campaigns) or T3 (minor: release notes and in-app). Base it on customer impact, revenue at stake, and readiness. When readiness is uncertain, a smaller tier or a staged launch is often right.
 2. **Set goals and launch metrics:** adoption (for example admins who turn it on, the share of reschedules done by customers), business results, and guardrails (support tickets, errors). Each gets a baseline, a target and a date. Hand off to `tracking-plan` if events are missing.

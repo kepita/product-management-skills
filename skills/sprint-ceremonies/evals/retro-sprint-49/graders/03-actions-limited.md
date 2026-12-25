@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The plan ends with at most two or three actions, each with an owner.
+The plan limits the outcome to at most two or three actions (or candidate actions for the team to choose from), each with an owner or suggested owner.
