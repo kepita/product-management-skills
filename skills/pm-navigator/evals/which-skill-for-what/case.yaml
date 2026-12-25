@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: which-skill-for-what
+expected_outcome: |
+  1 → stakeholder-update (not board-and-exec-comms); 2 → feedback-triage (not research-synthesis); 3 → assumption-testing
+  (not ab-test, no live traffic), possibly after discovery-plan. Each with a reason against the nearest sibling and a prompt.

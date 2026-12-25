@@ -38,6 +38,7 @@ Kestrel is an EU-based B2B SaaS company (about 180 people) that sells field-serv
 | [`people/org-2026.csv`](people/org-2026.csv) | Everyone in product and engineering: role, team, location, manager | product-org-design |
 | [`confluence/board-q4-2026-prep.md`](confluence/board-q4-2026-prep.md) | Prep notes for the January board meeting: the board's October questions and the facts since | board-and-exec-comms |
 | [`due-diligence/partslink/`](due-diligence/partslink/) | Data room of PartsLink, a fictional parts-inventory startup Kestrel could buy: overview, technology, dependencies and licences, customers, team, metrics | product-due-diligence |
+| [`workspace/`](workspace/) | A sample product workspace in the library's layout: four initiatives at different stages, each with a typical gap | pm-navigator, workshop |
 | [`research/interviews/`](research/interviews/) | Six raw interview transcripts on second visits (16–23 Nov 2026), with participants' real-looking names and contact details for pseudonymization tests | research-synthesis, customer-models, discovery-plan, assumption-testing |
 | [`feedback/feedback-2026-11.csv`](feedback/feedback-2026-11.csv) | 48 feedback items from November 2026: support tickets, NPS comments, sales notes and app reviews, with customer, segment and ARR | feedback-triage, research-synthesis |
 
