@@ -53,7 +53,14 @@ A launch turns shipped work into adoption. This skill sizes the launch to what's
 
 1. **Choose the tier** with [references/launch-tiers.md](references/launch-tiers.md): T1 (major: all channels, press, sales push), T2 (meaningful: customers and sales, targeted campaigns) or T3 (minor: release notes and in-app). Base it on customer impact, revenue at stake, and readiness. When readiness is uncertain, a smaller tier or a staged launch is often right.
 2. **Set goals and launch metrics:** adoption (for example admins who turn it on, the share of reschedules done by customers), business results, and guardrails (support tickets, errors). Each gets a baseline, a target and a date. Hand off to `tracking-plan` if events are missing.
-3. **Write audiences and messages:** for each audience, the problem, the change, the proof, and what to do. Run the claims review in [references/claims-review.md](references/claims-review.md) on every message.
+3. **Write audiences and messages:** for each audience, give:
+   - the problem
+   - the change
+   - **the proof:** beta results, metrics or customer quotes, with their source
+   - **how it compares with the alternatives:** named competitors and the status quo, from the competitor notes
+   - what to do
+
+   External messages (press, web, sales pitches) always carry at least one proof point. Run the claims review in [references/claims-review.md](references/claims-review.md) on every message.
 4. **Build the cross-team checklist** with [assets/launch-checklist-template.md](assets/launch-checklist-template.md), one owner per item:
    - **Product:** readiness, flags, metrics.
    - **Marketing:** web, email, blog, webinar.

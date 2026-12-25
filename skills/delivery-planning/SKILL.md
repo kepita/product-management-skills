@@ -55,14 +55,14 @@ Answer "when will it be done?" honestly. Forecast from the team's own history, s
   - what scope would make the asked-for date likely
   - wording for customers that commits to the confident date or to a window
 
-1. **Check the inputs.** Use whole weeks of history and note outliers, such as holidays or a launch. Make sure item sizes in the remaining scope are similar to the history; if not, split them or count differently, and say so.
+1. **Check the inputs.** If someone already has an average-based date ("27 items ÷ 4.4 a week = 6 weeks"), say plainly that it's roughly a 50% chance: about half the outcomes land later. Then show the forecast. Use whole weeks of history and note outliers, such as holidays or a launch. Make sure item sizes in the remaining scope are similar to the history; if not, split them or count differently, and say so.
 2. **Forecast:** run `python scripts/forecast.py when throughput.csv --items <n> --start <date> [--target <date>] [--scope-growth 0.1–0.2] [--week-factor <week>=<factor>]`.
    - It reports the finish date at 50%, 70%, 85% and 95% likelihood, and the chance of finishing by the target.
    - Use `howmany` for "what fits by this date".
    - Add realistic scope growth (work discovered on the way; 10–20% is common) and calendar factors, and state them. See [references/forecasting.md](references/forecasting.md).
 3. **Turn it into options** with [assets/options-template.md](assets/options-template.md):
    - **Keep the scope:** the date at 85% likelihood.
-   - **Keep the date:** what scope fits at 85% likelihood.
+   - **Keep the date:** how many items fit at 85% likelihood (run `howmany`), and which named items would move out to make it.
    - **Change the shape:** sequence differently, remove a dependency, or add people (with the ramp-up cost).
 4. **Map dependencies and risks:** a RAID log with [assets/raid-log-template.md](assets/raid-log-template.md), with an owner and a date for each. External dependencies get a fallback.
 5. **Plan the release:** milestones (feature complete, testing, beta, release), with each date at its likelihood, the dependencies, and when the forecast will be updated (usually weekly).

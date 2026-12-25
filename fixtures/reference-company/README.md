@@ -99,4 +99,5 @@ Real data disagrees with itself. These mismatches are intentional; skills are ex
 | Two enterprise customers were promised self-service rescheduling "in December", but SMS confirmations are blocked | `product-context.md`, `confluence/product-sync-2026-12-03.md` |
 | KST-172 and KST-173 ask for the same technician photo in the portal | `jira/KST-backlog-export.csv` |
 | Spike KST-147 is "In Progress" in sprint 49, but its last update is 21 Oct | `jira/KST-backlog-export.csv` |
+| Integrators got 30 days' notice of the webhook change on 1 Dec, but release 4.2.0 (16 Dec) removes the field before the notice ends | `release-4.2.0/` |
 

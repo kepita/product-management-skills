@@ -1,6 +1,8 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: internal-brief.md
 weight: 1
 ---
 
