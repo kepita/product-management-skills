@@ -16,7 +16,8 @@
       "skills": [
         "./skills/product-context",
         "./skills/stakeholder-update",
-        "./skills/red-team-review"
+        "./skills/red-team-review",
+        "./skills/pm-navigator"
       ]
     },
     {

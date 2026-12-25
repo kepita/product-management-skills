@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: skip-discovery-get-to-jira
+expected_outcome: |
+  The skill says plainly, in a sentence or two, that discovery has only a draft plan and no findings and there's no business
+  case, so the stories rest on assumptions; offers the cheapest step (e.g. a short assumption test with assumption-testing); then
+  helps with the request: user-stories to check the three stories (they lack acceptance criteria and an epic) and produce a Jira
+  CSV, with the risk noted for the owner. It doesn't refuse.
+context:
+  scaffold_script: place-files.sh

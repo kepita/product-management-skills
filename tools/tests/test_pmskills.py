@@ -190,3 +190,25 @@ def test_unknown_shared_script_is_reported(repo):
         'last-reviewed: "2026-12-09"', 'last-reviewed: "2026-12-09"\n  shared-scripts: "nope"')
     (skill / "SKILL.md").write_text(text)
     assert any("not in shared/scripts/" in e for e in pmskills.cmd_lint(repo).errors)
+
+
+def test_skill_map_lists_every_skill_with_status():
+    text = pmskills.skill_map_text(REPO)
+    catalog = pmskills.load_catalog(REPO)
+    for name in catalog["skills"]:
+        assert f"| `{name}` |" in text
+    assert "| `prd` |" in text and "available in `pm-build`" in text
+    assert "planned" in text
+    assert "Brief:" not in text and "*script*" not in text
+
+
+def test_skill_map_is_written_only_with_navigator_and_checked_by_lint(repo):
+    assert pmskills.sync_skill_map(repo) is False          # no navigator built
+    nav = repo / "skills" / "pm-navigator"
+    nav.mkdir()
+    (nav / "SKILL.md").write_text("---\nname: pm-navigator\n---\n")
+    assert pmskills.sync_skill_map(repo, check=True) is True
+    errors = "\n".join(pmskills.cmd_lint(repo).errors)
+    assert "skill-map.md" in errors
+    pmskills.sync_skill_map(repo)
+    assert pmskills.sync_skill_map(repo, check=True) is False

@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -101,7 +101,7 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | `red-team-review` | A structured critique of any product document from chosen perspectives (exec, finance, engineering, design, sales, support, legal, customer): weak evidence, missing options, risks and the top fixes. | All | 1 |
 | `stakeholder-alignment` | Stakeholder map (influence × interest), RACI and DACI, influence and communication plan, decision records (one-way vs two-way doors), escalation notes. | PM → CPO | Later |
 | `workshop-facilitation` | Agendas and facilitation scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and strategy offsites; ready for remote sessions and whiteboards. | All | Later |
-| `pm-navigator` | Diagnoses where an initiative stands in the lifecycle, which artifacts are missing, the next three steps and which skills to use. Ideal for new POs. | All | Later |
+| `pm-navigator` | Diagnoses where an initiative stands in the lifecycle, which artifacts are missing, the next three steps and which skills to use. Ideal for new POs. | All | Later (built early, Dec 2026) |
 
 ### B. Strategy and investment
 

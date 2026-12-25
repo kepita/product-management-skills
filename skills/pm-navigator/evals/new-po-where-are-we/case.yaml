@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: new-po-where-are-we
+expected_outcome: |
+  A short answer: smart rescheduling has an approved business case, synthesis, one-pager and story map, and stories, so
+  it's in definition moving to delivery; there's no tracking plan yet (needed before release) and no release notes or launch
+  plan (planned skills). Exactly three next steps, each with an available skill (e.g. tracking-plan, stakeholder-update,
+  user-stories) and a paste-ready prompt; planned skills (release-notes, launch-plan, delivery-planning) aren't recommended as
+  available.
+context:
+  scaffold_script: place-files.sh
