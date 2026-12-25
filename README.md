@@ -2,7 +2,9 @@
 
 Agent Skills that make Claude a senior-grade partner for product people, from Product Owner to CPO. They cover the whole lifecycle: business case and discovery, definition and delivery, launch and release notes. They then go beyond, into growth, operations, retirement and product leadership.
 
-**Status: first pack available.** The `pm-foundations` pack, with `product-context`, `stakeholder-update` and `red-team-review`, is installable now (see [Install](#install)). Each skill beats Claude without it in model tests ([results](docs/eval-results.md)); feedback from real use is welcome.
+**Status: 28 of 52 skills available, in six packs** (see [Install](#install)). Each skill is model-tested against Claude without it ([results](docs/eval-results.md)); feedback from real use is welcome.
+
+**New here? Start with [Getting started](docs/getting-started.md):** install by role, set up your product context, and a starter card with five prompts for your role. To try the skills as a team first, run the [60-minute workshop](docs/workshop/README.md) on a fictional company. You don't need to learn the skills: ask for the work in your own words, or ask `pm-navigator` "where does this stand, and what should I do next?"
 
 - [PLAN.md](PLAN.md): the full plan, including the 52-skill catalog, the build order and the quality approach.
 - [docs/conventions.md](docs/conventions.md): the rules every skill follows.
@@ -12,7 +14,7 @@ Agent Skills that make Claude a senior-grade partner for product people, from Pr
 
 | Domain | Example skills |
 |---|---|
-| Foundations | product-context, stakeholder-update, red-team-review |
+| Foundations | product-context, stakeholder-update, red-team-review, pm-navigator |
 | Strategy and investment | business-case, roadmap, prioritization, product-strategy |
 | Discovery | discovery-plan, user-research, research-synthesis |
 | Definition | prd, story-mapping, user-stories, ai-feature-spec |
@@ -27,10 +29,11 @@ Every skill adapts to the level it serves: team (PO, PM), product line (Lead PM,
 
 ## Install
 
-The first pack, `pm-foundations`, is available now. It contains three skills:
+The first pack, `pm-foundations`, contains four skills:
 - `product-context`
 - `stakeholder-update`
 - `red-team-review`
+- `pm-navigator`, which tells you where an initiative stands and which skill to use next
 
 The second pack, `pm-strategy`, has four skills (`business-case`, `goals-and-metrics`, `market-analysis` and `product-strategy`). It's built and tested; install it the same way with `pm-strategy@product-management-skills`. The third pack, `pm-discovery`, has six skills (`discovery-plan`, `user-research`, `research-synthesis`, `assumption-testing`, `feedback-triage` and `customer-models`) and is tested; install it with `pm-discovery@product-management-skills`. The fourth pack, `pm-build`, has its first three skills (`prd`, `story-mapping`, `user-stories`), tested; install it with `pm-build@product-management-skills`. The fifth pack, `pm-grow`, has five skills (`post-launch-review`, `tracking-plan`, `ab-test`, `product-analytics` and `growth-and-retention`), tested; install it with `pm-grow@product-management-skills`. The leadership pack, `pm-leadership`, has all six skills (`portfolio-allocation`, `product-financials`, `annual-planning`, `product-org-design`, `board-and-exec-comms` and `product-due-diligence`); all six are tested. Install it with `pm-leadership@product-management-skills`. More packs follow as their skills are built (see [PLAN.md](PLAN.md)).
 

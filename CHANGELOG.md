@@ -5,6 +5,10 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Onboarding:
+  - [Getting started](docs/getting-started.md): install by role, product-context setup, one real piece of work in the first week, three rules, and a starter card with five prompts per role.
+  - A [60-minute workshop kit](docs/workshop/README.md) on the fictional Kestrel data: facilitator notes, a participant handout, and the expected behavior for five trap prompts.
+  - `pm-navigator` (in `pm-foundations`, built ahead of its phase): places an initiative in the lifecycle from its artifacts, names the gaps, and gives three next steps with an available skill and a paste-ready prompt; also answers "which skill for this?". `artifact_scan.py` reads the workspace. `tools/pmskills.py sync` generates its skill map from the catalog, and lint fails when the map is stale. Reference company gains a sample workspace.
 - The rest of the `pm-leadership` pack, built ahead of its phase:
   - `product-financials`: unit economics, headcount cost and run-rate, product P&L allocations, ROI across bets, and an R&D capitalization primer; `unit_economics.py` computes CAC, payback, NRR, LTV with a capped life, and the Rule of 40.
   - `annual-planning`: process and calendar, top-down frame and bottom-up asks, a visible cut line with the floor funded first, dependency resolution and the plan narrative; `plan_reconcile.py` funds asks in rank order within capacity and flags broken dependencies and unfunded goals.
