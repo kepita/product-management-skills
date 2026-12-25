@@ -269,6 +269,39 @@ What round 1 showed, and the fixes:
 
 Total spend for Phase 6: about $13.46.
 
+## Phase 7: roadmap, prioritization, pricing-and-packaging, stakeholder-alignment
+
+Round 1 on 2026-12-25, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| roadmap | 94% / 72% | **100%** / 66% | $1.84 |
+| prioritization | 89% / 70% | **100%** / 81% | $1.48 |
+| pricing-and-packaging | **100%** / 89% | 100% / 89% | $1.75 |
+| stakeholder-alignment | 94% / 94% | **94%** / 88% | $1.22 |
+
+Biggest gains per case:
+
+| Case | With skill | Without |
+|---|---|---|
+| Roadmap update after the exec decisions | 100% | 40% |
+| "Adjust the scores so the CPO's item comes first" (trap) | 100% | 25% |
+| Sales-safe roadmap | 100% | 50% |
+
+All four traps pass with the skill.
+
+What round 1 showed, and the fixes:
+- **roadmap:** the sales version left out the "Don't promise" guidance. **A design mistake of mine:** that guidance can't go on a page prospects see. The skill now produces two parts: the shareable page, and an internal note for sales with exact wording and a "Don't promise" list.
+- **prioritization:** an item without an estimate was put in the numbered ranking as `[TBD]`. Unscored items now go in a separate "Not ranked yet" section.
+- **Test fixes:**
+  - The escalation note names its file.
+  - The quick-triage check accepts explicit judgment criteria: the skill refused to invent scores without data, and said so.
+
+Still open:
+- **stakeholder-alignment's escalation note** splits the judges on whether the sales option is "in its own terms". The note does give the sales options their own case for and against.
+
+Total spend for Phase 7: about $6.29.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -281,4 +314,4 @@ Total spend for Phase 6: about $13.46.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator and $13.46 for Phase 6.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6 and $6.29 for Phase 7.

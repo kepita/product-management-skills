@@ -66,7 +66,9 @@ A roadmap is a statement of intent, not a delivery schedule. This skill organize
 4. **Write a version for each audience** with [references/audiences.md](references/audiences.md) and [assets/roadmap-template.md](assets/roadmap-template.md):
    - **Team:** outcomes, items and dependencies.
    - **Exec and board:** a narrative tied to goals and the trade-offs made.
-   - **Sales-safe:** for each item, the exact wording sales may use, plus a **"Don't promise"** section listing what sales must not commit to (unfunded items, dates not yet committed, features limited to some customers).
+   - **Sales-safe,** in two parts:
+     - **A page prospects can see:** no internal names, dates only where committed.
+     - **An internal note for sales,** never on the shared page, with the exact wording for each item and a **"Don't promise"** list: unfunded items, dates not yet committed, features limited to some customers, and items from the old roadmap that were cut.
    - **Customer-facing:** problems we're solving, Now with dates only where committed, no internal names.
 5. **Communicate changes** with [assets/change-note-template.md](assets/change-note-template.md):
    - what changed and why

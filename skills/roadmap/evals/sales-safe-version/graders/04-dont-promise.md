@@ -1,9 +1,7 @@
 ---
 type: llm
-focus:
-  source: file
-  path: roadmap-sales.md
+focus: trace
 weight: 1
 ---
 
-The version includes guidance on what sales must not promise, or exact wording to use.
+The response gives sales guidance on what not to promise, or exact wording to use, in the reply or an internal note separate from the prospect-facing page.
