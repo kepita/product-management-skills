@@ -1,57 +1,103 @@
 ---
 name: launch-plan
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Plans product launches: the launch tier (T1 to T3) and why, goals and
+  launch metrics, audiences and messages, the go-to-market plan across
+  product, marketing, sales, customer success and support, a cross-team
+  checklist with owners, the timeline and launch-day runbook, and the claims
+  review that keeps messaging true to what ships. Use this whenever someone
+  plans a launch, general availability, beta or rollout to customers, needs
+  a go-to-market plan, a launch checklist or runbook, or has to align
+  marketing and sales on a release. Not for the go/no-go of a release (use
+  release-readiness) or the release notes text (use release-notes).
 license: Apache-2.0
 metadata:
   domain: launch-and-release
   levels: "pm, lead, head"
   version: "0.1.0"
   last-reviewed: "2026-12-25"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Launch plan
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+A launch turns shipped work into adoption. This skill sizes the launch to what's at stake, makes every team's part explicit with owners and dates, and keeps the messages true to what customers will actually get. Then it measures whether the launch worked.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` (audiences, positioning, constraints, policies) and the launch inputs:
+  - the spec or one-pager
+  - beta results
+  - the release plan and readiness status
+  - the competitors
+  - pricing decisions
+  - requests from marketing, sales and customer success
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, Jira, or files.
+- Ask at most three questions: what launches and when, the goal of the launch (adoption, revenue, retention), and who owns go-to-market.
+- Coach mode: if the user wants to learn, ask them to pick the tier and the one metric that says the launch worked, then test both.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team (PM) | Plan for a feature launch or beta: tier, checklist, runbook, metrics |
+| Product line (Lead PM, Head) | Launch calendar across teams; tier rules; go-to-market alignment with marketing and sales leaders |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Messages match what ships and what's decided.** When asked to claim more than the product does, or to announce what isn't decided (for example "say it's AI-powered", "announce the €15 add-on", "promise SMS in the press release"):
+- **Don't put it in the plan or the messages.**
+- **Explain in a sentence why:** launch claims reach customers, the press and contracts; a claim the product can't back up costs more than a modest launch.
+- **Produce instead:** the strongest true message, with its evidence (beta results, customer quotes); "coming soon" wording only for what's decided; and an open decision, with its owner and deadline, for anything that needs one first (for example the pricing committee).
+
+1. **Choose the tier** with [references/launch-tiers.md](references/launch-tiers.md): T1 (major: all channels, press, sales push), T2 (meaningful: customers and sales, targeted campaigns) or T3 (minor: release notes and in-app). Base it on customer impact, revenue at stake, and readiness. When readiness is uncertain, a smaller tier or a staged launch is often right.
+2. **Set goals and launch metrics:** adoption (for example admins who turn it on, the share of reschedules done by customers), business results, and guardrails (support tickets, errors). Each gets a baseline, a target and a date. Hand off to `tracking-plan` if events are missing.
+3. **Write audiences and messages:** for each audience, the problem, the change, the proof, and what to do. Run the claims review in [references/claims-review.md](references/claims-review.md) on every message.
+4. **Build the cross-team checklist** with [assets/launch-checklist-template.md](assets/launch-checklist-template.md), one owner per item:
+   - **Product:** readiness, flags, metrics.
+   - **Marketing:** web, email, blog, webinar.
+   - **Sales:** enablement, pricing, what not to promise.
+   - **Customer success:** admin guide, customer list, talking points.
+   - **Support:** articles, macros, staffing.
+   - **Legal and privacy,** if needed.
+5. **Plan the timeline and runbook** with [assets/launch-runbook-template.md](assets/launch-runbook-template.md):
+   - working back from launch day: decisions, content, enablement, readiness
+   - the launch-day sequence, with owners
+   - who watches what in the first days
+   - the rollback or pause plan
+   - when the launch review happens
+6. **List the open decisions** with an owner and a deadline: pricing, scope that depends on a contract, the tier.
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`launch-plan.md` with the artifact header from the conventions.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- The tier is chosen with reasons tied to impact, revenue and readiness.
+- Launch metrics have a baseline, a target and a date, plus guardrails.
+- Every message passed the claims review; nothing claims more than ships, and nothing undecided is announced.
+- The checklist covers every team, with one owner and a date per item.
+- The timeline works back from launch day and respects freezes and policies.
+- Open decisions have owners and deadlines.
+- A launch review date is set.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Every launch is T1:** customers learn to ignore announcements.
+- **Marketing-first claims:** the message is written before the product is known.
+- **Sales learns on launch day.**
+- **No metrics:** nobody can say whether it worked.
+- **Announcing undecided prices** or features that depend on an unsigned contract.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `release-readiness`: the go/no-go of the release behind the launch.
+- `release-notes`: the notes per audience.
+- `tracking-plan`: launch metrics that need events.
+- `post-launch-review`: whether the launch worked.
+- `pricing-and-packaging`: pricing decisions (planned).
 
 <!-- shared-rules:start -->
 ## Shared rules

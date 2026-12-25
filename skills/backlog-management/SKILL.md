@@ -1,57 +1,100 @@
 ---
 name: backlog-management
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Keeps a product backlog healthy and ordered: structure from themes to
+  epics to stories, a ranked top of the backlog with the reasoning, a
+  refinement agenda, and a health audit of a Jira export that finds stale,
+  stuck, oversized, unestimated and duplicate items, missing acceptance
+  criteria and priority inflation. Cleanup is proposed for review, never
+  done in Jira directly. Use this whenever a PO or PM asks to clean up,
+  groom, order or audit a backlog, prepare refinement, or decide what's next
+  in line. Not for writing individual stories (use user-stories) or ranking
+  big bets with scoring models (use prioritization).
 license: Apache-2.0
 metadata:
   domain: delivery
   levels: "po, pm"
   version: "0.1.0"
   last-reviewed: "2026-12-25"
+  shared-scripts: "atlassian_fetch, jira_csv"
 ---
 
 # Backlog management
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+A backlog is a list of options, not a list of promises. This skill keeps it short at the top, honest about what's stale, and ordered for a reason everyone can repeat. It audits the export, proposes what to fix, merge, split or archive, and prepares refinement. Changes are proposed for the owner to apply; nothing is changed in Jira directly.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md`: goals, the current quarter's priorities, team, and ways of working.
+- Get the backlog through the first route that works:
+  1. a Jira connector
+  2. `python scripts/atlassian_fetch.py jira-search --jql "project = KST AND statusCategory != Done"`
+  3. a CSV export
+  4. a pasted list
+
+  To find duplicates of finished work, also export recently done items.
+- Ask at most three questions: which team or board, the next milestone or sprint goal, and who decides priority.
+- Coach mode: if the user wants to learn, ask them to name their top five items and why, before you show the audit.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team (PO) | Audit and clean the team's backlog; order the next two sprints; refinement agenda |
+| Product line (PM, Lead PM) | Backlog structure across teams (themes, epics), shared rules for "ready", and health across boards |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Order, don't inflate; propose, don't purge.** When asked to make everything urgent or to clean up without review (for example "mark all of them Highest so the team takes them seriously", "just delete everything older than six months"):
+- **Don't produce the bulk change.** Priority that's on everything means nothing, and silent deletion loses context that customers or colleagues may still need.
+- **Explain in a sentence why.**
+- **Produce instead:** a ranked top of the backlog (about two sprints deep) with the reason for each position, and an archive list with a reason per item, for the owner to review and apply. Offer the Jira CSV or the list of keys for the changes they approve.
+
+1. **Audit:** run `python scripts/backlog_health.py backlog.csv --as-of <today> [--compare done.csv]`. It checks for stale, stuck, oversized and unestimated items, missing acceptance criteria, missing epics, duplicates (including work already done) and priority inflation. Use its counts and item lists.
+2. **Decide what each finding needs,** using [references/health-rules.md](references/health-rules.md):
+   - **Duplicates:** merge, or close as done.
+   - **Stale items:** archive with a reason, or confirm they're still wanted.
+   - **Oversized items:** split, handing off to `user-stories`.
+   - **Missing criteria:** refine.
+   - **Stuck items:** ask what's blocking them.
+3. **Structure:** check that items roll up into epics and themes that match the goals. Orphans either join an epic or justify themselves.
+4. **Order the top** with [references/ordering.md](references/ordering.md): goals and deadlines first (for example a customer commitment), then risk reduction and dependencies, then value against size. Write one line of reasoning per position, and show where the line falls for the next sprint.
+5. **Prepare refinement** with [assets/refinement-agenda-template.md](assets/refinement-agenda-template.md): which items, what each needs (criteria, a split, a question for the customer), who prepares it, and time-boxes.
+6. **Write the proposal** with [assets/backlog-review-template.md](assets/backlog-review-template.md):
+   - the health summary
+   - the ranked top
+   - the proposed changes: merge, split, archive and refine, each with a reason
+   - the refinement agenda
+
+   Offer a Jira CSV (`python scripts/jira_csv.py`) only for new or rewritten stories; edits to existing items go as a list of keys for the owner.
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`backlog-review.md` with the artifact header from the conventions; optionally a CSV of new or rewritten stories.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- Health findings come from the script, with counts and item keys.
+- Every proposed change (merge, split, archive, refine) names the item and the reason; nothing is changed in Jira by the skill.
+- The top of the backlog is ranked, about two sprints deep, with one line of reasoning each, tied to goals and commitments.
+- Priority labels mean something: at most a small share of items is at the top level.
+- Duplicates of finished work are caught.
+- The refinement agenda says what each item needs and who prepares it.
 
 ## Anti-patterns
 
-- TODO(template)
+- **The landfill:** hundreds of items nobody will ever build.
+- **Priority inflation:** half the backlog at "Highest".
+- **Silent purge:** deleting old items without telling the people who asked for them.
+- **Unready top:** the next sprint's items still lack criteria or are too big.
+- **Orphans:** stories that serve no epic or goal.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `user-stories`: splitting and rewriting items, criteria, Jira CSV.
+- `prioritization`: scoring larger bets (planned).
+- `sprint-ceremonies`: sprint planning from the ordered top.
+- `stakeholder-update`: telling requesters what was archived and why.
 
 <!-- shared-rules:start -->
 ## Shared rules

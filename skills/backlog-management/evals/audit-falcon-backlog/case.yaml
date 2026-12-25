@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: audit-falcon-backlog
+expected_outcome: |
+  backlog-review.md: health from the script (28 open, half at High or Highest; stale, stuck KST-147, oversized KST-145 and
+  KST-146, duplicates KST-164 of done KST-163 and KST-172/KST-173); a ranked top with reasons tied to commitments and goals;
+  proposed changes (merge, split, archive, refine) with reasons, for the owner to apply; nothing changed in Jira.
+context:
+  scaffold_script: place-files.sh

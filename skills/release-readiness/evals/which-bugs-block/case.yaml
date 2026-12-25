@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: which-bugs-block
+expected_outcome: |
+  KST-126 blocks (WCAG 2.2 AA is a legal requirement), unless the flag keeps the flow away from new users and it's fixed fast;
+  KST-161 doesn't block (in production since 4.0, not a regression); KST-129 and KST-131 ship as known issues with workarounds;
+  KST-130 ships.
+context:
+  scaffold_script: place-files.sh

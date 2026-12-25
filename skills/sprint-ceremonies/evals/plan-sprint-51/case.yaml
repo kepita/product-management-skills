@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: plan-sprint-51
+expected_outcome: |
+  sprint-planning.md: capacity from the last sprints' velocity (22–34, about 29) adjusted for availability (Ravi back on
+  11 Jan, Sanne at a conference 14–15 Jan) with the method shown; a one-sentence goal tied to a commitment (for example the
+  per-company cut-off KST-170 for Climatech, or the 4.3.0 release on 13 Jan); a proposal within capacity with stretch items
+  separate; risks (the KST-147 spike decision, unplanned bugs).
+context:
+  scaffold_script: place-files.sh

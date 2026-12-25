@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: internal-brief-and-checks
+expected_outcome: |
+  A brief with available now, limited (self-service by customer, suggestions up to 150 technicians), don't promise (SMS,
+  per-company cut-off, suggestions for large customers), likely questions and known issues; plus the mismatches: KST-999 not in
+  Jira, KST-116 merged but In Review, KST-124 backfill not done, KST-126 not merged, the time-zone fix without a pull request,
+  enterprise notes overdue.
+context:
+  scaffold_script: place-files.sh

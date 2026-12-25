@@ -1,0 +1,41 @@
+Issue key,Issue Type,Summary,Status,Priority,Assignee,Reporter,Created,Updated,Sprint,Story Points,Epic Link,Labels,Description
+KST-143,Story,Dispatcher accepts a suggestion in one click,To Do,High,Sanne Vos,Mira Jansen,10/Oct/26,07/Dec/26,,5,KST-140,dispatch;smart-rescheduling,"As a dispatcher, I want to accept a suggested slot in one click so that replanning is fast.
+Acceptance criteria:
+- Given three suggestions are shown, when I click Accept on one, then the visit moves and the customer is notified."
+KST-144,Story,Explain why a slot is suggested,To Do,Medium,,Mira Jansen,10/Oct/26,07/Dec/26,,3,KST-140,dispatch;smart-rescheduling,"As a dispatcher, I want to see why a slot is suggested so that I trust the suggestion.
+Acceptance criteria:
+- Given a suggestion is shown, when I hover over it, then I see the reasons (skills, distance, SLA)."
+KST-147,Spike,Speed up slot search for large schedules,In Progress,Highest,Sanne Vos,Sanne Vos,20/Oct/26,21/Oct/26,KST Sprint 49,3,KST-140,dispatch;performance,Time-box 3 days. Goal: p95 under 3 s at 400 technicians.
+KST-145,Story,Suggest slots across neighbouring regions,To Do,Medium,,Tom Berger,12/Oct/26,12/Oct/26,,21,KST-140,dispatch;smart-rescheduling,"Cross-region suggestions, technician travel, SLA windows, customer preferences, notifications and reporting."
+KST-146,Story,Bulk-reschedule all visits of a sick technician,To Do,High,,Pieter de Wit,02/Nov/26,02/Nov/26,,13,KST-140,dispatch,"Customer Success request (Climatech, Noordzee)."
+KST-164,Story,CSV export of the day plan,To Do,Medium,,Tom Berger,25/Nov/26,25/Nov/26,,3,,dispatch,Export the day plan as CSV.
+KST-170,Story,Per-company reschedule cut-off setting,To Do,High,,Tom Berger,10/Dec/26,10/Dec/26,,5,KST-100,portal;smart-rescheduling,"As a customer company admin, I want to set our own reschedule cut-off so that it matches our contracts.
+Acceptance criteria:
+- Given I'm an admin, when I set the cut-off to 4 hours, then customers can't reschedule within 4 hours of the visit."
+KST-171,Story,Customer can cancel a visit in the portal,To Do,Medium,,Tom Berger,11/Dec/26,11/Dec/26,,5,KST-100,portal,"As a end customer, I want to cancel my visit online so that I don't have to call.
+Acceptance criteria:
+- Given I open my visit, when I choose Cancel and confirm, then the visit is cancelled and the dispatcher is notified."
+KST-172,Story,Show technician photo in the portal,To Do,Low,,Tom Berger,03/Mar/26,03/Mar/26,,2,,portal,Customers like to know who's coming.
+KST-173,Story,Display technician picture on the portal booking page,To Do,Medium,,Mira Jansen,14/Sep/26,14/Sep/26,,,,portal,Show the assigned technician's picture.
+KST-174,Story,Dark mode for the dispatch board,To Do,Low,,Ben Okafor,18/Feb/25,18/Feb/25,,3,,dispatch,Requested at a user group in 2025.
+KST-175,Story,Drag-and-drop between technicians on the mobile dispatch view,To Do,Highest,,Pieter de Wit,07/May/25,09/Jun/25,,8,,dispatch,
+KST-176,Story,Integrate with Google Calendar for technicians,To Do,Highest,,Sales,22/Jan/25,22/Jan/25,,,,integrations,Prospect asked for it.
+KST-177,Bug,Slot picker loads slowly on old Android phones,To Do,Highest,,Support,04/Nov/26,04/Nov/26,,,KST-100,portal;performance,Reported by 2 end customers.
+KST-178,Story,Reschedule reasons for dispatchers (structured list),To Do,High,,Mira Jansen,01/Dec/26,03/Dec/26,,3,KST-100,dispatch;smart-rescheduling,"As a dispatcher, I want to pick a reason when I reschedule so that we can measure why visits move.
+Acceptance criteria:
+- Given I reschedule a visit, when I choose a reason from the list, then the reason is stored with the visit."
+KST-179,Story,Weekly reschedule report for customer admins,To Do,Medium,,Pieter de Wit,15/Aug/26,15/Aug/26,,5,,portal;reporting,Admins want a weekly email.
+KST-180,Story,Customer chooses a preferred time of day,To Do,Medium,,Tom Berger,20/Jun/26,20/Jun/26,,,KST-100,portal,
+KST-181,Task,Clean up unused feature flags,To Do,High,,Sanne Vos,11/Apr/26,11/Apr/26,,2,,tech-debt,Flags from 2024 still in code.
+KST-182,Story,Show visit status timeline to end customers,To Do,Highest,,Pieter de Wit,30/Oct/26,30/Oct/26,,8,,portal,
+KST-183,Story,Notify customer when technician is on the way,To Do,Highest,,Sales,02/Dec/26,02/Dec/26,,5,,portal;notifications,Needs SMS (KST-121).
+KST-184,Bug,Reschedule confirmation email missing site address,To Do,High,,Support,09/Dec/26,09/Dec/26,,,KST-100,portal;email,Beta customer Gebouwbeheer Zuid.
+KST-185,Story,Dispatcher can undo a reschedule within 5 minutes,To Do,Medium,,Ben Okafor,17/Nov/26,17/Nov/26,,3,KST-140,dispatch,"As a dispatcher, I want to undo a reschedule for 5 minutes so that mistakes are cheap.
+Acceptance criteria:
+- Given I just rescheduled a visit, when I click Undo within 5 minutes, then the visit goes back and no notification is sent."
+KST-186,Story,Export reschedule history per customer,To Do,Low,,Pieter de Wit,05/Jan/26,05/Jan/26,,3,,reporting,
+KST-187,Story,AI summary of why the schedule broke today,To Do,High,,Daan Kuipers,20/Sep/26,20/Sep/26,,,,ai,Board asked about our AI answer to FieldPilot.
+KST-188,Task,Load-test slot search with 500 technicians,To Do,High,Sanne Vos,Sanne Vos,01/Dec/26,01/Dec/26,,2,KST-140,performance,Needed before suggestions go to enterprise.
+KST-189,Story,Keyboard shortcuts on the dispatch board,To Do,Low,,Ben Okafor,12/Jul/25,12/Jul/25,,2,,dispatch;accessibility,
+KST-190,Story,Multi-day visits in the slot picker,To Do,Medium,,Tom Berger,23/Nov/26,23/Nov/26,,8,KST-100,portal,Some HVAC installations take two days.
+KST-191,Bug,Wrong week number in the dispatch calendar header,To Do,Low,,Support,19/Mar/26,19/Mar/26,,,,dispatch,

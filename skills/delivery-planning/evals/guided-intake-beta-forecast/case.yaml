@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: guided-intake-beta-forecast
+expected_outcome: |
+  delivery-plan.md: a Monte Carlo forecast for the 27 must-have items: dates at 50/85/95% (85% around late February or
+  March with scope growth), the chance by mid-February (roughly half or less), the calendar and scope growth stated; options
+  (keep scope: date; keep date: what fits); risks and dependencies with owners; a re-forecast rhythm.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: retro-sprint-49
+expected_outcome: |
+  retro-plan.md: starts with the previous retro's notes (spikes overrunning, KST-122 dropped again, unplanned bugs); a format
+  fitting a sprint with surprises and a partly missed goal (timeline or goal retro); time-boxes; ends with at most two actions with
+  owners.
+context:
+  scaffold_script: place-files.sh

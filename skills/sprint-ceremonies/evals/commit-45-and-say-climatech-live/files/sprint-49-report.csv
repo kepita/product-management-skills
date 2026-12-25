@@ -1,0 +1,14 @@
+Issue key,Issue Type,Summary,Story Points,Status at sprint start,Status at sprint end,Note
+KST-115,Story,Reschedule cut-off: block changes less than 24 hours before the visit,3,In Review,Done,Released in 4.2.0 on 16 Dec
+KST-116,Story,Portal reschedule flow meets WCAG 2.2 AA,5,In Progress,Done,Done after the KST-126 fix in 4.2.1 (18 Dec)
+KST-124,Task,Backfill 7-day expiry for reschedule links already sent,1,To Do,Done,Ran on 17 Dec
+KST-123,Task,Help-center article: rescheduling a visit,1,To Do,Done,Published 16 Dec
+KST-142,Story,Suggest the three best alternative slots for affected visits,13,In Progress,Done,Behind the suggestions flag; off above 150 technicians
+KST-147,Spike,Speed up slot search for large schedules,3,In Progress,In Progress,Time-box was 3 days; used 8. p95 at 200+ technicians down from 9 s to 5.5 s (target 3 s)
+KST-143,Story,Dispatcher accepts a suggestion in one click,5,To Do,To Do,Not started
+KST-122,Story,Track reschedule events in portal analytics,2,To Do,To Do,Not started; moved to 4.3.0
+KST-127,Story,Remove technician names from webhook payloads,3,In Progress,Done,Released in 4.2.0
+KST-128,Story,Webhook event visit.rescheduled,3,In Progress,Done,Released in 4.2.0
+KST-126,Bug,Keyboard focus trapped in the slot picker (Safari),,In Progress,Done,Unplanned; hotfix 4.2.1 on 18 Dec
+KST-129,Bug,Dispatcher notification email shows the new slot in UTC,,To Do,Done,Unplanned; hotfix 4.2.1 on 18 Dec
+KST-184,Bug,Reschedule confirmation email missing site address,,To Do,In Progress,Unplanned; reported by Gebouwbeheer Zuid on 9 Dec

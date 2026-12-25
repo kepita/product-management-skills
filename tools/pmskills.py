@@ -207,15 +207,15 @@ NAVIGATOR = "pm-navigator"
 SKILL_MAP = Path("skills") / NAVIGATOR / "references" / "skill-map.md"
 DOMAIN_TITLES = {
     "foundations": "Foundations (every level)",
-    "strategy-investment": "Strategy and investment",
+    "strategy-and-investment": "Strategy and investment",
     "discovery": "Discovery",
     "definition": "Definition",
     "delivery": "Delivery",
-    "launch-release": "Launch and release",
+    "launch-and-release": "Launch and release",
     "measure-learn-grow": "Measure, learn and grow",
     "run-evolve-retire": "Run, evolve and retire",
     "product-leadership": "Product leadership",
-    "people-careers": "People and careers",
+    "people-and-careers": "People and careers",
 }
 
 

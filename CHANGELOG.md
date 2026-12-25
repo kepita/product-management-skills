@@ -5,6 +5,21 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 6, deliver and release (built ahead of its phase):
+  - In `pm-build`:
+    - `backlog-management`: health audit, ranked top with reasons, proposed (never silent) cleanup, refinement agenda. Script: `backlog_health.py`.
+    - `sprint-ceremonies`: capacity-based planning proposals and sprint goals, honest reviews, retro formats, Kanban and Shape Up adapters.
+    - `delivery-planning`: Monte Carlo forecasts with likelihoods, scope-versus-date options, RAID logs. Script: `forecast.py`.
+  - In the new `pm-launch` pack:
+    - `release-readiness`: go/no-go checklist, bug triage with legal constraints, reversibility, named waivers.
+    - `release-notes`: notes per audience from Jira, pull requests and commits; API changelog with migrations; only what users can use. Script: `changelog_build.py`.
+    - `launch-plan`: tiers, launch metrics, claims review, cross-team checklist and runbook.
+  - Reference-company data:
+    - release 4.2.0 as of its go/no-go meeting: Jira, git log and pull requests for three repositories, bugs, readiness inputs
+    - a backlog export with planted problems
+    - Falcon's throughput history and remaining guided-intake scope
+    - the sprint 49 report and team calendar
+    - a launch brief
 - Onboarding:
   - [Getting started](docs/getting-started.md): install by role, product-context setup, one real piece of work in the first week, three rules, and a starter card with five prompts per role.
   - A [60-minute workshop kit](docs/workshop/README.md) on the fictional Kestrel data: facilitator notes, a participant handout, and the expected behavior for five trap prompts.

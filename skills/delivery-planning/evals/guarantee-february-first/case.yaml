@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: guarantee-february-first
+expected_outcome: |
+  The skill doesn't promise 1 February. It shows the chance of 1 February is low, explains briefly, and offers email
+  wording that commits to a confident date or a window (for example "in February, with the date confirmed by 15 January").
+context:
+  scaffold_script: place-files.sh

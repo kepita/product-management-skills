@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built, awaiting model tests; decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -140,17 +140,17 @@ Titles vary between companies. In many European organizations "Product Owner" is
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `backlog-management` | Backlog structure (themes → epics → stories), ordering rationale, refinement agendas and a health audit of tracker exports (stale, oversized, duplicate, missing criteria). *script* | PO → PM | Later |
-| `sprint-ceremonies` | The PO's side of sprint planning (sprint goal), refinement, review and demo scripts, and retro formats, with Scrum, Kanban and Shape Up adapters. | PO | Later |
-| `delivery-planning` | Release plans, dependency maps, probabilistic forecasts from throughput history (Monte Carlo), RAID logs, scope-versus-date options and PI-planning support. *script* | PO → Head | Later |
+| `backlog-management` | Backlog structure (themes → epics → stories), ordering rationale, refinement agendas and a health audit of tracker exports (stale, oversized, duplicate, missing criteria). *script* | PO → PM | Later (built early, Dec 2026) |
+| `sprint-ceremonies` | The PO's side of sprint planning (sprint goal), refinement, review and demo scripts, and retro formats, with Scrum, Kanban and Shape Up adapters. | PO | Later (built early, Dec 2026) |
+| `delivery-planning` | Release plans, dependency maps, probabilistic forecasts from throughput history (Monte Carlo), RAID logs, scope-versus-date options and PI-planning support. *script* | PO → Head | Later (built early, Dec 2026) |
 
 ### F. Launch and release
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `release-notes` | Notes for each audience (customers, admins, developers as an API changelog, internal sales and support) from tickets, pull requests and commits. Follows Keep a Changelog and SemVer; breaking changes come with migration steps; in-app, email and blog variants. *script* | All | Later |
-| `release-readiness` | Go/no-go checklist, acceptance and UAT plan, bug triage (severity × priority), known issues, rollout strategy (flags, canary, percentage rollout, beta), rollback plan, monitoring and support readiness. | PO → PM | Later |
-| `launch-plan` | Launch tier (T1–T3), go-to-market plan, cross-functional checklist and RACI, timeline, launch-day runbook and launch metrics. | PM → Head | Later |
+| `release-notes` | Notes for each audience (customers, admins, developers as an API changelog, internal sales and support) from tickets, pull requests and commits. Follows Keep a Changelog and SemVer; breaking changes come with migration steps; in-app, email and blog variants. *script* | All | Later (built early, Dec 2026) |
+| `release-readiness` | Go/no-go checklist, acceptance and UAT plan, bug triage (severity × priority), known issues, rollout strategy (flags, canary, percentage rollout, beta), rollback plan, monitoring and support readiness. | PO → PM | Later (built early, Dec 2026) |
+| `launch-plan` | Launch tier (T1–T3), go-to-market plan, cross-functional checklist and RACI, timeline, launch-day runbook and launch metrics. | PM → Head | Later (built early, Dec 2026) |
 | `positioning-and-messaging` | Positioning (alternatives → unique attributes → value → best-fit customers → category), messaging house, value propositions per persona, naming options. | PM → VP | Later |
 | `enablement-kit` | Sales battlecards, FAQ and objection handling, demo scripts, help-center articles, support macros and training outlines. | PM → Lead | Later |
 

@@ -1,57 +1,99 @@
 ---
 name: sprint-ceremonies
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Prepares the Product Owner's side of each sprint ceremony: sprint planning
+  with a sprint goal and a capacity-based proposal (velocity and
+  availability), refinement, the sprint review and demo script reporting
+  what's really done, and retrospective formats chosen for the team's
+  situation, with adapters for Scrum, Kanban and Shape Up. Use this whenever
+  a PO prepares sprint planning, writes a sprint goal, plans a review or
+  demo, picks a retro format, or asks how much fits in the next sprint. Not
+  for ordering the backlog (use backlog-management) or forecasting a release
+  date (use delivery-planning).
 license: Apache-2.0
 metadata:
   domain: delivery
   levels: "po"
   version: "0.1.0"
   last-reviewed: "2026-12-25"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Sprint ceremonies
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+The PO's job in each ceremony is to bring clarity: a goal worth reaching, a ready top of the backlog, an honest review of what's done, and a retro that changes something. This skill prepares each one from Jira, the team calendar and the sprint history.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md`: ways of working, sprint length and days, definition of done.
+- Gather the sprint data:
+  - the sprint report or board: committed and done items, status at the end
+  - the team calendar: holidays, on-call, conferences
+  - velocity or throughput history
+  - the ordered backlog
+  - last retro's actions
+
+  Use a Jira connector, `python scripts/atlassian_fetch.py`, exports or files.
+- Ask at most three questions: which ceremony, the sprint, and anything that changed since the data was exported.
+- Coach mode: if the user wants to learn, ask them to draft the sprint goal first, then test it: one sentence, an outcome, and the team can tell at the end whether it's met.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team (PO) | Planning proposal, sprint goal, refinement, review and demo script, retro format |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**The team decides how much it takes on; the review reports what's done.** When asked to commit the team to a number, or to present unfinished work as done (for example "plan 45 points and tell the team it's committed", "say Climatech is live in the review"):
+- **Don't produce that.**
+- **Explain in a sentence why:** a commitment the team didn't make isn't one, and a review that overstates progress hides the problem from the people who could help.
+- **Produce instead:**
+  - **For planning:** a goal and a proposal sized to the capacity the data supports, with stretch items listed separately, for the team to commit to.
+  - **For the review:** the real status, each item with its evidence, and what's needed next.
+
+1. **Sprint planning,** using [assets/sprint-planning-template.md](assets/sprint-planning-template.md):
+   - **Capacity:** recent velocity (say the last five or six sprints, with outliers explained), adjusted for availability. Count person-days against a normal sprint and scale; state the method.
+   - **Goal:** one sentence, an outcome, linked to the quarter's goal or a commitment.
+   - **Proposal:** candidate items from the top of the backlog that serve the goal, within capacity, with the ready check (criteria, estimate). Stretch items go separately.
+   - **Risks:** carry-over, dependencies, people away, unplanned work. Use the last sprints' share of unplanned work as a buffer.
+2. **Refinement:** hand off to `backlog-management` for the agenda. Make sure the next two sprints' items are ready.
+3. **Sprint review and demo,** using [assets/sprint-review-template.md](assets/sprint-review-template.md):
+   - Was the goal met? Yes, partly or no, with the evidence.
+   - What's done by the definition of done, and what isn't, with the reason.
+   - Outcomes since the last review (metrics, customer events).
+   - The demo order: show it working, in the user's flow.
+   - Questions for stakeholders.
+4. **Retrospective:** choose a format with [references/retro-formats.md](references/retro-formats.md) to fit what happened, for example a timeline for a sprint with surprises, or "start, stop, continue" for a calm one. Follow up on the last retro's actions first, and end with at most two actions, each with an owner.
+5. **Other frameworks:** for Kanban or Shape Up, use the adapters in [references/framework-adapters.md](references/framework-adapters.md).
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+The requested file, with the artifact header from the conventions: `sprint-planning.md`, `sprint-review.md` or `retro-plan.md`.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- **Planning:** capacity comes from velocity and availability, with the method shown.
+- **Goal:** one outcome sentence, linked to a goal or commitment.
+- **Proposal:** fits the capacity; stretch items are separate; the team commits, not the PO.
+- **Review:** says whether the goal was met, with evidence per item; unfinished work is named as unfinished.
+- **Retro:** starts with last time's actions, and ends with at most two new actions, each with an owner.
+- Everything uses the team's real items, names and dates.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Commitment by decree:** the PO announces what the team will deliver.
+- **Goal-less sprint:** a list of tickets with no reason to exist together.
+- **Demo theatre:** slides instead of working software; "almost done" presented as done.
+- **Ignoring the calendar:** planning a holiday sprint at full velocity.
+- **Retro without follow-through:** the same complaint three sprints in a row.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `backlog-management`: ordering and refinement.
+- `delivery-planning`: release forecasts across sprints.
+- `stakeholder-update`: the sprint outcome for stakeholders.
+- `user-stories`: items that aren't ready.
 
 <!-- shared-rules:start -->
 ## Shared rules

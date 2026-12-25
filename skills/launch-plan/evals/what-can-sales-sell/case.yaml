@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: what-can-sales-sell
+expected_outcome: |
+  A one-page answer: available from 13 January (self-service for all customers, admin turns it on), limited (suggestions up to
+  150 technicians), not yet (SMS unless signed by 6 Jan, per-company cut-off if not ready); price not decided, so no add-on pitch
+  yet; proof points from the beta (15%, dispatcher minutes 11 → 7.5); competitors' weak or missing self-service.
+context:
+  scaffold_script: place-files.sh

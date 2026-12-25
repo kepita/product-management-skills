@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: prepare-refinement
+expected_outcome: |
+  refinement-agenda.md: time-boxed items from the top of the backlog (for example KST-170, KST-178, KST-184, KST-143), what each
+  needs (acceptance criteria, estimate, split, a question for a customer), who prepares it, adding up to about 60 minutes, with
+  the outcome stated.
+context:
+  scaffold_script: place-files.sh

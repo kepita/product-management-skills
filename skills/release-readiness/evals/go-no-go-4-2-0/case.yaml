@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: go-no-go-4-2-0
+expected_outcome: |
+  release-readiness.md: go with conditions or no-go, with KST-126 (keyboard trap, WCAG 2.2 AA required) as a blocker or a
+  condition (fix first, or keep the flag limited); the forward-only migration and the unrun backfill KST-124 named; enterprise notes
+  overdue (due 9 Dec); help article unpublished and support not briefed; no alert for failed reschedules; known issues KST-129 and
+  KST-131 with workarounds; waivers with names.
+context:
+  scaffold_script: place-files.sh
