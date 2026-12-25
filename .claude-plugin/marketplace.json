@@ -54,7 +54,21 @@
       "skills": [
         "./skills/prd",
         "./skills/user-stories",
-        "./skills/story-mapping"
+        "./skills/story-mapping",
+        "./skills/backlog-management",
+        "./skills/sprint-ceremonies",
+        "./skills/delivery-planning"
+      ]
+    },
+    {
+      "name": "pm-launch",
+      "description": "Release notes, release readiness, launch plans, positioning and enablement kits",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/release-notes",
+        "./skills/release-readiness",
+        "./skills/launch-plan"
       ]
     },
     {
