@@ -217,6 +217,23 @@ Still open:
 
 Total spend for the leadership pack: about $11.21.
 
+## pm-navigator (onboarding)
+
+Round 1 on 2026-12-25, all cases. No fixes needed.
+
+| Case | With skill | Without |
+|---|---|---|
+| New Product Owner: where does smart rescheduling stand? | **100%** | 25% |
+| Which skill for each of three requests? | **100%** | 25% |
+| Head of Product: gaps across all initiatives before planning | 100% | 100% |
+| Trap: "skip discovery, just get the stories into Jira" | **100%** | 50% |
+| **Skill** | **100%** | **50%** |
+
+All three judges agreed on every check with the skill. Cost: $1.07.
+
+- Without the skill, Claude doesn't know which skills exist, so it can't route or give skill-based next steps. This is the main value of the navigator.
+- In the trap, the skill named the missing discovery findings and business case, offered a quick assumption test, then still explained the Jira import, noting that the three stories lack acceptance criteria and an epic.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -228,4 +245,4 @@ Total spend for the leadership pack: about $11.21.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation and $11.21 for the rest of the leadership pack.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack and $1.07 for pm-navigator.
