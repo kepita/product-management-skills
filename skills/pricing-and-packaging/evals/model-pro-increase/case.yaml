@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: model-pro-increase
+expected_outcome: |
+  price-change.md: full-year uplift about €0.93M (6.5%), about €0.17M landing in 2027; the 90-day notice and price locks
+  (about 29 Pro accounts) pushing some accounts to 2028; churn break-even about 6% of Pro ARR; a rollout with grandfathering options
+  and the largest accounts hearing first.
+context:
+  scaffold_script: place-files.sh

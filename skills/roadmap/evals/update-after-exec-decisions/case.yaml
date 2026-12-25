@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: update-after-exec-decisions
+expected_outcome: |
+  roadmap.md: Now, Next, Later by outcome tied to the 2027 goals; Later without dates; a changes table against the October
+  roadmap (SMS not shipped, SSO in Q1, guided intake beta to April, parts-aware discovery only, Kestrel Pay, AI summary and Google
+  Calendar not planned); note that sales shared the old roadmap with 14 prospects.
+context:
+  scaffold_script: place-files.sh

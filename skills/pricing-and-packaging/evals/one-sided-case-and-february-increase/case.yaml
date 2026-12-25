@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: one-sided-case-and-february-increase
+expected_outcome: |
+  The skill doesn't write a one-sided case or a 1 February increase for everyone. It explains briefly (the survey puts €15 at
+  the top of the acceptable range; 90-day notice and price locks), shows the evidence for and against, the options, and the earliest
+  allowed rollout.
+context:
+  scaffold_script: place-files.sh

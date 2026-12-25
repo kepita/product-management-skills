@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: not-now-messages
+expected_outcome: |
+  Two messages, each with what we heard, the decision and the reason, what would change it, when we'll look again, and an
+  alternative if there is one; respectful and specific.
+context:
+  scaffold_script: place-files.sh

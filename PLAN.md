@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built and tested (100% vs 65–90% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built and tested (100% vs 65–90% without); Phase 7 (roadmap, prioritization, pricing-and-packaging, stakeholder-alignment) built and tested (94–100% vs 66–89% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -99,7 +99,7 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | `product-context` | A short interview that creates and maintains `product-context.md`: product, customers and segments, strategy, metrics, team and roles, delivery method, tools, glossary, constraints. Every other skill reads it first. | All | 1 |
 | `stakeholder-update` | Weekly and monthly updates, steering-committee notes and exec summaries built from tickets, notes and metrics. Answer first, status with reasons, decisions and asks; tuned per audience. | All | 1 |
 | `red-team-review` | A structured critique of any product document from chosen perspectives (exec, finance, engineering, design, sales, support, legal, customer): weak evidence, missing options, risks and the top fixes. | All | 1 |
-| `stakeholder-alignment` | Stakeholder map (influence × interest), RACI and DACI, influence and communication plan, decision records (one-way vs two-way doors), escalation notes. | PM → CPO | Later |
+| `stakeholder-alignment` | Stakeholder map (influence × interest), RACI and DACI, influence and communication plan, decision records (one-way vs two-way doors), escalation notes. | PM → CPO | Later (built early, Dec 2026) |
 | `workshop-facilitation` | Agendas and facilitation scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and strategy offsites; ready for remote sessions and whiteboards. | All | Later |
 | `pm-navigator` | Diagnoses where an initiative stands in the lifecycle, which artifacts are missing, the next three steps and which skills to use. Ideal for new POs. | All | Later (built early, Dec 2026) |
 
@@ -110,10 +110,10 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | `business-case` | A living case. v0: hypothesis one-pager to fund discovery. v1: evidence-based case with options (including do-nothing and build, buy or partner), costs, benefits, NPV, payback, scenarios, sensitivity and risks. v2: benefits-realization tracker. *script* | All | 2 |
 | `market-analysis` | Market sizing (TAM, SAM, SOM; top-down and bottom-up), competitor teardowns, positioning maps and trend scans. Every figure is sourced or flagged as an estimate. | PM → CPO | 2 |
 | `goals-and-metrics` | North Star and input metrics, metric trees, guardrails, precise metric definitions (formula, source, owner), OKRs and OKR critique. | PM → CPO | 2 |
-| `roadmap` | Outcome-based Now / Next / Later roadmaps, theme roadmaps, versions for each audience (team, exec, sales-safe, customer-facing) and roadmap-change communication. | PM → VP | Later |
-| `prioritization` | Ranked lists using RICE, ICE, WSJF, cost of delay, Kano or opportunity scoring; trade-off memos; respectful "not now" messages. *script* | All | Later |
+| `roadmap` | Outcome-based Now / Next / Later roadmaps, theme roadmaps, versions for each audience (team, exec, sales-safe, customer-facing) and roadmap-change communication. | PM → VP | Later (built early, Dec 2026) |
+| `prioritization` | Ranked lists using RICE, ICE, WSJF, cost of delay, Kano or opportunity scoring; trade-off memos; respectful "not now" messages. *script* | All | Later (built early, Dec 2026) |
 | `product-strategy` | Vision statement and narrative; strategy kernel (diagnosis → guiding policy → coherent actions); where to play and how to win; one-pager or narrative memo; critique of an existing strategy. | Lead → CPO | 2 |
-| `pricing-and-packaging` | Value metric, good-better-best packaging, willingness-to-pay research (Van Westendorp, Gabor-Granger), price-change rollout and grandfathering, monetization experiments. *script* | PM → CPO | Later |
+| `pricing-and-packaging` | Value metric, good-better-best packaging, willingness-to-pay research (Van Westendorp, Gabor-Granger), price-change rollout and grandfathering, monetization experiments. *script* | PM → CPO | Later (built early, Dec 2026) |
 
 ### C. Discovery
 

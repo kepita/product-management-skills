@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: sales-safe-version
+expected_outcome: |
+  roadmap-sales.md: no internal names or Jira keys; Now with committed items (self-service rescheduling available; SSO before
+  March), Next by quarter labeled planned, Later as themes; nothing unfunded; a don't-promise list and exact wording.
+context:
+  scaffold_script: place-files.sh
