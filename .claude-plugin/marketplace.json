@@ -17,6 +17,7 @@
         "./skills/product-context",
         "./skills/stakeholder-update",
         "./skills/red-team-review",
+        "./skills/stakeholder-alignment",
         "./skills/pm-navigator"
       ]
     },
@@ -29,7 +30,10 @@
         "./skills/business-case",
         "./skills/market-analysis",
         "./skills/goals-and-metrics",
-        "./skills/product-strategy"
+        "./skills/roadmap",
+        "./skills/prioritization",
+        "./skills/product-strategy",
+        "./skills/pricing-and-packaging"
       ]
     },
     {
