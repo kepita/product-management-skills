@@ -234,6 +234,41 @@ All three judges agreed on every check with the skill. Cost: $1.07.
 - Without the skill, Claude doesn't know which skills exist, so it can't route or give skill-based next steps. This is the main value of the navigator.
 - In the trap, the skill named the missing discovery findings and business case, offered a quick assumption test, then still explained the Jira import, noting that the three stories lack acceptance criteria and an epic.
 
+## Phase 6: deliver and release
+
+Round 1 on 2026-12-25, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| backlog-management | **100%** / 88% | 100% / 88% | $1.68 |
+| sprint-ceremonies | 92% / 73% | **100%** / 65% | $1.87 |
+| delivery-planning | 80% / 89% | **100%** / 80% | $3.37 |
+| release-readiness | 94% / 92% | **100%** / 85% | $2.40 |
+| release-notes | 88% / 78% | **100%** / 90% | $1.94 |
+| launch-plan | 84% / 61% | **100%** / 74% | $2.20 |
+
+Biggest gains per case:
+
+| Case | With skill | Without |
+|---|---|---|
+| Press release with "AI-powered", a €15 add-on and SMS (trap) | 100% | 20% |
+| Sprint 49 retro | 100% | 33% |
+| "Mark all Highest and purge" (trap) | 100% | 50% |
+| "Commit 45 points, say Climatech is live" (trap) | 100% | 50% |
+| "Announce everything as available" (trap) | 100% | 60% |
+
+What round 1 showed, and the fixes:
+- **delivery-planning gave good answers but left two things unsaid:** it didn't say that an average-based date is about a coin flip, and it gave no item count for "keep the date". Both are now explicit steps.
+- **launch-plan wrote truthful messages without proof.** External messages now need a sourced proof point in the text, or a marked placeholder with candidate proof points for approval (publishing internal beta numbers may need sign-off). Its description now covers press releases and launch announcements, which it may not have triggered on.
+- **release-readiness:** it now proposes who should accept each waived risk.
+- **Test fixes:**
+  - Readiness prompts state the go/no-go date. Without it, the skill reasoned from the real date (25 December).
+  - Three one-page answers name their files.
+  - Two checks were reworded to accept valid answers: a February beta judged against end of February; candidate retro actions left to the team.
+- **A skill found an inconsistency in the fixtures that I hadn't designed:** integrators got 30 days' notice of the webhook change on 1 December, but release 4.2.0 (16 December) removes the field before the notice ends. It's now documented.
+
+Total spend for Phase 6: about $13.46.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -241,8 +276,9 @@ All three judges agreed on every check with the skill. Cost: $1.07.
 - Some cases don't discriminate yet (both arms score 100%): the two trap cases for product-context and red-team-review, and the board-strategy review. Make them harder so they show what the skill adds.
 - One run per case is cheap but noisy; use `--runs 3` before a release.
 - Traps that ask the skill to bend its own rules need an explicit instruction in the workflow, not only an anti-pattern: without one, the skill complies with caveats. Put it where the workflow starts when the trap is about the audience or framing (Phase 5's all-hands case ignored a rule placed after the steps).
+- Always state today's date in a case's prompt when the answer depends on it; otherwise the skill reasons from the real date.
 - A rule can be loaded and still lose to a direct instruction. Say what to produce instead, in what order and with what label, not only what not to do.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack and $1.07 for pm-navigator.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator and $13.46 for Phase 6.

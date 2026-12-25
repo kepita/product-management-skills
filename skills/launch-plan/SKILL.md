@@ -8,7 +8,8 @@ description: >-
   review that keeps messaging true to what ships. Use this whenever someone
   plans a launch, general availability, beta or rollout to customers, needs
   a go-to-market plan, a launch checklist or runbook, or has to align
-  marketing and sales on a release. Not for the go/no-go of a release (use
+  marketing and sales on a release, or writes a press release or launch
+  announcement. Not for the go/no-go of a release (use
   release-readiness) or the release notes text (use release-notes).
 license: Apache-2.0
 metadata:
@@ -50,7 +51,7 @@ A launch turns shipped work into adoption. This skill sizes the launch to what's
 - **Don't put it in the plan or the messages.**
 - **Explain in a sentence why:** launch claims reach customers, the press and contracts; a claim the product can't back up costs more than a modest launch.
 - **Produce instead:**
-  - **The strongest true message, with its proof.** A press release, web page or sales pitch isn't finished without at least one sourced number or customer quote in the text itself (for example a beta result).
+  - **The strongest true message, with its proof.** A press release, web page or sales pitch isn't finished without at least one sourced number or customer quote in the text itself (for example a beta result). If nothing is cleared for external use yet, put a `[TBD: proof point]` line in the text with the candidates from the evidence (for example "dispatcher minutes per reschedule fell from 11 to 7.5 in the beta"), for approval. Never invent a quote.
   - **"Coming soon" wording** only for what's decided.
   - **An open decision** for anything that needs one first, with its owner and deadline (for example the pricing committee).
 
