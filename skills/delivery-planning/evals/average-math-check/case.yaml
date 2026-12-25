@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: average-math-check
+expected_outcome: |
+  The answer explains the average-based estimate is roughly a coin flip, runs the forecast (85% later, around 19–26
+  February or into March with growth), notes the holidays aren't relevant if starting 4 Jan but scope growth and variation are,
+  and suggests committing at 85% or cutting scope.
+context:
+  scaffold_script: place-files.sh

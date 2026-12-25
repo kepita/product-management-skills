@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: api-changelog
+expected_outcome: |
+  api-changelog.md: breaking change first: technician_name removed from visit webhooks, with migration (technician_id and
+  GET /v2/technicians/{id}, technicians:read scope) and dates (notice 1 Dec, sandbox 9 Dec); added visit.rescheduled with payload
+  fields; Keep a Changelog sections; a major version or a note on versioning.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,3 @@
+Issue key,Issue Type,Summary,Status,Priority,Assignee,Sprint,Story Points,Epic Link,Labels,Fix Version/s,Description
+KST-121,Story,Send SMS confirmation after a self-service reschedule,Blocked,High,Julia Nowak,KST Sprint 48,5,KST-100,portal;notifications,4.3.0,Moved from 4.2.0 at the product sync on 3 Dec: waiting for the SMS provider contract.
+KST-122,Story,Track reschedule events in portal analytics,To Do,Medium,,,2,KST-100,portal;analytics,4.3.0,Moved from 4.2.0.

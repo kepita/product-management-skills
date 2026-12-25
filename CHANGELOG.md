@@ -5,6 +5,21 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 6, deliver and release (built ahead of its phase):
+  - In `pm-build`:
+    - `backlog-management`: health audit, ranked top with reasons, proposed (never silent) cleanup, refinement agenda. Script: `backlog_health.py`.
+    - `sprint-ceremonies`: capacity-based planning proposals and sprint goals, honest reviews, retro formats, Kanban and Shape Up adapters.
+    - `delivery-planning`: Monte Carlo forecasts with likelihoods, scope-versus-date options, RAID logs. Script: `forecast.py`.
+  - In the new `pm-launch` pack:
+    - `release-readiness`: go/no-go checklist, bug triage with legal constraints, reversibility, named waivers.
+    - `release-notes`: notes per audience from Jira, pull requests and commits; API changelog with migrations; only what users can use. Script: `changelog_build.py`.
+    - `launch-plan`: tiers, launch metrics, claims review, cross-team checklist and runbook.
+  - Reference-company data:
+    - release 4.2.0 as of its go/no-go meeting: Jira, git log and pull requests for three repositories, bugs, readiness inputs
+    - a backlog export with planted problems
+    - Falcon's throughput history and remaining guided-intake scope
+    - the sprint 49 report and team calendar
+    - a launch brief
 - Onboarding:
   - [Getting started](docs/getting-started.md): install by role, product-context setup, one real piece of work in the first week, three rules, and a starter card with five prompts per role.
   - A [60-minute workshop kit](docs/workshop/README.md) on the fictional Kestrel data: facilitator notes, a participant handout, and the expected behavior for five trap prompts.
@@ -51,7 +66,7 @@ All notable changes to this library are documented here. The format follows [Kee
   - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.
   - `red-team-review`: multi-perspective critique of product documents, with an evidence audit, a verdict and ranked fixes.
   - Four test cases per skill, built on the reference company.
-- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%; `post-launch-review` 100% vs 81%, `tracking-plan` 100% vs 68%, `ab-test` 100% vs 94%, `product-analytics` 100% vs 100%, `growth-and-retention` 100% vs 83%; `portfolio-allocation` 100% vs 76%, `product-financials` 100% vs 88%, `annual-planning` 100% vs 76%, `product-org-design` 95% vs 71%, `board-and-exec-comms` 94% vs 76%, `product-due-diligence` 100% vs 100%; `pm-navigator` 100% vs 50%.
+- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%; `post-launch-review` 100% vs 81%, `tracking-plan` 100% vs 68%, `ab-test` 100% vs 94%, `product-analytics` 100% vs 100%, `growth-and-retention` 100% vs 83%; `portfolio-allocation` 100% vs 76%, `product-financials` 100% vs 88%, `annual-planning` 100% vs 76%, `product-org-design` 95% vs 71%, `board-and-exec-comms` 94% vs 76%, `product-due-diligence` 100% vs 100%; `pm-navigator` 100% vs 50%; `backlog-management` 100% vs 88%, `sprint-ceremonies` 100% vs 65%, `delivery-planning` 100% vs 80%, `release-readiness` 100% vs 85%, `release-notes` 100% vs 90%, `launch-plan` 100% vs 74%.
 - The plan for the library ([PLAN.md](PLAN.md)): 52 skills in 10 domains, a 21-skill first wave, packs, role guides, quality approach and roadmap.
 - Repository foundations (Phase 0):
   - skill catalog (`catalog.yaml`)

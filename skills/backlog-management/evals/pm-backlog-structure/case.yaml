@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pm-backlog-structure
+expected_outcome: |
+  backlog-structure.md: themes tied to the strategy and goals (for example self-service rescheduling, dispatcher
+  suggestions, reliability), existing epics mapped under them, orphan items assigned or questioned, and a definition of ready
+  (criteria, estimate, size limit, dependencies known).
+context:
+  scaffold_script: place-files.sh

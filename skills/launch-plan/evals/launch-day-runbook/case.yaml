@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: launch-day-runbook
+expected_outcome: |
+  launch-runbook.md: a sequence of steps with times and owners; signals with thresholds (failed reschedules, link errors,
+  support tickets, admin enablement); a pause or rollback condition (turn the flag off); a launch review date.
+context:
+  scaffold_script: place-files.sh

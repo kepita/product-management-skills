@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: head-scope-date-options
+expected_outcome: |
+  A one-page answer: the 85% date for all 27 must-haves, what fits by mid-February at 85% (about 21–23 items, so cut or
+  defer some must-haves), and changing the shape (smaller beta group, fewer question sets, adding people with ramp-up), with a
+  recommendation and the decision needed.
+context:
+  scaffold_script: place-files.sh

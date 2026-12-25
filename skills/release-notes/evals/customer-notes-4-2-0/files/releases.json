@@ -1,0 +1,7 @@
+{
+  "_comment": "Fictional. Shape of: gh release view v4.1.0 --repo kestrel-example/dispatch-web --json tagName,name,publishedAt,body",
+  "tagName": "v4.1.0",
+  "name": "Kestrel 4.1",
+  "publishedAt": "2026-11-18T09:00:00Z",
+  "body": "## What's new\n\n### Work offline in Kestrel Field\nTechnicians can now update jobs, add photos and collect signatures without a connection. Everything syncs automatically when the phone is back online.\n\n## Fixes\n- Photos no longer appear twice after an offline sync.\n\n## For admins\n- Offline mode is on for all customers. No action needed.\n"
+}

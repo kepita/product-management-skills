@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: rollout-and-rollback
+expected_outcome: |
+  rollout-plan.md: staged flags (beta customers, then Liftgroep Oost and Climatech) with checkpoints and owners; rollback via
+  flags, and a database backup before the forward-only migration; the backfill KST-124 scheduled; alerts to add; the 18 Dec freeze;
+  Climatech's 4-hour cut-off question.
+context:
+  scaffold_script: place-files.sh

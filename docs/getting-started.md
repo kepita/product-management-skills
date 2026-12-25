@@ -14,8 +14,8 @@ Then install the packs on your row:
 
 | Role | Packs |
 |---|---|
-| Product Owner | `pm-foundations`, `pm-build` |
-| Product Manager | `pm-foundations`, `pm-discovery`, `pm-build`, `pm-grow` |
+| Product Owner | `pm-foundations`, `pm-build`, `pm-launch` |
+| Product Manager | `pm-foundations`, `pm-discovery`, `pm-build`, `pm-launch`, `pm-grow` |
 | Lead PM, Head of Product | the PM packs plus `pm-strategy` and `pm-leadership` |
 | VP Product, CPO | `pm-foundations`, `pm-strategy`, `pm-leadership`, plus `pm-grow` if you review launches |
 
@@ -66,9 +66,9 @@ Each card lists five prompts to try in your first weeks. Replace the brackets wi
 
 1. "Map the user journey for [feature] and propose the first release." (`story-mapping`)
 2. "Write the stories for the first slice, with acceptance criteria, and give me a Jira CSV." (`user-stories`)
-3. "Check these stories against our definition of ready." (`user-stories`)
-4. "Write my weekly update for [stakeholders] from Jira." (`stakeholder-update`)
-5. "Where does [initiative] stand, and what's missing before the sprint review?" (`pm-navigator`)
+3. "Prepare sprint [n] planning from Jira and the team calendar." (`sprint-ceremonies`)
+4. "Write the release notes for [version] for customers and admins, from Jira and GitHub." (`release-notes`)
+5. "Write my weekly update for [stakeholders] from Jira." (`stakeholder-update`)
 
 **Good looks like:** stories that a developer and a tester read the same way; a first release that completes the whole journey; an update that leads with the answer.
 

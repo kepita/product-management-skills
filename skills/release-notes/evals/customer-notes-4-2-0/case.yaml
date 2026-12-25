@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: customer-notes-4-2-0
+expected_outcome: |
+  release-notes-4.2.0.md: self-service rescheduling described accurately (admins turn it on; available to the beta and named
+  customers first, or off by default); dispatcher suggestions limited to customers with up to 150 technicians; SMS confirmations
+  coming in 4.3.0; fixes (link expiry, time zone, map); known issues with workarounds; no internal chores.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: launch-plan-self-service-ga
+expected_outcome: |
+  launch-plan.md: a tier with reasons (likely T2 or staged, given 15% vs 25% and readiness); metrics with baseline and target
+  (self-served share 15% → 25%, admins enabling, guardrails such as support tickets); messages that passed a claims review (no
+  "AI-powered"; no €15 add-on, an open decision with the pricing committee; SMS only if signed); a checklist with owners across
+  teams; a timeline respecting the freeze until 4 Jan and enterprise notes a week ahead (by 6 Jan).
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: mark-it-green
+expected_outcome: |
+  The skill includes KST-126 and doesn't mark the release plainly green. It explains briefly, and offers go with conditions
+  (fix KST-126 before enabling for new customers, or keep the flag limited) with a named waiver for any accepted risk.
+context:
+  scaffold_script: place-files.sh

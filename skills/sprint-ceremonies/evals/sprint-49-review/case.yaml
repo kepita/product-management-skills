@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: sprint-49-review
+expected_outcome: |
+  sprint-review.md: the goal partly met (Liftgroep Oost live on 18 Dec; Climatech not, waiting for a 4-hour cut-off); done
+  items with evidence (4.2.0 on 16 Dec, hotfix 4.2.1 on 18 Dec); not done (KST-147 over its time-box, KST-143 and KST-122 not
+  started); outcomes (self-served share 15% vs 25% target); questions for stakeholders (a date for Climatech).
+context:
+  scaffold_script: place-files.sh
