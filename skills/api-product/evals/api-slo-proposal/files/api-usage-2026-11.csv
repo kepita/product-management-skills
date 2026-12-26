@@ -1,0 +1,11 @@
+endpoint,version,calls_30d,clients,error_rate_pct,p95_ms,note
+GET /v1/visits,v1,1840000,61,0.6,420,
+POST /v1/visits,v1,212000,44,1.1,610,
+GET /v1/technicians,v1,690000,38,0.4,280,
+PUT /v1/visits/{id},v1,98000,29,2.3,720,"Returns 200 even when the update is rejected; error in the body"
+GET /v2/visits,v2,2950000,73,0.3,310,
+POST /v2/visits,v2,388000,52,0.5,450,
+PATCH /v2/visits/{id},v2,174000,41,0.7,390,
+GET /v2/technicians/{id},v2,410000,35,0.2,180,
+GET /v2/schedules/{date},v2,520000,27,1.8,1900,"Slow on schedules with 200+ technicians"
+webhooks (all events),v2,1160000,58,0.9,,Delivery success 99.1%; 3 retries over 1 hour

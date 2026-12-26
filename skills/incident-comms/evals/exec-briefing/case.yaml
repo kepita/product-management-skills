@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: exec-briefing
+expected_outcome: |
+  exec-briefing.md: business impact first (all customers' morning planning, 22 enterprise SLA customers, the SLA missed with a 5%
+  credit, Climatech escalation, 3,100 visits, first-visit-on-schedule 74.2%), the cause in plain words, what's being done with dates,
+  customer conversations, and decisions needed (for example a comms owner, proactive credits, migration rules).
+context:
+  scaffold_script: place-files.sh

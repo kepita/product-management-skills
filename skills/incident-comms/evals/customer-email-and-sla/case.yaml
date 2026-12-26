@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: customer-email-and-sla
+expected_outcome: |
+  customer-email.md: plain account, the cause owned, the impact, what changes with dates; the SLA position by the contract
+  definition (50 unavailable minutes so far this month, availability 99.888%, below 99.9%, a 5% credit) and how to claim it (within
+  30 days of month end), noting it's final at month end; the written report within 5 business days.
+context:
+  scaffold_script: place-files.sh

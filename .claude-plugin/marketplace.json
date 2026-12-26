@@ -89,6 +89,19 @@
       ]
     },
     {
+      "name": "pm-run",
+      "description": "Incident communication, deprecation and sunset, trust and compliance, API products and product ops",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/incident-comms",
+        "./skills/deprecation-and-sunset",
+        "./skills/trust-and-compliance",
+        "./skills/api-product",
+        "./skills/product-ops"
+      ]
+    },
+    {
       "name": "pm-leadership",
       "description": "Portfolio allocation, annual planning, org design, product financials, board communication and due diligence",
       "source": "./",

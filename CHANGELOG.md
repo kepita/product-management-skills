@@ -5,6 +5,18 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 8, the new `pm-run` pack (built ahead of its phase):
+  - `incident-comms`: status updates by stage, the customer email and incident report, exec briefings, SLA impact by the contract's definition, product follow-ups from post-mortems. Script: `sla_calc.py`.
+  - `deprecation-and-sunset`: decision memo, impact by segment and heavy users, gaps and migration paths, contract and data checks, a notice timeline checked against minimum notice, and a staged shutdown. Script: `sunset_impact.py`.
+  - `trust-and-compliance`: EU-first triage (GDPR and DPIA triggers, EAA and WCAG, AI Act, CRA, NIS2, DSA) with dated sources, requirements, questions for legal and safe statements; not legal advice.
+  - `api-product`: developer journeys and DX standards, specs, a versioning and deprecation policy with Deprecation and Sunset headers, and SLOs from usage. Script: `api_usage.py`.
+  - `product-ops`: rituals calendar, meeting load with scenarios, one template per artifact, tracker rules, a decision log, and a team-level weekly digest. Script: `meeting_load.py`.
+  - Reference-company data:
+    - incident INC-2027-003 with per-minute error rates and SLA terms
+    - Planner Classic usage, contract and gaps
+    - API usage and state of play
+    - a compliance intake
+    - the product team's meeting inventory and survey
 - Phase 7, built ahead of its phase:
   - `roadmap`: outcome-based Now, Next and Later, versions per audience, and roadmap-change notes; commits only to what's funded.
   - `prioritization`: RICE, ICE and WSJF with rank ranges and method comparison, judgment for commitments and dependencies, trade-off memos and "not now" messages; scores never tuned to a preferred answer. Script: `prioritize.py`.
@@ -79,7 +91,7 @@ All notable changes to this library are documented here. The format follows [Kee
   - `stakeholder-update`: status updates for team, stakeholders and execs, built from Jira, Confluence and GitHub. Includes `collect_status.py`, which counts sprint and epic progress and reconciles merged code with Jira.
   - `red-team-review`: multi-perspective critique of product documents, with an evidence audit, a verdict and ranked fixes.
   - Four test cases per skill, built on the reference company.
-- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%; `post-launch-review` 100% vs 81%, `tracking-plan` 100% vs 68%, `ab-test` 100% vs 94%, `product-analytics` 100% vs 100%, `growth-and-retention` 100% vs 83%; `portfolio-allocation` 100% vs 76%, `product-financials` 100% vs 88%, `annual-planning` 100% vs 76%, `product-org-design` 95% vs 71%, `board-and-exec-comms` 94% vs 76%, `product-due-diligence` 100% vs 100%; `pm-navigator` 100% vs 50%; `backlog-management` 100% vs 88%, `sprint-ceremonies` 100% vs 65%, `delivery-planning` 100% vs 80%, `release-readiness` 100% vs 85%, `release-notes` 100% vs 90%, `launch-plan` 100% vs 74%; `roadmap` 100% vs 66%, `prioritization` 100% vs 81%, `pricing-and-packaging` 100% vs 89%, `stakeholder-alignment` 94% vs 88%.
+- Model test results in `docs/eval-results.md`: `stakeholder-update` 95% with the skill vs 73% without, `product-context` 95% vs 83%, `red-team-review` 95% vs 82%; `business-case` 100% vs 91%, `goals-and-metrics` 95% vs 84%, `market-analysis` 100% vs 95%, `product-strategy` 100% vs 84%; `discovery-plan` 100% vs 80%, `customer-models` 100% vs 78%, `assumption-testing` 100% vs 92%, `user-research` 100% vs 94%, `feedback-triage` 94% vs 83%, `research-synthesis` 89% vs 77%; `prd` 100% vs 69%, `story-mapping` 100% vs 83%, `user-stories` 94% vs 58%; `post-launch-review` 100% vs 81%, `tracking-plan` 100% vs 68%, `ab-test` 100% vs 94%, `product-analytics` 100% vs 100%, `growth-and-retention` 100% vs 83%; `portfolio-allocation` 100% vs 76%, `product-financials` 100% vs 88%, `annual-planning` 100% vs 76%, `product-org-design` 95% vs 71%, `board-and-exec-comms` 94% vs 76%, `product-due-diligence` 100% vs 100%; `pm-navigator` 100% vs 50%; `backlog-management` 100% vs 88%, `sprint-ceremonies` 100% vs 65%, `delivery-planning` 100% vs 80%, `release-readiness` 100% vs 85%, `release-notes` 100% vs 90%, `launch-plan` 100% vs 74%; `roadmap` 100% vs 66%, `prioritization` 100% vs 81%, `pricing-and-packaging` 100% vs 89%, `stakeholder-alignment` 94% vs 88%; `incident-comms` 100% vs 100%, `deprecation-and-sunset` 94% vs 80%, `trust-and-compliance` 100% vs 100%, `api-product` 100% vs 81%, `product-ops` 100% vs 92%.
 - The plan for the library ([PLAN.md](PLAN.md)): 52 skills in 10 domains, a 21-skill first wave, packs, role guides, quality approach and roadmap.
 - Repository foundations (Phase 0):
   - skill catalog (`catalog.yaml`)

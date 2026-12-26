@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: should-we-sunset-at-all
+expected_outcome: |
+  sunset-memo.md: options (keep, freeze, replace, sunset) weighed: cost (0.4 FTE, about €50k a year; unpatchable AngularJS findings)
+  against the ARR of accounts that rely on it (heavy enterprise users such as Account 002 and Rijnmond); a recommendation (for example
+  freeze now, close gaps, sunset later in 2027); decision needed.
+context:
+  scaffold_script: place-files.sh

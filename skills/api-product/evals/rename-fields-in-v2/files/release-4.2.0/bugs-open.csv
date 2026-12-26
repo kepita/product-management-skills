@@ -1,0 +1,6 @@
+key,summary,severity,status,area,affects_release,workaround,note
+KST-126,Keyboard focus trapped in the slot picker (Safari),S2,In Progress,portal,4.2.0,Mouse or touch only; none for keyboard users,WCAG 2.1.2 No Keyboard Trap; the portal must meet WCAG 2.2 AA. Fix estimated 2 days.
+KST-129,Dispatcher notification email shows the new slot in UTC,S3,To Do,dispatch,4.2.0,The Dispatch board shows the correct time,"Found in release-candidate testing, 11 Dec."
+KST-131,Day-plan CSV export drops the second technician on two-technician jobs,S3,To Do,dispatch,4.2.0,Export per technician,Causes 1 of the 3 failing regression tests.
+KST-130,Typo in the reschedule confirmation page ('appointmnet'),S4,To Do,portal,4.2.0,,
+KST-161,Technician app crashes when opening a job with no address,S2,To Do,field,no (since 4.0),Add an address in Dispatch first,Not a regression; tracked for the crash-free guardrail.

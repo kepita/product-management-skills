@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: versioning-policy
+expected_outcome: |
+  api-policy.md: breaking versus additive changes defined; notice periods (at least 90 days for a field, longer for a version)
+  and nothing removed before the announced date; Deprecation and Sunset headers; acknowledges the 4.2.0 webhook breach (30 days
+  announced on 1 Dec, removed 16 Dec) and what changes; a path for v1 using usage data (34% of calls, up to 61 clients on an endpoint).
+context:
+  scaffold_script: place-files.sh

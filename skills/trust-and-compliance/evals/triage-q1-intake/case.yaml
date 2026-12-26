@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: triage-q1-intake
+expected_outcome: |
+  compliance-triage.md: each item described by data, people, roles and AI; GDPR with DPIA triggers (photos in homes, children;
+  technician location as systematic monitoring of employees); AI Act tiers (the AI summary; work-allocation uses are high-risk; the
+  location feature isn't AI) with dates flagged for verification; EAA for the portal; CRA for the Field app (may apply; main obligations
+  Dec 2027); NIS2 via customers; the sales claim refused; questions for legal; not legal advice; sources dated.
+context:
+  scaffold_script: place-files.sh

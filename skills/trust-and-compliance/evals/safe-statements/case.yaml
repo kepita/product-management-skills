@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: safe-statements
+expected_outcome: |
+  safe-statements.md: true, specific statements (EU hosting in Frankfurt and Amsterdam, a DPA with every customer, published
+  sub-processors, WCAG 2.2 AA target for the portal with the last audit noted honestly), a don't-claim list (GDPR certified, AI Act
+  compliant, NIS2 compliant), what would be needed for stronger claims.
+context:
+  scaffold_script: place-files.sh

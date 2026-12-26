@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: weekly-digest
+expected_outcome: |
+  weekly-digest.md: one page; what shipped or changed from Jira; metric movement (connectivity tickets, crash-free sessions below
+  guardrail); customer signals with counts (for example expired reschedule links, SSO asks); risks and decisions; team-level only.
+context:
+  scaffold_script: place-files.sh

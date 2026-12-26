@@ -302,6 +302,35 @@ Still open:
 
 Total spend for Phase 7: about $6.29.
 
+## Phase 8: the pm-run pack
+
+Round 1 on 2026-12-26, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| incident-comms | 100% / 100% | 100% / 100% | $1.39 |
+| deprecation-and-sunset | 89% / 80% | **94%** / 80% | $2.99 |
+| trust-and-compliance | 100% / 100% | 100% / 100% | $1.33 |
+| api-product | 82% / 70% | **100%** / 81% | $2.56 |
+| product-ops | **100%** / 92% | 100% / 92% | $1.61 |
+
+All five traps pass with the skill.
+
+What round 1 showed, and the fixes:
+- **api-product left every field type `[TBD]`** in a spec, because the sources don't document them. A spec defines the contract, so the skill now proposes concrete types, marks them "proposed", and says to check them against the code.
+- **deprecation-and-sunset:** a decision memo is now kept to one page, with detail in an appendix.
+- **Test fix:** the rename trap's check now accepts the skill's own policy (add the new fields alongside the old ones, remove the old ones after a deprecation period).
+
+Still open:
+- **incident-comms and trust-and-compliance don't discriminate:** plain Claude handles these cases fully. They need harder cases, for example:
+  - a status page during an incident whose cause isn't known yet
+  - a credit dispute over the borderline minutes
+  - a DPIA question where the company is the controller
+  - a rule whose date has moved
+- **The sunset memo is still about 580 words.** The judges fail it on "one page"; length judging is a known weakness.
+
+Total spend for Phase 8: about $9.87.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -314,4 +343,4 @@ Total spend for Phase 7: about $6.29.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6 and $6.29 for Phase 7.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7 and $9.87 for Phase 8.
