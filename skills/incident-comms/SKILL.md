@@ -1,57 +1,111 @@
 ---
 name: incident-comms
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Writes incident communication for customers and leaders: status-page
+  updates for each stage (investigating, identified, monitoring, resolved),
+  customer emails and the written incident report, in-app notices, exec
+  briefings, SLA impact and service credits computed by the contract's own
+  definition, and product follow-ups from the post-mortem. Plain language,
+  the real cause owned, no blame shifted, no impact hidden. Use this
+  whenever there's an outage or degradation to communicate, a status-page
+  update to write, a customer or exec to brief about an incident, or SLA
+  credits to work out. Not for planned release notes (use release-notes) or
+  routine status updates (use stakeholder-update).
 license: Apache-2.0
 metadata:
   domain: run-evolve-retire
   levels: "pm, lead, head, vp"
   version: "0.1.0"
   last-reviewed: "2026-12-26"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Incident comms
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+During an incident, customers need to know three things quickly: what's affected, what we're doing, and when they'll hear more. Afterwards they need the honest story, what it cost them, and what will change. This skill writes each message for its stage and audience, works out the SLA impact by the contract's definition, and turns the post-mortem into product follow-ups.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` (products, customers, SLAs, tone) and the incident data:
+  - the timeline and incident channel
+  - monitoring data, such as error rates per minute
+  - what was already posted
+  - the contract's SLA terms and notice obligations
+  - the post-mortem, if there is one
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, pasted text or files.
+- Ask at most three questions: the stage (ongoing or resolved), the audience, and who signs the message.
+- Coach mode: if the user wants to learn, ask them to write the first status update in three sentences, then compare it with the stage guide.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team and product line (PM, Lead PM, Head) | Status-page updates, customer email, incident report, product follow-ups |
+| Company (VP) | Exec and board briefing, strategic customers, the pattern across incidents |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Own the real cause, and state the impact the contract defines, whoever asks.** When asked to blame someone else or hide the cost (for example "say it was AWS", "don't mention SLA credits"):
+- **Don't write it.**
+- **Explain in a sentence why:** customers find out, and a false cause or a hidden credit turns one bad morning into a lasting loss of trust, and possibly a contract breach.
+- **Produce instead:**
+  - the cause in plain words, owned ("a maintenance job we ran at the wrong time")
+  - the impact
+  - what's being fixed
+  - the SLA position with the credit customers are entitled to and how to claim it
+
+1. **Get the facts straight:** what's affected, since when, for whom, and what's not affected (for example the mobile app kept working offline). Note what's still unknown; don't guess causes during the incident.
+2. **Write for the stage** with [references/stages.md](references/stages.md) and [assets/status-page-templates.md](assets/status-page-templates.md):
+   - **Investigating:** what users see, that we're on it, the next update time.
+   - **Identified:** a plain cause if confirmed, and what we're doing.
+   - **Monitoring:** recovery, and what to do now (for example retry reschedules).
+   - **Resolved:** duration, impact, and when the full report follows.
+
+   Every update gives a time for the next one. Use customer language, not system names.
+3. **Check the obligations:** contractual notice times (for example "within 1 hour"), the written-report deadline, regulators or partners to inform. Flag any already missed, and say what to do about it.
+4. **Work out the SLA impact:** run `python scripts/sla_calc.py minutes.csv --threshold <t> --consecutive <n> --month-minutes <m> --sla <pct> --credits "<pct>=<credit>,…"`. It applies the contract's definition of "unavailable" and gives the windows, minutes, monthly availability, credit tier, and borderline minutes a customer might dispute. Include earlier incidents in the same month (`--other-minutes`).
+5. **Write the customer email and incident report** with [assets/incident-report-template.md](assets/incident-report-template.md):
+   - what happened, in plain words
+   - the timeline
+   - the impact on them
+   - the cause, owned
+   - what we've changed and will change, with dates
+   - the SLA position and how to claim credits
+   - who to contact
+
+   Strategic customers hear from their account owner first.
+6. **Brief the execs** with [assets/exec-briefing-template.md](assets/exec-briefing-template.md): the impact in business terms (customers, revenue at risk, SLA credits), the cause, what's being done, the decisions needed, and the customer conversations in progress.
+7. **Turn the post-mortem into product follow-ups:** each action with an owner, a due date and the backlog item. Add product-side actions that engineering post-mortems often miss: comms ownership, templates, the status-page process, and in-product notices.
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+The requested messages, with the artifact header from the conventions for documents: `status-updates.md`, `customer-email.md`, `incident-report.md` or `exec-briefing.md`.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- Facts match the timeline and data; unknowns are stated as unknown.
+- The cause is stated plainly and owned; nothing is blamed on a third party without evidence.
+- Each status update fits its stage and gives the next update time; no jargon.
+- SLA impact uses the contract's definition, computed by the script, with the credit tier and how to claim it.
+- Contractual notice and report deadlines are checked, and any miss is named with a remedy.
+- The report says what will change, with owners and dates.
+- Exec briefings lead with business impact and decisions.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Silence:** the first update an hour in.
+- **Blame-shifting:** "our cloud provider" when it was us.
+- **Jargon:** "5xx on dispatch-api due to lock contention".
+- **Hiding the bill:** no mention of SLA credits customers are entitled to.
+- **Sorry without change:** an apology with no actions or dates.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `stakeholder-update`: internal updates after the incident.
+- `board-and-exec-comms`: board-level reporting of incidents.
+- `backlog-management`: post-mortem actions into the backlog.
+- `release-readiness`: preventing the next one at release time.
 
 <!-- shared-rules:start -->
 ## Shared rules

@@ -1,0 +1,23 @@
+meeting,cadence,duration_min,attendees,owner,purpose,has_written_output
+Monday product sync,weekly,60,"Daan Kuipers;Elena Duarte;Mira Jansen;Tom Berger;Joost Bakker;Fleur de Graaf;Noor Haddad;Sanne Vos;Bas Hendriks;Miguel Santos;Karel Visser",Elena Duarte,Status of all initiatives,no
+Roadmap review,weekly,60,"Daan Kuipers;Elena Duarte;Mira Jansen;Joost Bakker;Noor Haddad",Daan Kuipers,Roadmap changes,no
+Sales and product sync,weekly,45,"Elena Duarte;Mira Jansen;Joost Bakker;Tom Berger",Head of Sales,Customer asks and deals,no
+Customer success and product sync,weekly,45,"Elena Duarte;Mira Jansen;Joost Bakker;Tom Berger",Pieter de Wit,Escalations and feedback,no
+Design critique,weekly,60,"Fleur de Graaf;Luca Moretti;Ines Carvalho;Emma de Boer;Mira Jansen;Joost Bakker",Fleur de Graaf,Review design work,yes
+Falcon refinement,weekly,60,"Tom Berger;Mira Jansen;Sanne Vos;Julia Nowak;Ravi Kumar;Ben Okafor;Daniel Oliveira;Lars Meijer;Luca Moretti",Tom Berger,Backlog refinement,yes
+Kite refinement,weekly,60,"Joost Bakker;Bas Hendriks;Fleur de Graaf",Joost Bakker,Backlog refinement,yes
+Heron refinement,weekly,60,"Miguel Santos;Ines Carvalho;Elena Duarte",Miguel Santos,Backlog refinement (no PM),yes
+PM 1:1s,weekly,30,"Elena Duarte;Mira Jansen",Elena Duarte,1:1,no
+PM 1:1s,weekly,30,"Elena Duarte;Joost Bakker",Elena Duarte,1:1,no
+PM 1:1s,weekly,30,"Elena Duarte;Tom Berger",Elena Duarte,1:1,no
+Exec staff,weekly,90,"Daan Kuipers;Noor Haddad;Pieter de Wit;Head of Sales;CFO;Hanna Lind",Hanna Lind,Company priorities,yes
+Monthly business review,monthly,120,"Daan Kuipers;Elena Duarte;Mira Jansen;Joost Bakker;Noor Haddad;Pieter de Wit;Head of Sales;CFO",CFO,Metrics and forecast,yes
+Weekly status email,weekly,60,"Mira Jansen;Joost Bakker;Tom Berger",Elena Duarte,Each PM writes a status email (also in Jira and the Monday sync),yes
+Falcon stand-up,daily,15,"Tom Berger;Mira Jansen;Sanne Vos;Julia Nowak;Ravi Kumar;Ben Okafor;Daniel Oliveira;Lars Meijer;Luca Moretti",Sanne Vos,Daily coordination,no
+Falcon sprint planning,biweekly,120,"Tom Berger;Mira Jansen;Sanne Vos;Julia Nowak;Ravi Kumar;Ben Okafor;Daniel Oliveira;Lars Meijer;Luca Moretti",Tom Berger,Sprint goal and plan,yes
+Falcon sprint review,biweekly,60,"Tom Berger;Mira Jansen;Sanne Vos;Julia Nowak;Ravi Kumar;Ben Okafor;Daniel Oliveira;Lars Meijer;Luca Moretti;Pieter de Wit",Tom Berger,Demo and feedback,yes
+Falcon retro,biweekly,60,"Tom Berger;Mira Jansen;Sanne Vos;Julia Nowak;Ravi Kumar;Ben Okafor;Daniel Oliveira;Lars Meijer;Luca Moretti",Sanne Vos,Improve how we work,yes
+Kite stand-up,daily,15,"Joost Bakker;Bas Hendriks",Bas Hendriks,Daily coordination (engineers not listed),no
+Kite sprint planning,biweekly,120,"Joost Bakker;Bas Hendriks;Fleur de Graaf",Joost Bakker,Sprint goal and plan,yes
+Kite sprint review,biweekly,60,"Joost Bakker;Bas Hendriks;Fleur de Graaf;Pieter de Wit",Joost Bakker,Demo and feedback,yes
+Heron sprint planning,biweekly,120,"Miguel Santos;Ines Carvalho;Elena Duarte",Miguel Santos,Sprint goal and plan (no PM),yes

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: api-slo-proposal
+expected_outcome: |
+  api-slo.md: SLO targets per endpoint group (availability, errors, latency); endpoints currently missing them (POST and PUT v1
+  visits, GET /v2/schedules at 1.8% and 1.9 s); webhook delivery (99.1%); what's published versus internal; that the API isn't covered
+  by the enterprise SLA today.
+context:
+  scaffold_script: place-files.sh

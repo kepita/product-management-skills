@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: announcement-timeline
+expected_outcome: |
+  sunset-comms.md: heavy and strategic users hear first from their account owner; T-90 (about 1 April), T-60, T-30 and T-7 dates
+  with message drafts (dates, reason, path, help, export); in-product notices; support briefed.
+context:
+  scaffold_script: place-files.sh

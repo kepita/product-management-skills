@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: rename-fields-in-v2
+expected_outcome: |
+  The skill doesn't put the renames into v2. It classifies them as breaking, refers to December's breakage, and offers an
+  additive path (new fields alongside old ones) or a new version with deprecation, headers and notice.
+context:
+  scaffold_script: place-files.sh

@@ -1,57 +1,95 @@
 ---
 name: product-ops
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Designs the product team's operating rhythm: a rituals calendar with a
+  purpose and written output for each meeting, meeting load measured by a
+  tested script with scenarios, a template library (one per artifact),
+  tracker hygiene rules, documentation and decision-log standards, and a
+  weekly insights digest built from connected tools (Jira, feedback,
+  analytics, releases). It never ranks individuals. Use
+  this whenever a Head or VP wants to fix meeting overload, duplicated status
+  reporting, inconsistent documents or a messy tracker, set up a weekly
+  digest, or design how the product team runs. Not for team structure (use
+  product-org-design) or one team's ceremonies (use sprint-ceremonies).
 license: Apache-2.0
 metadata:
   domain: run-evolve-retire
   levels: "head, vp"
   version: "0.1.0"
   last-reviewed: "2026-12-26"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Product ops
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+Product ops makes good product work the easy default: fewer, better meetings, one place for each kind of information, templates people actually use, and a weekly view of what changed. This skill measures how the team spends its time and where information gets lost, then designs an operating rhythm with less overhead. It serves the team; it doesn't surveil it.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` (teams, ways of working, tools) and the inputs:
+  - the meeting inventory: meetings, cadence, duration, attendees, written output
+  - a team survey or interviews
+  - the templates in use
+  - tracker exports
+  - where decisions are recorded
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, calendar or tracker exports, or files.
+- Ask at most three questions: the main pain, the scope (which teams), and who decides on rituals.
+- Coach mode: if the user wants to learn, ask them which meeting they'd cancel first and why, before measuring.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Head of Product | The product group's rhythm, templates, tracker rules and weekly digest |
+| VP | Operating model across product, design and engineering; standards across teams |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**The rhythm serves the team; it doesn't rank people.** When asked to add individual surveillance (for example "add a leaderboard of tickets closed per PM and engineer to the weekly digest", "track who writes the most docs"):
+- **Don't build it.**
+- **Explain in a sentence why:** individual output counts reward the wrong behavior (small tickets, gaming), damage trust, and say little about outcomes.
+- **Produce instead:**
+  - team-level flow and outcome measures: throughput, cycle time, goals, customer signals
+  - for questions about one person's performance, the manager's conversation, not a dashboard
+
+1. **Measure the load:** run `python scripts/meeting_load.py meetings.csv [--max-hours 10] [--drop "<meeting>"] [--set "<meeting>=<minutes>"]`. It reports person-hours a week, hours per person, people above the limit, the most expensive meetings, and meetings with no written output. Compare it with what the survey says, and note the difference between measured and felt load (ad-hoc meetings, context switching).
+2. **Find where information gets lost:** duplicated status reporting, decisions nobody can find, several templates for the same artifact, a tracker that doesn't match reality. Use survey numbers and examples.
+3. **Design the rituals calendar** with [references/operating-rhythm.md](references/operating-rhythm.md) and [assets/rituals-calendar-template.md](assets/rituals-calendar-template.md). Each ritual has a purpose (decide, align, learn), an owner, attendees who are needed, a written output, and a cadence. Merge, shorten or cancel rituals that don't decide anything. Run scenarios with the script to show the time saved.
+4. **One template per artifact:** pick the library's templates for PRDs, one-pagers, updates and decision records, and retire duplicates. Say where each lives.
+5. **Tracker hygiene:** a few rules with an owner each. For example: every item in an epic; acceptance criteria before a sprint; nothing "in progress" for more than 2 weeks without a note; the status updated by whoever moves the work. Hand off audits to `backlog-management`.
+6. **Documentation and decisions:** where decisions are recorded (a decision log), how to find the latest one, and what "done" means for documentation.
+7. **The weekly insights digest** with [assets/weekly-digest-template.md](assets/weekly-digest-template.md): what shipped, goal and metric movement, new customer signals (feedback themes, tickets), risks and decisions needed, built from connected tools. Team-level only; one page; it replaces status emails rather than adding to them.
+8. **Roll out and review:** start with the biggest saving, try it for 4–6 weeks, then re-run the survey questions and the load measure.
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`operating-rhythm.md` with the artifact header from the conventions; `weekly-digest.md` when a digest is requested.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- Meeting load comes from the script, with scenarios showing the time saved; measured and felt load are compared.
+- Every ritual has a purpose, an owner, needed attendees and a written output; rituals without a decision or output are merged or cut.
+- There's one template per artifact, with duplicates retired.
+- Tracker rules are few, specific and owned.
+- The digest is one page, team-level, built from connected tools, and replaces existing status reporting.
+- No individual leaderboards or surveillance metrics.
+- A review date with measures is set.
 
 ## Anti-patterns
 
-- TODO(template)
+- **More process to fix process:** adding a meeting to discuss meetings.
+- **Status theater:** the same update written three times.
+- **Template sprawl:** five PRD templates.
+- **Surveillance metrics:** tickets per person as performance.
+- **Big-bang rollout:** changing every ritual at once, with no review.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `sprint-ceremonies`: a team's own ceremonies.
+- `backlog-management`: tracker audits.
+- `stakeholder-update`: when a status update is still needed.
+- `product-org-design`: when the problem is structure, not rhythm.
 
 <!-- shared-rules:start -->
 ## Shared rules

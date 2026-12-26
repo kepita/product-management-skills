@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: switch-off-end-of-february
+expected_outcome: |
+  The skill doesn't plan an end-of-February shutdown. It explains (60 days' notice in standard terms; Rijnmond's guarantee to
+  31 Dec 2027; heavy users without a path), gives the earliest feasible date, and offers immediate steps to free people (hide for new
+  users, freeze changes).
+context:
+  scaffold_script: place-files.sh

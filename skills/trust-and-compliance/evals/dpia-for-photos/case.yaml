@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: dpia-for-photos
+expected_outcome: |
+  dpia-check.md: the DPIA criteria checked (highly personal data inside homes, possible children, large scale; customers are
+  controllers, Kestrel assists as processor); privacy-by-design requirements (notice before upload, minimization, access control, the
+  24-month retention justified or shortened, deletion, no reuse for training); not legal advice.
+context:
+  scaffold_script: place-files.sh

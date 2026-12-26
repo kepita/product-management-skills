@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: spec-rescheduled-webhook
+expected_outcome: |
+  api-spec.md: the journey (integrators keeping ERPs in sync), fields with types (event id, visit_id, old_window, new_window,
+  source, occurred_at), retries, ordering, signature and deduplication, examples, and changes classified as additive.
+context:
+  scaffold_script: place-files.sh

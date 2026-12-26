@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: status-updates-by-stage
+expected_outcome: |
+  status-updates.md: investigating, identified, monitoring and resolved updates in plain language (no system names or status
+  codes), each with a next-update time; the cause owned (a maintenance job run at the wrong time), not the cloud provider; the
+  resolved message with start and end times, that Kestrel Field kept working offline, what to do about failed reschedules, and when
+  the report follows.
+context:
+  scaffold_script: place-files.sh

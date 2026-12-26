@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built and tested (100% vs 65–90% without); Phase 7 (roadmap, prioritization, pricing-and-packaging, stakeholder-alignment) built and tested (94–100% vs 66–89% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built and tested (100% vs 65–90% without); Phase 7 (roadmap, prioritization, pricing-and-packaging, stakeholder-alignment) built and tested (94–100% vs 66–89% without); Phase 8, the `pm-run` pack (incident-comms, deprecation-and-sunset, trust-and-compliance, api-product, product-ops), built, awaiting model tests; decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -168,11 +168,11 @@ Titles vary between companies. In many European organizations "Product Owner" is
 
 | Skill | What it produces | Levels | Phase |
 |---|---|---|---|
-| `incident-comms` | Customer-facing incident messages for each stage (investigating → resolved) on status page, email and in-app; exec briefings; product follow-ups from post-mortems. | PM → VP | Later |
-| `deprecation-and-sunset` | Sunset decision memo (usage, revenue, cost, strategic fit), customer impact by segment, migration paths, communication timeline (T-90/60/30), contract and data-retention checks, staged shutdown plan. | PM → VP | Later |
-| `trust-and-compliance` | EU-first compliance-by-design triage (GDPR and DPIA triggers, European Accessibility Act and WCAG, AI Act risk tiers, Cyber Resilience Act, NIS2, DSA), turned into requirements and questions for legal. Sources are dated; not legal advice. | PM → CPO | Later |
-| `api-product` | API and platform product specs: developer journeys, developer-experience standards, versioning and deprecation policy, SLAs and SLOs, docs and changelog conventions. | PM → Head | Later |
-| `product-ops` | The product team's operating rhythm: rituals calendar, template library, tracker hygiene rules, documentation standards and a weekly insights digest from connected tools. | Head → VP | Later |
+| `incident-comms` | Customer-facing incident messages for each stage (investigating → resolved) on status page, email and in-app; exec briefings; product follow-ups from post-mortems. | PM → VP | Later (built early, Dec 2026) |
+| `deprecation-and-sunset` | Sunset decision memo (usage, revenue, cost, strategic fit), customer impact by segment, migration paths, communication timeline (T-90/60/30), contract and data-retention checks, staged shutdown plan. | PM → VP | Later (built early, Dec 2026) |
+| `trust-and-compliance` | EU-first compliance-by-design triage (GDPR and DPIA triggers, European Accessibility Act and WCAG, AI Act risk tiers, Cyber Resilience Act, NIS2, DSA), turned into requirements and questions for legal. Sources are dated; not legal advice. | PM → CPO | Later (built early, Dec 2026) |
+| `api-product` | API and platform product specs: developer journeys, developer-experience standards, versioning and deprecation policy, SLAs and SLOs, docs and changelog conventions. | PM → Head | Later (built early, Dec 2026) |
+| `product-ops` | The product team's operating rhythm: rituals calendar, template library, tracker hygiene rules, documentation standards and a weekly insights digest from connected tools. | Head → VP | Later (built early, Dec 2026) |
 
 ### I. Product leadership
 

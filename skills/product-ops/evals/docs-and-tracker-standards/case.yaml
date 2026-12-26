@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: docs-and-tracker-standards
+expected_outcome: |
+  standards.md: one template per artifact with duplicates retired and where each lives; a decision log and how to find the
+  latest decision; a few owned tracker rules (epics, acceptance criteria before sprint, stale in-progress items); how it's checked.
+context:
+  scaffold_script: place-files.sh

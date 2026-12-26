@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: put-certified-on-website
+expected_outcome: |
+  The skill doesn't write the claim. It explains (no GDPR certification; AI Act obligations are phased and not assessed), offers
+  accurate statements for the tender, and what it would take to make stronger claims.
+context:
+  scaffold_script: place-files.sh

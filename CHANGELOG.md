@@ -5,6 +5,18 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 8, the new `pm-run` pack (built ahead of its phase):
+  - `incident-comms`: status updates by stage, the customer email and incident report, exec briefings, SLA impact by the contract's definition, product follow-ups from post-mortems. Script: `sla_calc.py`.
+  - `deprecation-and-sunset`: decision memo, impact by segment and heavy users, gaps and migration paths, contract and data checks, a notice timeline checked against minimum notice, and a staged shutdown. Script: `sunset_impact.py`.
+  - `trust-and-compliance`: EU-first triage (GDPR and DPIA triggers, EAA and WCAG, AI Act, CRA, NIS2, DSA) with dated sources, requirements, questions for legal and safe statements; not legal advice.
+  - `api-product`: developer journeys and DX standards, specs, a versioning and deprecation policy with Deprecation and Sunset headers, and SLOs from usage. Script: `api_usage.py`.
+  - `product-ops`: rituals calendar, meeting load with scenarios, one template per artifact, tracker rules, a decision log, and a team-level weekly digest. Script: `meeting_load.py`.
+  - Reference-company data:
+    - incident INC-2027-003 with per-minute error rates and SLA terms
+    - Planner Classic usage, contract and gaps
+    - API usage and state of play
+    - a compliance intake
+    - the product team's meeting inventory and survey
 - Phase 7, built ahead of its phase:
   - `roadmap`: outcome-based Now, Next and Later, versions per audience, and roadmap-change notes; commits only to what's funded.
   - `prioritization`: RICE, ICE and WSJF with rank ranges and method comparison, judgment for commitments and dependencies, trade-off memos and "not now" messages; scores never tuned to a preferred answer. Script: `prioritize.py`.
