@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The admin article gives steps to turn on self-service rescheduling.
+The admin article has a section on turning self-service rescheduling on, with steps (an exact menu path may be marked to be filled in).

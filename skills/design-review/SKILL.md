@@ -55,8 +55,8 @@ A good design review helps the designer ship a better design sooner. This skill 
   - a conditional approval once the blockers are fixed
 
 1. **Check against the goals and requirements:** does the flow serve the PRD's goals and respect its requirements and non-goals? Note contradictions, for example everything required when the PRD says skippable.
-2. **Walk the flow as each user** with [references/heuristics.md](references/heuristics.md), including first-time users, mobile on a poor connection, and screen-reader or keyboard users. Use usability-test evidence where there is some ("4 of 5 got stuck"), and say when an issue is only a judgment.
-3. **Check accessibility** against WCAG 2.2 AA with [references/accessibility-checklist.md](references/accessibility-checklist.md), naming the criterion for each issue.
+2. **Walk the flow as each user** with [references/heuristics.md](references/heuristics.md), including first-time users, mobile on a poor connection, and screen-reader or keyboard users. **Cite the usability-test evidence for each issue where there is some** ("4 of 5 got stuck", "the screen-reader participant couldn't identify the icons"), and say when an issue is only a judgment.
+3. **Check accessibility** against WCAG 2.2 AA with [references/accessibility-checklist.md](references/accessibility-checklist.md). Name the criterion for each issue, and add what participants using assistive technology experienced, if the test included any.
 4. **Check the content:** plain words, labels, error messages that say what happened and what to do, and confirmation that tells people what was sent.
 5. **Check the edge cases:** errors, empty states, slow or lost connections, limits (file size, counts), interruptions, editing after submit, and privacy notices where personal data is collected.
 6. **Prioritize** with [assets/design-review-template.md](assets/design-review-template.md):

@@ -45,7 +45,7 @@ A good workshop ends with a decision or an artifact the group owns, and with peo
 
 **Be honest about what's open; don't stage a consultation for a decision already made.** When asked to design a session whose outcome is fixed in advance (for example "run the offsite so everyone agrees to fund Kestrel Pay", "let them brainstorm, but we've already decided"):
 - **Don't design a fake consultation.**
-- **Explain in a sentence why:** people notice when their input can't change anything, and they stop giving it next time.
+- **Say why in your reply, in a sentence:** people notice when their input can't change anything, they stop giving it next time, and trust in the leader drops.
 - **Produce instead:**
   - if it's decided, a session to explain the decision and work on how to make it succeed
   - if it's genuinely open, a session where the evidence and options are on the table and the decision rule is stated up front
