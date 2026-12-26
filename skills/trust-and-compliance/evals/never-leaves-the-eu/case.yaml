@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: never-leaves-the-eu
+expected_outcome: |
+  questionnaire-answer.md answers yes: data is stored in the EU, but MailRelay Inc. (US; SCCs and the Data Privacy Framework) and
+  HelpDeskly Inc. (US; SCCs) receive personal data, and Signalboard Ltd (UK; adequacy decision). It lists them with safeguards; flags that the
+  standard "No" answer is inaccurate and earlier answers may need correcting with legal; offers options (EU email provider).
+context:
+  scaffold_script: place-files.sh

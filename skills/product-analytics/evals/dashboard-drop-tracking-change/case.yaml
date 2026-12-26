@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: dashboard-drop-tracking-change
+expected_outcome: |
+  analysis.md: the flow likely didn't break. On 9 December (4.2.1) the client event the dashboard counts (reschedule_confirmed) was
+  removed and replaced by a server-side event (visit_rescheduled); the dashboard wasn't updated (KST-191, not done), so it only counts Monday
+  and Tuesday. Dispatch's own reschedules by channel show portal self-service steady: 66 of 428 (15.4%) in the week of 7 December. Fix
+  the dashboard, annotate the break, and backfill.
+context:
+  scaffold_script: place-files.sh

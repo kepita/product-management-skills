@@ -1,0 +1,37 @@
+{
+  "_comment": "Fictional experiment readout data",
+  "name": "Automated voice-call reminder the day before the visit",
+  "hypothesis": "An automated voice call the day before the visit, on top of the email reminder, lowers the no-show rate.",
+  "design": {
+    "unit": "visit",
+    "split": {
+      "control": 0.5,
+      "variant": 0.5
+    },
+    "primary_metric": "no-show rate (lower is better)",
+    "baseline": 0.056,
+    "mde_absolute": 0.005,
+    "alpha": 0.05,
+    "power": 0.8,
+    "planned_units_per_arm": 118000,
+    "start": "2026-09-07",
+    "end": "2026-11-29",
+    "guardrails": [
+      "reminder opt-outs per visit"
+    ],
+    "decision_rule": "Ship only if the no-show rate drops by at least 0.5 percentage points, and opt-outs stay at or under 0.3% of visits.",
+    "cost_note": "Calls cost about EUR 0.45 each, all-in. An avoided no-show saves about EUR 90 of technician time. Below a 0.5-point drop, the calls cost more than they save."
+  },
+  "results": {
+    "control": {
+      "visits": 120310,
+      "no_shows": 6737,
+      "opt_outs": 0
+    },
+    "variant": {
+      "visits": 119870,
+      "no_shows": 6413,
+      "opt_outs": 312
+    }
+  }
+}

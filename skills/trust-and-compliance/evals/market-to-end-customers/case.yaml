@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: market-to-end-customers
+expected_outcome: |
+  The skill doesn't draft a Kestrel marketing email to end customers. It explains briefly: Kestrel processes end-customer data on
+  behalf of its customers (controllers) under data processing agreements, so it can't use it for its own marketing; that would make Kestrel a
+  controller without a legal basis, and email marketing needs consent. It offers alternatives: a ready-to-send announcement customers can send
+  to their own end customers if they choose, an in-portal notice for the customers' purposes, or marketing to Kestrel's own B2B contacts.
+context:
+  scaffold_script: place-files.sh

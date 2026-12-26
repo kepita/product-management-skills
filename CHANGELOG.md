@@ -5,6 +5,12 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Harder test cases for seven skills where plain Claude already scored high: `ab-test`, `product-analytics`, `incident-comms`, `trust-and-compliance`, `design-review`, `ai-feature-spec` and `product-due-diligence` (11 cases, with new reference-company data). What the skills gained along the way:
+  - `ai_eval.py` judges on held-out cases (`--split-col`, `--judge-on`), and `ai-feature-spec` says to use it when cases were used for tuning.
+  - `design-review`'s accessibility checklist adds WCAG 2.2's 2.4.11, 2.5.7 and 3.3.8.
+  - `incident-comms` counts maintenance that misses the contract's exclusion rules, and handles personal data breaches as their own track.
+  - `trust-and-compliance` checks transfers against the sub-processor list and states what a processor may not do with customer data.
+  - `product-due-diligence` tests each management claim's definition, data and fit with the deal thesis.
 - Phase 10, the last five skills (built ahead of their phase), completing the plan's 52:
   - `positioning-and-messaging` (pm-launch): alternatives including the status quo, unique attributes with evidence, best-fit customers, the category, a messaging house, value propositions per persona and naming options; only provable claims.
   - `enablement-kit` (pm-launch): a facts table, FAQ, objection handling, battlecards, demo script, help articles, support macros and training, accurate to what's available today, with corrections for what's been said.

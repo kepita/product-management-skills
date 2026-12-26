@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: slot-picker-wcag22
+expected_outcome: |
+  design-review.md: blockers against WCAG 2.2 AA, including the criteria new in 2.2: drag-only rescheduling (2.5.7; add tap to
+  select a slot; the tremor participant gave up); 20 px chips 2 px apart (2.5.8, 24 × 24); the puzzle (3.3.8; remove it, the link already
+  identifies the visit; 2 of 5 failed); re-entering email and postcode (3.3.7; 3 of 5 asked why); focus hidden behind the sticky cookie
+  banner (2.4.11; keyboard participant); the 1 px #C8C8C8 focus outline (2.4.7, 1.4.11). Lead with what works (calendar clarity, labels,
+  cut-off text); conditional readiness.
+context:
+  scaffold_script: place-files.sh

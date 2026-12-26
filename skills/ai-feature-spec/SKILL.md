@@ -63,6 +63,8 @@ An AI feature is only as good as how often it's right, and how much harm it does
    - **zero-tolerance failures:** for example blaming a named person wrongly
 2. **Build the evaluation set** with [references/evaluation.md](references/evaluation.md): real cases with known answers, covering categories, edge cases (mixed causes, missing data) and adversarial input (instructions hidden in free text). Keep a held-out set.
 3. **Score the results:** run `python scripts/ai_eval.py score results.csv --min-pass <bar> --max-latency-p95 <ms> --zero-tolerance <columns>`. It reports the pass rate overall and by category, latency against its budget, and every zero-tolerance failure. Decide on the evidence: below the bar means iterate, not ship.
+
+   **If any cases were used to tune the prompt or model, judge on the held-out cases only:** add `--split-col <column> --judge-on <column>=<held-out value>`. Cases you tuned on will pass by construction, so a high overall rate can hide a model that fails on new data.
 4. **Design the guardrails and human oversight** with [references/failure-modes.md](references/failure-modes.md):
    - grounding (show the events behind each statement)
    - abstaining when unsure

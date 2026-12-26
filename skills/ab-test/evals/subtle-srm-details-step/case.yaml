@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: subtle-srm-details-step
+expected_outcome: |
+  experiment-readout.md finds a sample ratio mismatch: 15,290 control vs 14,660 variant bookings on a planned 50/50 split (51.1%
+  vs 48.9%; chi-square about 13.3, p about 0.0003). So the result is invalid: the 3.6-point lift isn't reported as a finding. Likely cause:
+  the variant's installation-details screen loses bookings before the confirmation page logs them, so the variant keeps its easier bookings. Fix
+  logging or assignment, check, rerun; don't ship on this evidence.
+context:
+  scaffold_script: place-files.sh
