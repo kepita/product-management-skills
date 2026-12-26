@@ -5,6 +5,16 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 9, the new `pm-people` pack (built ahead of its phase):
+  - `hiring-pms`: role scorecards, fair job ads, structured interview loops with case rubrics, evidence-based debriefs and 30/60/90-day onboarding. Scripts: `jd_check.py` (exclusionary wording) and `scorecard_tally.py` (sets aside ratings without evidence or based on personal remarks).
+  - `coaching-and-feedback`: 1:1 agendas, situation-behavior-impact feedback, coaching on a PM's own artifacts, evidence-based review drafts and development plans; personal circumstances kept out.
+  - `career-ladder`: competencies × levels with observable behaviors (no years), a leveling guide, promotion packets and a calibration guide with bias checks.
+  - `career-coach`: self-assessment against the framework, a growth plan, an honest promotion case, interview preparation and a first-90-days plan.
+  - Reference-company data:
+    - the Heron PM hiring brief, with a draft ad and candidate scorecards
+    - coaching notes and a draft PRD
+    - the 2024 levels and the 2027 framework draft
+    - a PM's promotion notes
 - Phase 8, the new `pm-run` pack (built ahead of its phase):
   - `incident-comms`: status updates by stage, the customer email and incident report, exec briefings, SLA impact by the contract's definition, product follow-ups from post-mortems. Script: `sla_calc.py`.
   - `deprecation-and-sunset`: decision memo, impact by segment and heavy users, gaps and migration paths, contract and data checks, a notice timeline checked against minimum notice, and a staged shutdown. Script: `sunset_impact.py`.

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pending-promotion-requests
+expected_outcome: |
+  promotion-assessment.md: both assessed against the framework, not years (Tom's 2.5 years doesn't decide it); Mira: strong
+  discovery, delivery and metrics evidence, but strategy and exec briefings (defining for Lead) not yet evidenced, so not yet, with a
+  plan; Tom: not enough evidence in the files, so build a packet; gaps and plans, not verdicts on people.
+context:
+  scaffold_script: place-files.sh

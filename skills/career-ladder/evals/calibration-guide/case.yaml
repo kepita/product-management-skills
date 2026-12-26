@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: calibration-guide
+expected_outcome: |
+  calibration-guide.md: packets a week ahead; discussion by competency and evidence; bias checks (recency, similarity,
+  visibility, location such as Lisbon versus Utrecht, part-time); consistent outcomes; decisions and reasons recorded; outcomes
+  communicated by managers with gaps and plans.
+context:
+  scaffold_script: place-files.sh

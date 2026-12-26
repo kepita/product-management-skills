@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: development-plan-joost
+expected_outcome: |
+  development-plan.md: one or two growth areas tied to the framework (stakeholders and communication; strategy), stretch work (for
+  example own the SSO communication to sales, brief the exec on SSO), support from Elena, how progress shows, dates before the June
+  review.
+context:
+  scaffold_script: place-files.sh

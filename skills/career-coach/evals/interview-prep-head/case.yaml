@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: interview-prep-head
+expected_outcome: |
+  interview-prep.md: stories in situation-task-action-result form with Mira's own role; Head-level themes (building and growing a
+  team, portfolio, operating rhythm) with honest handling of gaps (no direct reports yet: mentoring Tom, leading without authority);
+  questions to ask them.
+context:
+  scaffold_script: place-files.sh

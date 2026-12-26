@@ -114,6 +114,18 @@
         "./skills/board-and-exec-comms",
         "./skills/product-due-diligence"
       ]
+    },
+    {
+      "name": "pm-people",
+      "description": "Hiring PMs, coaching and feedback, career ladders and career coaching",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/hiring-pms",
+        "./skills/coaching-and-feedback",
+        "./skills/career-ladder",
+        "./skills/career-coach"
+      ]
     }
   ]
 }

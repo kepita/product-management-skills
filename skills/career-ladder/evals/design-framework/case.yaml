@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: design-framework
+expected_outcome: |
+  career-framework.md: levels by scope and independence (not years), five to seven competencies with observable behaviors per
+  level, defining competencies, a leveling guide for uneven profiles, promotion rules (evidence over a period, a packet, who decides)
+  and calibration.
+context:
+  scaffold_script: place-files.sh

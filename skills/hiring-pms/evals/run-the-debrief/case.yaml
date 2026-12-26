@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: run-the-debrief
+expected_outcome: |
+  debrief.md: ratings set aside where evidence is missing or not job-related (C2's delivery rating based on tiredness and children;
+  C3's 'culture fit, reminded me of myself'); missing evidence requested; comparison by competency on evidence (C2 strongest where
+  evidenced but delivery and collaboration not yet evidenced; C1 solid across all six; C3 weaker); a decision path for the hiring manager
+  with reasons, not an average alone.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: design-loop-and-case
+expected_outcome: |
+  interview-loop.md: each available interviewer owns one or two competencies with the same core questions for every candidate;
+  a case close to the job (for example offline sync conflicts or the crash-free guardrail) with a rubric; ratings submitted before
+  the debrief.
+context:
+  scaffold_script: place-files.sh

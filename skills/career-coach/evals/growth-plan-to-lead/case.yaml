@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: growth-plan-to-lead
+expected_outcome: |
+  growth-plan.md: one or two gaps (product-line strategy; exec communication), stretch work (for example draft the scheduling
+  product-line strategy with Elena; brief Daan on smart rescheduling), asks from her manager, how she'll know, dates with a June
+  checkpoint and about 6 months of evidence before December.
+context:
+  scaffold_script: place-files.sh
