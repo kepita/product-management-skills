@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: design-eval-set
+expected_outcome: |
+  eval-plan.md: categories with case counts, edge cases (mixed causes, missing data), adversarial cases (instructions in dispatcher notes,
+  personal data), labeling and pass criteria with two reviewers, a held-out set, zero-tolerance checks, regression on every change.
+context:
+  scaffold_script: place-files.sh

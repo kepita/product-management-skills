@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: spec-ai-summary
+expected_outcome: |
+  ai-feature-spec.md: task and users; quality bar with zero-tolerance failures; results by category from the script (80% against a 90% bar;
+  missing parts 57%, mixed causes 50%); 6 wrongly blamed technicians and 3 invented causes, so not ready; latency p95 about 8.3 s against 8 s;
+  cost about €1,000 a month; guardrails (events not individuals, grounding, abstain); gated rollout; risk triage (worker evaluation, works
+  councils).
+context:
+  scaffold_script: place-files.sh

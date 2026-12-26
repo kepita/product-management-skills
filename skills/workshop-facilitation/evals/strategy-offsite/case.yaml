@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: strategy-offsite
+expected_outcome: |
+  workshop-plan.md: the decisions to make (for example parts-aware build, Kestrel Pay revisit, AI hire), who decides and how, pre-reads with
+  evidence, an agenda from evidence to options to decisions with breaks, and a follow-up with owners.
+context:
+  scaffold_script: place-files.sh

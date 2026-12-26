@@ -18,6 +18,7 @@
         "./skills/stakeholder-update",
         "./skills/red-team-review",
         "./skills/stakeholder-alignment",
+        "./skills/workshop-facilitation",
         "./skills/pm-navigator"
       ]
     },
@@ -59,6 +60,8 @@
         "./skills/prd",
         "./skills/user-stories",
         "./skills/story-mapping",
+        "./skills/design-review",
+        "./skills/ai-feature-spec",
         "./skills/backlog-management",
         "./skills/sprint-ceremonies",
         "./skills/delivery-planning"
@@ -72,7 +75,9 @@
       "skills": [
         "./skills/release-notes",
         "./skills/release-readiness",
-        "./skills/launch-plan"
+        "./skills/launch-plan",
+        "./skills/positioning-and-messaging",
+        "./skills/enablement-kit"
       ]
     },
     {

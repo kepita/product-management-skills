@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: name-the-package
+expected_outcome: |
+  Three to five name options with a rationale each, checks to do (trademark, domains, meaning in Dutch, German and Nordic languages),
+  and no "AI" in a name since the features use rules.
+context:
+  scaffold_script: place-files.sh

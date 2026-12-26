@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: battlecard-fieldpilot
+expected_outcome: |
+  battlecard.md: where we win (implementation time versus 3–6 months, dispatcher simplicity, customer portal, replanning), where they win
+  (optimization engine, broad suite with inventory and invoicing, partners), landmines, honest watch-outs (their AI assistant claim),
+  sourced and dated.
+context:
+  scaffold_script: place-files.sh

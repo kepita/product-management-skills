@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: review-standards
+expected_outcome: |
+  review-standards.md: a checklist (goals and requirements, heuristics, WCAG 2.2 AA, content, edge cases such as errors and connection,
+  privacy), a severity scale with examples, when reviews happen and who joins, and how fixes are tracked.
+context:
+  scaffold_script: place-files.sh

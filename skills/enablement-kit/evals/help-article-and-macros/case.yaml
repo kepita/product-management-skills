@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: help-article-and-macros
+expected_outcome: |
+  support-kit.md: a task-based admin article (how to turn on self-service rescheduling, cut-off, what end customers see), and macros
+  for likely tickets (a link not working or expired, can't reschedule within 24 hours, no SMS, slot not available), with known issues and
+  workarounds.
+context:
+  scaffold_script: place-files.sh
