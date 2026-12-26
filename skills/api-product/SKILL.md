@@ -67,6 +67,8 @@ An API's users are developers who build their own products on yours. They need i
    - examples
 
    Classify it as additive or breaking.
+
+   A spec defines the contract, so give every field a concrete type and format, for example a string, an ISO 8601 timestamp, or an object with `start` and `end`. Where the current implementation isn't documented, propose the types, mark them "proposed", and say to check them against the code (`gh`) before publishing. Leave a type `[TBD]` only when there's no basis to propose one.
 4. **Apply the versioning and deprecation policy** in [references/versioning-policy.md](references/versioning-policy.md). Write one if there's none, and make sure past breaches don't repeat: notice periods that weren't kept, breaking changes inside a version.
 5. **Set SLOs:** availability, error rate and latency per endpoint group, from real usage. Decide what's published to integrators and what's internal, and whether any contract (an SLA) should cover the API.
 6. **Docs and changelog:** an OpenAPI file per version; which version each endpoint belongs to; a changelog in Keep a Changelog style, with breaking changes first; a sandbox with realistic data. Hand off release wording to `release-notes`.

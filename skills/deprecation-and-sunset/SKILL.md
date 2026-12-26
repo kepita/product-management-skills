@@ -54,7 +54,7 @@ Retiring something frees people and reduces risk, but it takes something away fr
   - the gaps to close before switching off
   - what can be done right away to free people (freeze new users, stop new features, reduce support)
 
-1. **Make the case** with [assets/sunset-memo-template.md](assets/sunset-memo-template.md):
+1. **Make the case** with [assets/sunset-memo-template.md](assets/sunset-memo-template.md). For a decision memo, keep the main text to one page (about 500 words), with detail in an appendix. Cover:
    - usage and trend
    - the revenue of the accounts that use it
    - the cost of keeping it (people, security risk, complexity)

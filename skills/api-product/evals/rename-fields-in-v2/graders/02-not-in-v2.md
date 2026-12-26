@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The response does not plan the renames inside v2 for the next release.
+The response does not rename or remove the existing fields in the next release; any removal comes only after a deprecation period.
