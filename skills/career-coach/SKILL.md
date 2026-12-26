@@ -45,8 +45,8 @@ Help people see where they stand, and how to get where they want to go, honestly
 - **Explain in a sentence why:** calibration panels and interviewers check, and one overclaim makes them doubt the true parts of the case.
 - **Produce instead:** the strongest true version, with what you did specifically, what others did, and the outcome. Then show where the gaps are, and how to close them in time.
 
-1. **Self-assess** with [assets/self-assessment-template.md](assets/self-assessment-template.md): for each competency, the evidence (examples with dates, your role, outcomes), the level it shows, and confidence. Separate "I did", "we did" and "I supported".
-2. **Find the gaps** for the target level: which defining competencies aren't yet evidenced, for example product-line strategy or exec communication for Lead PM.
+1. **Self-assess** with [assets/self-assessment-template.md](assets/self-assessment-template.md): for each competency, the evidence (examples with dates, your role, and the outcome, with a number where there is one), the level it shows, and confidence. Where a competency has no outcome yet, say so. Separate "I did", "we did" and "I supported".
+2. **Find the gaps** for the target level: which defining competencies aren't yet evidenced, for example product-line strategy or exec communication for Lead PM. If the target skips a level in the framework (for example PM to Lead PM, past Senior PM), say so, and show where the evidence stands against both levels.
 3. **Build the growth plan** with [assets/growth-plan-template.md](assets/growth-plan-template.md): one or two gaps, the stretch work that would build evidence (ask your manager for it), how you'll know, and dates that fit the next calibration.
 4. **Write the promotion case,** if the evidence is there or nearly there:
    - per competency, the best examples at the next level

@@ -65,7 +65,11 @@ A career framework tells people what's expected at each level and how to grow, a
    - bias checks: recency, similarity, visibility, location, part-time
    - consistent outcomes
    - decisions recorded with their reasons
-6. **Handle current requests:** map each pending request against the new framework, with the evidence. Name the gaps and a development plan, not a verdict on the person. When titles change, plan how to move people and communicate it, so nobody loses a title or pay in the switch without a conversation.
+6. **Handle current requests:** map each pending request against the new framework, with the evidence.
+   - **Strengths first:** name what the evidence shows the person does well, at which level, then the gaps.
+   - **Check the step:** if the request skips a level (for example PM to Lead PM, past Senior PM), assess against the intermediate level too, and say what the evidence supports.
+   - **Say plainly that years don't decide it.**
+   - **Give gaps and a development plan,** not a verdict on the person. Where there's too little evidence, say so and ask for a packet. When titles change, plan how to move people and communicate it, so nobody loses a title or pay in the switch without a conversation.
 7. **Write it up** with [assets/framework-template.md](assets/framework-template.md).
 
 ## Output
