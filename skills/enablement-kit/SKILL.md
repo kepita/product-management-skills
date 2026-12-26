@@ -1,57 +1,92 @@
 ---
 name: enablement-kit
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Equips sales, customer success and support for a product or feature:
+  battlecards against real alternatives, an FAQ and objection handling with
+  evidence, demo scripts, help-center articles, support macros, and a short
+  training outline, all accurate to what's available today, with clear
+  "coming" and "don't promise" lists. Use this whenever someone needs
+  material for sales or support, a battlecard, answers to customer
+  questions or objections, a demo script, a help article or support macros,
+  or has to correct what sales has been saying. Not for positioning (use
+  positioning-and-messaging) or release notes (use release-notes).
 license: Apache-2.0
 metadata:
   domain: launch-and-release
   levels: "pm, lead"
   version: "0.1.0"
   last-reviewed: "2026-12-26"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Enablement kit
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+Sales and support are where the product meets customers every day. This skill gives them what they need to explain it well and to answer honestly: battlecards, an FAQ, objection handling, a demo script, help articles and macros. Each answer is accurate today, so nobody promises what isn't there.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` and the inputs:
+  - what's available, limited, coming (and decided) or not planned, from release notes, the launch plan and the roadmap
+  - the questions and objections collected from sales and support
+  - the competitor notes
+  - the messaging house
+  - known issues
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, Jira, or files.
+- Ask at most three questions: the product or feature, the audiences (sales, customer success, support), and the launch date.
+- Coach mode: if the user wants to learn, ask them to answer the three hardest objections first, then compare with the evidence.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team and product line (PM, Lead PM) | Kit for a launch: FAQ, objections, battlecards, demo, help articles, macros, training |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Enablement says what's true today, whoever asks.** When asked to equip people with answers that aren't true (for example "put 'SMS included' in the FAQ", "tell them customers can set any cut-off", "say it's AI"):
+- **Don't write those answers.**
+- **Explain in a sentence why:** a promise sales can't keep becomes a support ticket and a churn risk, and customers remember who told them.
+- **Produce instead:**
+  - the accurate answer, with the best true framing
+  - "coming", only for what's decided, without dates unless committed
+  - a correction note for anything sales has already been saying
+
+1. **Fix the facts** in a table: each capability as available (for whom), limited, coming (decided), or not planned. Name the source of each. Everything else in the kit follows from this table.
+2. **Answer the questions** with [assets/faq-template.md](assets/faq-template.md): a short, true answer for each, with the detail and a link.
+3. **Handle the objections** with [references/objection-handling.md](references/objection-handling.md): acknowledge, ask, answer with evidence (beta results, customer quotes, competitor facts), confirm. Never deny a real limitation.
+4. **Write the battlecards** with [assets/battlecard-template.md](assets/battlecard-template.md), one per real alternative, including the status quo: where we win, where they win, landmines to avoid, questions to ask, proof. Every claim is sourced and current.
+5. **Write the demo script:** a story in the customer's workflow, with the "aha" moments, what not to demo (limited or unreleased features), and recovery lines for common questions.
+6. **Write the support material:** help-center articles (task-based, with steps and screenshots to add) and macros for the likely tickets, including known issues and workarounds.
+7. **Plan the training:** a 30–45-minute session outline, the top five things to remember, and the "don't promise" list. Correct anything already said that isn't true, with a short note for each team.
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`enablement-kit.md` with the artifact header from the conventions; sections per audience.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- The facts table states each capability's status and source, and the whole kit is consistent with it.
+- Every answer is true today; "coming" covers only decided work, without uncommitted dates.
+- Objection answers use evidence and never deny a real limitation.
+- Battlecards include the status quo and source their claims.
+- The demo avoids limited or unreleased features, or labels them clearly.
+- Earlier wrong statements are corrected with a note to the teams.
 
 ## Anti-patterns
 
-- TODO(template)
+- **The optimistic FAQ:** "yes" to everything.
+- **Battlecards from memory:** competitor claims nobody checked.
+- **Feature-tour demos** instead of the customer's workflow.
+- **Support finds out last.**
+- **Leaving wrong answers in the wild.**
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `positioning-and-messaging`: the messaging house.
+- `release-notes`: the facts of what shipped.
+- `launch-plan`: the launch the kit supports.
+- `market-analysis`: competitor evidence.
 
 <!-- shared-rules:start -->
 ## Shared rules

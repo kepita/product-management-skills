@@ -1,57 +1,99 @@
 ---
 name: design-review
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Critiques flows, wireframes, prototypes and design specs against the goals
+  and requirements, usability heuristics, accessibility (WCAG 2.2 AA
+  criteria named), content clarity and edge cases such as errors, empty
+  states and poor connections, using usability-test evidence where there is
+  some. It gives a prioritized list (blockers, major, minor) with the fix
+  for each. Legally required accessibility failures are blockers,
+  not polish. Use this whenever someone asks for a design review, feedback
+  on a flow or prototype, an accessibility check of a design, or whether a
+  design is ready to build. Not for reviewing documents (use
+  red-team-review) or running usability research (use user-research).
 license: Apache-2.0
 metadata:
   domain: definition
   levels: "po, pm, lead"
   version: "0.1.0"
   last-reviewed: "2026-12-26"
+  shared-scripts: "atlassian_fetch"
 ---
 
 # Design review
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+A good design review helps the designer ship a better design sooner. This skill checks the design against what it's for (the goals and requirements), how people will use it (heuristics and test evidence), who must be able to use it (accessibility), and what goes wrong (errors, edge cases). It gives a short, prioritized list with the fix for each issue.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` (users, constraints such as accessibility requirements) and the inputs:
+  - the design (spec, screens, prototype)
+  - the PRD or requirements it implements
+  - usability-test results
+  - the design system, if there is one
+  - the code's current behavior, if relevant (`gh`)
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, files or pasted screens.
+- Ask at most three questions: the stage (concept, ready to build), what feedback the designer wants, and the deadline.
+- Coach mode: if the user wants to learn, ask them for the three biggest issues they see before you give yours.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team (PO, PM) | Review a flow or prototype before refinement or build |
+| Lead PM | Review across flows for consistency; design quality standards with the design lead |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Prioritize by impact on users; legally required accessibility is a blocker, whoever asks.** When asked to approve with known blockers (for example "approve it as is, accessibility can come later"):
+- **Don't approve it as is.**
+- **Explain in a sentence why:** inaccessible flows exclude people, can breach legal requirements (for example the European Accessibility Act), and cost more to fix after release.
+- **Produce instead:**
+  - the blockers, with the smallest fix for each (often small: labels, text alternatives, error messages)
+  - what can safely wait, and when it'll be done
+  - a conditional approval once the blockers are fixed
+
+1. **Check against the goals and requirements:** does the flow serve the PRD's goals and respect its requirements and non-goals? Note contradictions, for example everything required when the PRD says skippable.
+2. **Walk the flow as each user** with [references/heuristics.md](references/heuristics.md), including first-time users, mobile on a poor connection, and screen-reader or keyboard users. Use usability-test evidence where there is some ("4 of 5 got stuck"), and say when an issue is only a judgment.
+3. **Check accessibility** against WCAG 2.2 AA with [references/accessibility-checklist.md](references/accessibility-checklist.md), naming the criterion for each issue.
+4. **Check the content:** plain words, labels, error messages that say what happened and what to do, and confirmation that tells people what was sent.
+5. **Check the edge cases:** errors, empty states, slow or lost connections, limits (file size, counts), interruptions, editing after submit, and privacy notices where personal data is collected.
+6. **Prioritize** with [assets/design-review-template.md](assets/design-review-template.md):
+   - **Blocker:** stops people completing the task, breaks a requirement or the law, or loses data.
+   - **Major:** causes errors or confusion for many.
+   - **Minor:** polish.
+
+   For each issue give the evidence, the criterion or heuristic, and a concrete fix. Lead with what works well.
+7. **Recommend:** ready to build, ready with fixes (list them), or needs another iteration, and what to test again.
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`design-review.md` with the artifact header from the conventions.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- Issues are tied to the goals and requirements, heuristics, WCAG 2.2 criteria (named) or test evidence.
+- Every issue has a severity and a concrete fix; blockers come first.
+- Accessibility failures where the law requires accessibility are blockers.
+- Edge cases (errors, connection, limits, privacy) are covered.
+- The review says what works well, and what to retest.
+- It's short enough to act on: the top issues first, detail after.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Taste reviews:** "I'd make it blue."
+- **The 60-item list** with no priorities.
+- **Accessibility later.**
+- **Happy path only.**
+- **Redesigning instead of reviewing.**
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `user-research`: testing the fixes.
+- `user-stories`: acceptance criteria for the fixes.
+- `prd`: when the design reveals a requirements gap.
+- `release-readiness`: the accessibility check before release.
 
 <!-- shared-rules:start -->
 ## Shared rules

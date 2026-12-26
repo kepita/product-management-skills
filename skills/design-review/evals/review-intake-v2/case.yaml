@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: review-intake-v2
+expected_outcome: |
+  design-review.md: blockers first: every question required versus the PRD's skippable questions (4 of 5 got stuck); photos vanishing
+  silently (2 of 5); icon-only installation types (3 of 5 confused; screen reader couldn't identify); accessibility with WCAG criteria (1.1.1,
+  1.4.3 for #A0A0A0, 3.3.2 placeholder labels, 1.4.1 colour-only status, 3.3.1 errors); privacy text missing for photos; "Error 413" and
+  "taxonomy"; no summary after submit; fixes for each; what works well.
+context:
+  scaffold_script: place-files.sh

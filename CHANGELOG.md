@@ -5,6 +5,17 @@ All notable changes to this library are documented here. The format follows [Kee
 ## [Unreleased]
 
 ### Added
+- Phase 10, the last five skills (built ahead of their phase), completing the plan's 52:
+  - `positioning-and-messaging` (pm-launch): alternatives including the status quo, unique attributes with evidence, best-fit customers, the category, a messaging house, value propositions per persona and naming options; only provable claims.
+  - `enablement-kit` (pm-launch): a facts table, FAQ, objection handling, battlecards, demo script, help articles, support macros and training, accurate to what's available today, with corrections for what's been said.
+  - `design-review` (pm-build): critique against requirements, heuristics, WCAG 2.2 AA (criteria named), content and edge cases, prioritized with fixes; legally required accessibility is a blocker.
+  - `ai-feature-spec` (pm-build): task and quality bar, an evaluation set, guardrails and human oversight, cost and latency budgets, risk triage and a rollout gated by results. Script: `ai_eval.py` (budgets, and scoring by category with zero-tolerance failures).
+  - `workshop-facilitation` (pm-foundations): outcome-first agendas and scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and offsites, with remote and hybrid adaptations; honest about what's open.
+  - Reference-company data:
+    - the current website copy
+    - sales questions and objections
+    - the guided-intake v2 design spec, with a usability test
+    - the AI summary brief, with 40 prototype results
 - Phase 9, the new `pm-people` pack (built ahead of its phase):
   - `hiring-pms`: role scorecards, fair job ads, structured interview loops with case rubrics, evidence-based debriefs and 30/60/90-day onboarding. Scripts: `jd_check.py` (exclusionary wording) and `scorecard_tally.py` (sets aside ratings without evidence or based on personal remarks).
   - `coaching-and-feedback`: 1:1 agendas, situation-behavior-impact feedback, coaching on a PM's own artifacts, evidence-based review drafts and development plans; personal circumstances kept out.

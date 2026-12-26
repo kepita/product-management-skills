@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: kit-for-ga-launch
+expected_outcome: |
+  enablement-kit.md: a facts table (available, limited, coming, not planned); true answers (not AI, rules; no SMS unless the
+  contract is signed; no online cancel; cut-off per company only if KST-170 ships); objections with evidence; corrections to what
+  sales has said (AI, SMS, any cut-off); a battlecard including the status quo; demo do's and don'ts.
+context:
+  scaffold_script: place-files.sh

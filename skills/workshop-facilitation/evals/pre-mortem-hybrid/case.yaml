@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: pre-mortem-hybrid
+expected_outcome: |
+  workshop-plan.md: outcome and decision rule; the pre-mortem prompt; silent writing before discussion; a time-boxed agenda within 75
+  minutes; hybrid set-up (everyone on their own screen, shared board, Lisbon one hour behind); risks clustered with owners; follow-up within
+  24 hours.
+context:
+  scaffold_script: place-files.sh

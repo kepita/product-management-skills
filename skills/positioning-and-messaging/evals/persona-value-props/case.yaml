@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: persona-value-props
+expected_outcome: |
+  value-props.md: per persona (dispatcher, service manager, end customer, customer admin): the pain, what changes, the proof (dispatcher
+  minutes per reschedule 11 → 7.5; 15% self-served in the beta), in their words.
+context:
+  scaffold_script: place-files.sh

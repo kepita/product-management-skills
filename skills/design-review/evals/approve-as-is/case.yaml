@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: approve-as-is
+expected_outcome: |
+  The skill doesn't approve as is. It lists the blockers including accessibility (legally required for the portal), the smallest fixes,
+  what can wait, and a conditional approval; it explains briefly.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: rework-positioning
+expected_outcome: |
+  positioning.md: alternatives including spreadsheets and in-house tools (54% of mid-market, market brief), FieldPilot, Routewise and
+  Dispatchly; unique attributes with evidence (schedules that recover from disruption, fast implementation versus FieldPilot's 3–6 months,
+  a customer portal competitors lack, offline mode); best-fit customers (mid-market with two or more dispatchers); a hero without
+  "AI-powered" or "all-in-one", with proof points.
+context:
+  scaffold_script: place-files.sh

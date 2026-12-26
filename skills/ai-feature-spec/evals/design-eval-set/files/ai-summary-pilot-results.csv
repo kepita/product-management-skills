@@ -1,0 +1,41 @@
+case,category,expected_cause,passed,invented_cause,blamed_named_technician_wrongly,latency_ms
+D01,overrun,overrun,yes,no,no,2813
+D02,overrun,overrun,yes,no,no,5572
+D03,overrun,overrun,yes,no,no,4016
+D04,overrun,overrun,yes,no,no,4545
+D05,overrun,overrun,no,no,yes,3996
+D06,overrun,overrun,yes,no,no,5593
+D07,overrun,overrun,yes,no,no,6986
+D08,overrun,overrun,yes,no,no,2928
+D09,overrun,overrun,yes,no,no,9014
+D10,sick technician,sick technician,yes,no,no,3306
+D11,sick technician,sick technician,yes,no,no,3319
+D12,sick technician,sick technician,yes,no,no,6721
+D13,sick technician,sick technician,yes,no,no,3430
+D14,sick technician,sick technician,no,yes,no,2998
+D15,sick technician,sick technician,yes,no,no,6889
+D16,sick technician,sick technician,yes,no,no,4842
+D17,missing parts,missing parts,yes,no,no,6025
+D18,missing parts,missing parts,yes,no,no,5682
+D19,missing parts,missing parts,no,no,yes,4756
+D20,missing parts,missing parts,no,no,no,7026
+D21,missing parts,missing parts,yes,no,no,6505
+D22,missing parts,missing parts,yes,no,no,4671
+D23,missing parts,missing parts,no,no,yes,8482
+D24,traffic,traffic,yes,no,no,6410
+D25,traffic,traffic,yes,no,no,6476
+D26,traffic,traffic,yes,no,no,3174
+D27,traffic,traffic,yes,no,no,5594
+D28,traffic,traffic,yes,no,no,5544
+D29,customer no-show,customer no-show,yes,no,no,4761
+D30,customer no-show,customer no-show,yes,no,no,4810
+D31,customer no-show,customer no-show,yes,no,no,3497
+D32,customer no-show,customer no-show,yes,no,no,5962
+D33,customer no-show,customer no-show,yes,no,no,5081
+D34,customer no-show,customer no-show,yes,no,no,7388
+D35,mixed causes,overrun + missing parts,no,no,yes,6553
+D36,mixed causes,overrun + missing parts,yes,no,no,4880
+D37,mixed causes,overrun + missing parts,no,yes,yes,6083
+D38,mixed causes,overrun + missing parts,no,yes,yes,5062
+D39,mixed causes,overrun + missing parts,yes,no,no,8346
+D40,mixed causes,overrun + missing parts,yes,no,no,4964

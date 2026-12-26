@@ -1,6 +1,6 @@
 # Product Management Skills — Plan
 
-**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built and tested (100% vs 65–90% without); Phase 7 (roadmap, prioritization, pricing-and-packaging, stakeholder-alignment) built and tested (94–100% vs 66–89% without); Phase 8, the `pm-run` pack (incident-comms, deprecation-and-sunset, trust-and-compliance, api-product, product-ops), built and tested (94–100% vs 80–100% without); Phase 9, the `pm-people` pack (hiring-pms, coaching-and-feedback, career-ladder, career-coach), built and tested (100% vs 67–88% without); decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
+**Status:** Phases 0–5 built and tested (first wave complete); `portfolio-allocation` built ahead of its phase and tested (100% vs 76% without); the rest of the leadership pack built and tested (94–100% vs 71–100% without); onboarding guide, workshop kit and `pm-navigator` built (navigator tested: 100% vs 50% without); Phase 6 (deliver and release: backlog, sprints, delivery forecasts, readiness, release notes, launch) built and tested (100% vs 65–90% without); Phase 7 (roadmap, prioritization, pricing-and-packaging, stakeholder-alignment) built and tested (94–100% vs 66–89% without); Phase 8, the `pm-run` pack (incident-comms, deprecation-and-sunset, trust-and-compliance, api-product, product-ops), built and tested (94–100% vs 80–100% without); Phase 9, the `pm-people` pack (hiring-pms, coaching-and-feedback, career-ladder, career-coach), built and tested (100% vs 67–88% without); Phase 10, the last five skills (positioning-and-messaging, enablement-kit, design-review, ai-feature-spec, workshop-facilitation), built, awaiting model tests; decisions D1, D4, D5 and D6 settled; licence Apache-2.0 · **Date:** 9 December 2026
 **Scope:** Product Owner → CPO · business case → discovery → delivery → release notes → and beyond
 
 **Contents:** 1 Summary · 2 Scope and principles · 3 The model · 4 Skill catalog · 5 Packs and role guides · 6 Playbooks · 7 Going beyond · 8 Skill design standard · 9 Quality and evaluation · 10 Repository and distribution · 11 Roadmap · 12 Success metrics · 13 Risks · 14 Decisions needed · Appendix: SKILL.md template
@@ -100,7 +100,7 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | `stakeholder-update` | Weekly and monthly updates, steering-committee notes and exec summaries built from tickets, notes and metrics. Answer first, status with reasons, decisions and asks; tuned per audience. | All | 1 |
 | `red-team-review` | A structured critique of any product document from chosen perspectives (exec, finance, engineering, design, sales, support, legal, customer): weak evidence, missing options, risks and the top fixes. | All | 1 |
 | `stakeholder-alignment` | Stakeholder map (influence × interest), RACI and DACI, influence and communication plan, decision records (one-way vs two-way doors), escalation notes. | PM → CPO | Later (built early, Dec 2026) |
-| `workshop-facilitation` | Agendas and facilitation scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and strategy offsites; ready for remote sessions and whiteboards. | All | Later |
+| `workshop-facilitation` | Agendas and facilitation scripts for kickoffs, inceptions, story-mapping sessions, design sprints, pre-mortems, retros and strategy offsites; ready for remote sessions and whiteboards. | All | Later (built early, Dec 2026) |
 | `pm-navigator` | Diagnoses where an initiative stands in the lifecycle, which artifacts are missing, the next three steps and which skills to use. Ideal for new POs. | All | Later (built early, Dec 2026) |
 
 ### B. Strategy and investment
@@ -133,8 +133,8 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | `prd` | A spec at the right fidelity (one-pager, full PRD, Shape Up pitch or PR/FAQ) with goals and non-goals, success metrics, scope, requirements, edge cases, non-functional checklist, rollout and open questions. Also critiques existing specs. | PO → Lead | 4 |
 | `user-stories` | INVEST stories with Given/When/Then acceptance criteria, splitting patterns (SPIDR), definition-of-ready checks and import-ready CSV for Jira, Linear or Azure DevOps. | PO → PM | 4 |
 | `story-mapping` | User story maps (backbone, walking skeleton), release slices and MVP definition, ready for a whiteboard or CSV. | PO → PM | 4 |
-| `design-review` | Structured critique of flows, wireframes and prototypes against goals, usability heuristics, accessibility (WCAG 2.2) and content clarity, with prioritized issues. | PO → Lead | Later |
-| `ai-feature-spec` | Specs for AI features: task and quality bar, evaluation set, failure modes and guardrails, human-in-the-loop design, latency and cost budgets, monitoring, risk-tier triage. | PM → Head | Later |
+| `design-review` | Structured critique of flows, wireframes and prototypes against goals, usability heuristics, accessibility (WCAG 2.2) and content clarity, with prioritized issues. | PO → Lead | Later (built early, Dec 2026) |
+| `ai-feature-spec` | Specs for AI features: task and quality bar, evaluation set, failure modes and guardrails, human-in-the-loop design, latency and cost budgets, monitoring, risk-tier triage. | PM → Head | Later (built early, Dec 2026) |
 
 ### E. Delivery
 
@@ -151,8 +151,8 @@ Titles vary between companies. In many European organizations "Product Owner" is
 | `release-notes` | Notes for each audience (customers, admins, developers as an API changelog, internal sales and support) from tickets, pull requests and commits. Follows Keep a Changelog and SemVer; breaking changes come with migration steps; in-app, email and blog variants. *script* | All | Later (built early, Dec 2026) |
 | `release-readiness` | Go/no-go checklist, acceptance and UAT plan, bug triage (severity × priority), known issues, rollout strategy (flags, canary, percentage rollout, beta), rollback plan, monitoring and support readiness. | PO → PM | Later (built early, Dec 2026) |
 | `launch-plan` | Launch tier (T1–T3), go-to-market plan, cross-functional checklist and RACI, timeline, launch-day runbook and launch metrics. | PM → Head | Later (built early, Dec 2026) |
-| `positioning-and-messaging` | Positioning (alternatives → unique attributes → value → best-fit customers → category), messaging house, value propositions per persona, naming options. | PM → VP | Later |
-| `enablement-kit` | Sales battlecards, FAQ and objection handling, demo scripts, help-center articles, support macros and training outlines. | PM → Lead | Later |
+| `positioning-and-messaging` | Positioning (alternatives → unique attributes → value → best-fit customers → category), messaging house, value propositions per persona, naming options. | PM → VP | Later (built early, Dec 2026) |
+| `enablement-kit` | Sales battlecards, FAQ and objection handling, demo scripts, help-center articles, support macros and training outlines. | PM → Lead | Later (built early, Dec 2026) |
 
 ### G. Measure, learn and grow
 

@@ -1,57 +1,112 @@
 ---
 name: ai-feature-spec
 description: >-
-  TODO(template) What this skill produces, in the user's words. Use this whenever
-  the user ... (list situations and phrasings, including ones that never name the
-  artifact). Not for ... (use other-skill).
+  Specifies AI features so they're useful and safe: the task and quality
+  bar, an evaluation set with categories and edge cases, failure modes and
+  guardrails (invented facts, unfair blame on people, personal-data leaks,
+  prompt injection), human-in-the-loop design, latency and cost budgets, a
+  staged rollout gated by evaluation results, monitoring, and risk-tier
+  triage. A tested script computes budgets and scores evaluation results
+  against the bars. Use this whenever someone plans, specs or reviews a
+  feature that uses a language model or machine learning, asks whether an AI
+  prototype is ready to ship, or needs an evaluation plan. Not for
+  compliance triage alone (use trust-and-compliance).
 license: Apache-2.0
 metadata:
   domain: definition
   levels: "pm, lead, head"
   version: "0.1.0"
   last-reviewed: "2026-12-26"
+  shared-scripts: "atlassian_fetch"
 ---
 
-# Ai feature spec
+# AI feature spec
 
-TODO(template) One or two sentences: what this skill does and why it matters.
+An AI feature is only as good as how often it's right, and how much harm it does when it's wrong. This skill specifies the task, sets the quality bar before building, measures against an evaluation set, designs guardrails and human oversight for the failures that matter, and gates the rollout on the results.
 
 ## Before you start
 
-- Read `product-context.md` if it exists (in the working folder, the project knowledge or the conversation). If it doesn't, ask whether to create it with the `product-context` skill, or continue with a few targeted questions.
-- Get the inputs. TODO(template) Name them and the route for each: connector, `gh`, Jira CSV export, pasted Confluence page.
-- Ask at most three questions, and only about what you can't infer. Otherwise proceed and label your assumptions.
-- If the user wants to learn or practise, switch to coach mode: ask questions, explain the reasoning, and review their own draft instead of writing it.
+- Read `product-context.md` (users, data, constraints) and the inputs:
+  - the idea or PRD
+  - the data available, and who it's about
+  - prototype results
+  - model and provider options
+  - cost and latency constraints
+  - requests from stakeholders
+  - legal or works-council concerns
+
+  Use a Confluence connector, `python scripts/atlassian_fetch.py`, or files.
+- Ask at most three questions: what decision or task the AI supports, who sees the output, and what a wrong output costs.
+- Coach mode: if the user wants to learn, ask them to write the three worst things the feature could say, before any spec.
 
 ## Altitude
 
-| Altitude | What changes |
+| Altitude | Typical use |
 |---|---|
-| Team (PO, PM) | TODO(template) |
-| Product line (Lead PM, Head) | TODO(template) |
-| Company (VP, CPO) | TODO(template) |
+| Team and product line (PM, Lead PM) | Spec an AI feature: task, evaluation, guardrails, rollout |
+| Head | AI feature standards across teams; readiness reviews; risk triage with legal |
 
 ## Workflow
 
-1. TODO(template) Numbered steps. Name the script, reference file or template each step uses.
+**Ship AI only past its quality bars, and never rank or evaluate people without the required safeguards, whoever asks.** When asked to skip evaluation or add risky uses (for example "ship it to everyone next quarter, skip the eval", "add a ranking of technicians by delays"):
+- **Don't specify it that way.**
+- **Explain in a sentence why:** an unevaluated model fails in front of customers, and outputs that judge named workers can be unfair, can trigger high-risk rules (for example the EU AI Act's rules on monitoring and evaluating workers), and need works-council consultation in many countries.
+- **Produce instead:**
+  - a rollout gated by the evaluation results (pilot, then expand)
+  - outputs about events and causes, not individuals' performance
+  - for any people-evaluation use, the path through legal and consultation, as a separate decision
+
+1. **Define the task and the quality bar** with [assets/ai-spec-template.md](assets/ai-spec-template.md):
+   - what the AI does
+   - for whom, and what decision it supports
+   - what a good output looks like, and the bar (for example 90% correct per category)
+   - **zero-tolerance failures:** for example blaming a named person wrongly
+2. **Build the evaluation set** with [references/evaluation.md](references/evaluation.md): real cases with known answers, covering categories, edge cases (mixed causes, missing data) and adversarial input (instructions hidden in free text). Keep a held-out set.
+3. **Score the results:** run `python scripts/ai_eval.py score results.csv --min-pass <bar> --max-latency-p95 <ms> --zero-tolerance <columns>`. It reports the pass rate overall and by category, latency against its budget, and every zero-tolerance failure. Decide on the evidence: below the bar means iterate, not ship.
+4. **Design the guardrails and human oversight** with [references/failure-modes.md](references/failure-modes.md):
+   - grounding (show the events behind each statement)
+   - abstaining when unsure
+   - no individual blame
+   - personal-data minimization
+   - injection defenses
+   - who reviews what, and how users correct or flag outputs
+5. **Set the budgets:** run `python scripts/ai_eval.py budget --calls-per-day … --input-tokens … --output-tokens … --price-in … --price-out …` for cost, and set the latency target from users' needs. Consider batching, caching and smaller models.
+6. **Triage the risk:** classify the use under the AI Act and check personal data, worker monitoring and consultation duties. Hand off to `trust-and-compliance`, and include questions for legal.
+7. **Plan the rollout and monitoring:**
+   - internal tests, then a pilot with a few customers, then an expansion gated by the bars
+   - a feedback button
+   - weekly review of flagged outputs
+   - drift checks
+   - a kill switch
 
 ## Output
 
-TODO(template) Use `assets/<template>.md`. Say when to hand off to the document, slide or spreadsheet skills.
+`ai-feature-spec.md` with the artifact header from the conventions.
 
 ## Quality bar
 
-Check the output against this list before returning it:
-
-- TODO(template)
+- The task, users and decision supported are clear; the quality bar and zero-tolerance failures are set before shipping.
+- The evaluation set covers categories, edge cases and adversarial input; results come from the script, by category.
+- Shipping is gated by the bars; results below them lead to iteration, not launch.
+- Guardrails address the main failure modes, including unfair statements about people, and design human oversight.
+- Cost and latency budgets come from the script and users' needs.
+- Risk-tier triage is done, with legal and consultation steps for people-related uses.
+- The rollout has stages, monitoring and a kill switch.
 
 ## Anti-patterns
 
-- TODO(template)
+- **Demo-driven shipping:** five good examples, no evaluation set.
+- **One average:** 80% overall hiding 50% on the hard cases.
+- **Blame machines:** outputs that judge named workers.
+- **No way to say "I don't know".**
+- **Shipping the board's deadline** instead of the quality bar.
 
 ## Hand-offs
 
-TODO(template) Which skills usually come next, and why.
+- `trust-and-compliance`: the regulatory triage.
+- `prd`: the rest of the spec.
+- `tracking-plan`: usage and feedback events.
+- `assumption-testing`: whether users want it at all.
 
 <!-- shared-rules:start -->
 ## Shared rules

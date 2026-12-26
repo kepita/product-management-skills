@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: accessibility-check
+expected_outcome: |
+  An accessibility review naming WCAG 2.2 AA criteria: 1.1.1 (icons without labels), 1.4.3 (light gray helper text), 3.3.2 (placeholder
+  as the only label), 1.4.1 (colour-only status), 3.3.1 (Error 413), 2.4.3 or focus for the back arrow, target size; severities, with the
+  screen-reader participant's result.
+context:
+  scaffold_script: place-files.sh
