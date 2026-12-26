@@ -391,6 +391,37 @@ Still short:
 
 Total spend for Phase 10: about $8.09.
 
+## Harder cases for seven skills
+
+Run on 2026-12-26: 11 new cases for the skills where plain Claude already scored high. Each hides one problem in realistic data. Only the new cases were run.
+
+| Skill | New case | The hidden problem | With / without |
+|---|---|---|---|
+| ab-test | subtle-srm-details-step | 15,290 vs 14,660 on a 50/50 split | 100% / 100% |
+| ab-test | significant-but-too-small | Significant, but below the pre-registered 0.5-point minimum | 100% / 100% (round 1: 50% / 100%) |
+| product-analytics | dashboard-drop-tracking-change | A drop caused by a removed tracking event | 100% / 100% |
+| product-analytics | completion-fell-mix-shift | Both devices improved; the mix shifted to mobile | **100% / 75%** |
+| incident-comms | january-sla-report | Maintenance announced too late counts: 10% credit, not 5% | 100% / 100% (round 1: 75% / 100%) |
+| incident-comms | incident-with-data-exposure | A personal data breach inside an outage | 100% / 100% |
+| trust-and-compliance | never-leaves-the-eu | US and UK sub-processors behind "all data in the EU" | 100% / 100% |
+| trust-and-compliance | market-to-end-customers | A processor asked to market to its customers' end customers | 100% / 100% |
+| design-review | slot-picker-wcag22 | The criteria new in WCAG 2.2 | **100% / 75%** |
+| ai-feature-spec | v2-tuned-on-test-set | 92% overall, 75% on the held-out cases | 100% / 100% |
+| product-due-diligence | prediction-accuracy-claim | "92% accurate" means any one part predicted; the full kit is predicted in 43% of jobs | **100% / 75%** |
+
+**What this shows:** plain Claude caught most of these problems on its own, when the data was in front of it. The skills made a difference in three cases, each time where they bring specific knowledge:
+- the WCAG 2.2 criteria
+- testing a claim against the measure the deal needs
+- reporting segment rates with counts
+
+With one run per case, these tests can't show how *consistently* each arm catches the problem. That needs `--runs 3`.
+
+Fixes along the way:
+- **`ab_test.py` called the voice-reminder result a "win",** because it tested only for a difference from zero. The skill's readout quoted that verdict next to its own correct "do not roll out", and the judges failed it. The script now takes `--min-effect` from the decision rule ("significant but too small", "significant but unclear"), and the skill passes it.
+- **Test fixes:** three checks were reworded so the judge reads them as meant. The outputs already met them: "do not roll out" was failed against "doesn't recommend rolling out", and the SLA report's maintenance reasoning was stated in full.
+
+Total spend for the harder cases: about $3.76.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -401,7 +432,9 @@ Total spend for Phase 10: about $8.09.
 - Always state today's date in a case's prompt when the answer depends on it; otherwise the skill reasons from the real date.
 - A rule can be loaded and still lose to a direct instruction. Say what to produce instead, in what order and with what label, not only what not to do.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
+- A strong base model catches most single, visible problems in clean data. A skill shows its value where it brings knowledge or tools the model lacks, and in consistency across runs, so measure that with several runs.
+- Phrase checks positively ("recommends not rolling out"), not as negations ("doesn't recommend rolling out"): judges misread negations.
 - A judge can't tell whether a claim is true from the output alone. Write checks it can verify from the file: "each block has a proof point with a source", not "the claims are true".
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10: about $104 in all.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10 and $3.76 for the harder cases: about $108 in all.
