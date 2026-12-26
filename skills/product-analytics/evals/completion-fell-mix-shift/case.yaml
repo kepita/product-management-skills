@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: completion-fell-mix-shift
+expected_outcome: |
+  analysis.md: completion rose on both devices (desktop 83.0% to 84.0%; mobile 63.0% to 65.0%), so nothing got worse; the overall
+  drop is a mix shift: mobile's share of started bookings grew from 42% to 63%, and mobile completes less. Find out why mobile traffic
+  grew, and focus fixes on mobile's biggest drop-off (details step: 16,872 entered of 20,064 slots selected, and 14,820 completed).
+context:
+  scaffold_script: place-files.sh

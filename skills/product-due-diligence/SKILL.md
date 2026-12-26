@@ -55,7 +55,12 @@ Find out what you'd really be buying before you buy it. Check the target's produ
 - **Offer the legitimate options:** conditions before signing, a price or structure that reflects the risk (escrow, earn-out, indemnities, for the deal team to decide), or a short list of questions to resolve before Friday.
 
 1. **Frame the deal:** the strategic reason (capability, customers, product, team), what must be true for it to work, and the deal-breakers.
-2. **Work the checklist** in [references/checklist.md](references/checklist.md): product, customers, technology, security, data and privacy, open-source licences, team, roadmap and contracts. Rate each area with its evidence. Treat management claims ("enterprise-ready", "90% accurate") as claims until evidence supports them.
+2. **Work the checklist** in [references/checklist.md](references/checklist.md): product, customers, technology, security, data and privacy, open-source licences, team, roadmap and contracts. Rate each area with its evidence. Treat management claims ("enterprise-ready", "90% accurate") as claims until evidence supports them. **For each claim that matters to the deal, test three things:**
+   - the definition: what exactly is counted
+   - the data: which customers, products and period it's measured on
+   - the fit: whether that measure is the one the deal thesis needs. For example, "at least one predicted part was used" isn't "every needed part was predicted".
+
+   Restate the claim in the measure that matters, with the numbers.
 3. **Run the screens:**
    - `python scripts/dd_checks.py licences dependencies.csv` flags copyleft and unknown licences, as a screen for legal review.
    - `python scripts/dd_checks.py concentration customers.csv --value <col> [--end-column <col> --as-of <date> --months 6]` reports customer concentration and renewals due soon.

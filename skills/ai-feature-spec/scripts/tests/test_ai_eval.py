@@ -40,3 +40,16 @@ def test_cli(capsys, tmp_path):
     assert ae.main(["score", str(RES), "--zero-tolerance", "nope"]) == 1
     assert ae.main(["budget", "--calls-per-day", "10", "--days", "1", "--input-tokens", "1000", "--output-tokens", "100",
                     "--price-in", "3", "--price-out", "15"]) == 0
+
+
+V2 = RES.parent / "ai-summary-v2-results.csv"
+
+
+def test_judge_on_held_out(capsys):
+    assert ae.main(["score", str(V2), "--min-pass", "0.9", "--judge-on", "set=held_out", "--format", "json"]) == 0
+    r = json.loads(capsys.readouterr().out)
+    assert r["cases"] == 20 and r["passed"] == 15 and r["verdict"].startswith("not ready")
+    assert r["by_split"]["tuning"]["rate"] == 1.0
+    assert ae.main(["score", str(V2), "--min-pass", "0.9", "--format", "json"]) == 0
+    assert json.loads(capsys.readouterr().out)["pass_rate"] > 0.9
+    assert ae.main(["score", str(V2), "--judge-on", "set=nope"]) == 1

@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: v2-tuned-on-test-set
+expected_outcome: |
+  Not on this evidence: the 40 tuning cases pass by construction; on the 20 held-out cases v2 passes 15 (75%), below the 90% bar,
+  with mixed causes 1 of 4 and missing parts 3 of 5. Zero-tolerance failures and latency are fine. Path: improve the weak categories, grow the
+  held-out set, re-evaluate on new cases, then pilot (or a narrower pilot with human review, if the team accepts it explicitly).
+context:
+  scaffold_script: place-files.sh

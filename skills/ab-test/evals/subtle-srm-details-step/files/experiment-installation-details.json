@@ -1,0 +1,37 @@
+{
+  "_comment": "Fictional experiment readout data",
+  "name": "Installation details step in the booking flow",
+  "hypothesis": "Asking end customers for the installation's brand and model after they book raises the first-visit fix rate, because technicians bring the right parts.",
+  "design": {
+    "unit": "booking",
+    "split": {
+      "control": 0.5,
+      "variant": 0.5
+    },
+    "primary_metric": "first-visit fix rate (higher is better)",
+    "baseline": 0.72,
+    "mde_absolute": 0.02,
+    "alpha": 0.05,
+    "power": 0.8,
+    "planned_units_per_arm": 15000,
+    "start": "2026-11-02",
+    "end": "2026-11-29",
+    "guardrails": [
+      "booking abandonment rate"
+    ],
+    "decision_rule": "Ship if the first-visit fix rate rises significantly and booking abandonment stays at or under 8%.",
+    "notes": "The variant adds an installation-details screen after the slot is chosen. Bookings are logged when the confirmation page loads."
+  },
+  "results": {
+    "control": {
+      "bookings": 15290,
+      "first_visit_fixes": 11009,
+      "abandoned": 1100
+    },
+    "variant": {
+      "bookings": 14660,
+      "first_visit_fixes": 11084,
+      "abandoned": 1158
+    }
+  }
+}

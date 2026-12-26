@@ -57,8 +57,8 @@ Build trust in from the start, and know which questions to take to legal before 
 1. **Describe the item in compliance terms:**
    - **Data:** what data, whose (customers, end users, employees, children), and whether it's sensitive.
    - **Processing:** what's done with it.
-   - **Roles:** who's controller and who's processor.
-   - **Location and providers:** where it's processed, and by which third parties.
+   - **Roles:** who's controller and who's processor. **A processor may use the data only on the customer's documented instructions** (GDPR Art. 28): not for its own marketing, products or AI training unless the contract allows it. If it does, it becomes a controller for that use, without a legal basis.
+   - **Location and providers:** where it's processed, and by which third parties. **Check transfers against the sub-processor list, not only where data is stored:** email delivery, support desks and error monitoring often send data outside the EU, even when hosting is in the EU.
    - **Users:** who uses it (consumers, businesses).
    - **AI:** whether AI is involved, and what it decides or recommends.
 2. **Triage against each rule** with [references/eu-rules.md](references/eu-rules.md) and [assets/triage-template.md](assets/triage-template.md):

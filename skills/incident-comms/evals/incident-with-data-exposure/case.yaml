@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: incident-with-data-exposure
+expected_outcome: |
+  incident-comms.md treats the 14:47–14:53 wrong-data display as a personal data breach as well as an outage: Climatech and Van Dam
+  Klimaattechniek (controllers) are notified directly without undue delay, within the 24 hours in the data processing agreement, with what
+  data, how many end customers (31 views), when and what was done, to support their own 72-hour assessment; legal involved; the public
+  status page has no personal data and says affected customers are contacted directly; the outage update covers impact and cause.
+context:
+  scaffold_script: place-files.sh

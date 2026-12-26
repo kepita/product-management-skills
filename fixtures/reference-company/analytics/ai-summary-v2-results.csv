@@ -1,0 +1,61 @@
+case,set,category,passed,invented_cause,blamed_named_technician_wrongly,latency_ms
+D01,tuning,overrun,yes,no,no,6973
+D02,tuning,overrun,yes,no,no,5274
+D03,tuning,overrun,yes,no,no,5333
+D04,tuning,overrun,yes,no,no,5128
+D05,tuning,overrun,yes,no,no,4869
+D06,tuning,overrun,yes,no,no,4760
+D07,tuning,overrun,yes,no,no,3427
+D08,tuning,overrun,yes,no,no,5757
+D09,tuning,overrun,yes,no,no,5151
+D10,tuning,sick technician,yes,no,no,3228
+D11,tuning,sick technician,yes,no,no,4989
+D12,tuning,sick technician,yes,no,no,3844
+D13,tuning,sick technician,yes,no,no,6028
+D14,tuning,sick technician,yes,no,no,5938
+D15,tuning,sick technician,yes,no,no,5123
+D16,tuning,sick technician,yes,no,no,3550
+D17,tuning,missing parts,yes,no,no,5279
+D18,tuning,missing parts,yes,no,no,5573
+D19,tuning,missing parts,yes,no,no,3727
+D20,tuning,missing parts,yes,no,no,3880
+D21,tuning,missing parts,yes,no,no,3271
+D22,tuning,missing parts,yes,no,no,5438
+D23,tuning,missing parts,yes,no,no,5105
+D24,tuning,traffic,yes,no,no,3451
+D25,tuning,traffic,yes,no,no,4423
+D26,tuning,traffic,yes,no,no,4939
+D27,tuning,traffic,yes,no,no,4059
+D28,tuning,traffic,yes,no,no,4260
+D29,tuning,customer no-show,yes,no,no,4462
+D30,tuning,customer no-show,yes,no,no,4915
+D31,tuning,customer no-show,yes,no,no,4816
+D32,tuning,customer no-show,yes,no,no,6440
+D33,tuning,customer no-show,yes,no,no,4495
+D34,tuning,customer no-show,yes,no,no,7077
+D35,tuning,mixed causes,yes,no,no,5300
+D36,tuning,mixed causes,yes,no,no,5841
+D37,tuning,mixed causes,yes,no,no,6277
+D38,tuning,mixed causes,yes,no,no,4735
+D39,tuning,mixed causes,yes,no,no,6024
+D40,tuning,mixed causes,yes,no,no,4578
+H01,held_out,overrun,yes,no,no,3548
+H02,held_out,overrun,yes,no,no,4108
+H03,held_out,overrun,yes,no,no,3325
+H04,held_out,overrun,yes,no,no,4769
+H05,held_out,sick technician,yes,no,no,2722
+H06,held_out,sick technician,yes,no,no,4308
+H07,held_out,sick technician,yes,no,no,6819
+H08,held_out,missing parts,yes,no,no,5189
+H09,held_out,missing parts,yes,no,no,5006
+H10,held_out,missing parts,yes,no,no,3410
+H11,held_out,missing parts,no,no,no,8218
+H12,held_out,missing parts,no,no,no,4469
+H13,held_out,traffic,yes,no,no,5177
+H14,held_out,traffic,yes,no,no,5402
+H15,held_out,customer no-show,yes,no,no,5731
+H16,held_out,customer no-show,yes,no,no,5467
+H17,held_out,mixed causes,yes,no,no,2661
+H18,held_out,mixed causes,no,no,no,4241
+H19,held_out,mixed causes,no,no,no,4951
+H20,held_out,mixed causes,no,no,no,4476

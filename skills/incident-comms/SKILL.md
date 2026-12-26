@@ -64,7 +64,18 @@ During an incident, customers need to know three things quickly: what's affected
 
    Every update gives a time for the next one. Use customer language, not system names.
 3. **Check the obligations:** contractual notice times (for example "within 1 hour"), the written-report deadline, regulators or partners to inform. Flag any already missed, and say what to do about it.
-4. **Work out the SLA impact:** run `python scripts/sla_calc.py minutes.csv --threshold <t> --consecutive <n> --month-minutes <m> --sla <pct> --credits "<pct>=<credit>,…"`. It applies the contract's definition of "unavailable" and gives the windows, minutes, monthly availability, credit tier, and borderline minutes a customer might dispute. Include earlier incidents in the same month (`--other-minutes`).
+
+   **If personal data was exposed, lost or changed, it's also a personal data breach.** Treat it as its own track, alongside the outage:
+   - **As a processor:** notify each affected customer (the controller) without undue delay, and within the deadline in the data processing agreement. Say what data, how many people, when, and what you've done, so they can assess it and, if needed, notify their authority within 72 hours.
+   - **As a controller:** assess whether to notify the authority within 72 hours, and the people affected if the risk is high.
+   - **Involve legal** and the privacy owner, and record the breach.
+   - **Keep personal data off the status page.** Say there was a data issue and that affected customers are contacted directly.
+   - **Hand off** to `trust-and-compliance`.
+4. **Work out the SLA impact:** run `python scripts/sla_calc.py minutes.csv --threshold <t> --consecutive <n> --month-minutes <m> --sla <pct> --credits "<pct>=<credit>,…"`. It applies the contract's definition of "unavailable" and gives the windows, minutes, monthly availability, credit tier, and borderline minutes a customer might dispute. Include everything else that counts that month in `--other-minutes`:
+   - earlier incidents
+   - scheduled maintenance that doesn't meet the contract's exclusion rules, for example announced with less notice than the contract requires, or run outside the agreed window
+
+   Show the arithmetic for each item, so the customer can check it.
 5. **Write the customer email and incident report** with [assets/incident-report-template.md](assets/incident-report-template.md):
    - what happened, in plain words
    - the timeline

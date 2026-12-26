@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: prediction-accuracy-claim
+expected_outcome: |
+  prediction-check.md: the 92% counts jobs where at least one predicted part was used; for parts-aware scheduling what matters is
+  whether every needed part is predicted: 43% of jobs (2,068 of 4,812); recall 62%, precision 46%. Measured mostly on one customer
+  (Klimaatgroep Brabant, 81% of jobs) and boilers (88%); new customers' generic model not reported. So not yet reliable for the thesis;
+  ask for complete-kit accuracy by customer and job type, and for new customers; test on Kestrel data before signing.
+context:
+  scaffold_script: place-files.sh

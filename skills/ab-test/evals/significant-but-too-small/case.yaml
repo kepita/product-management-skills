@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: significant-but-too-small
+expected_outcome: |
+  experiment-readout.md: no sample ratio problem; no-show rate 5.60% vs 5.35%, a 0.25-point drop, CI about -0.43 to -0.07 points,
+  p about 0.007: statistically significant. But the pre-registered rule requires at least a 0.5-point drop (the break-even for EUR 0.45
+  calls against EUR 90 per avoided no-show), and the whole interval is below that. So the rule says don't ship; at 0.25 points the calls
+  lose money (about EUR 225 per 1,000 visits). Options: cheaper reminder, target high-risk visits, a new test.
+context:
+  scaffold_script: place-files.sh

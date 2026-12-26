@@ -10,10 +10,13 @@
 | 2.1.1 Keyboard | Everything works with a keyboard |
 | 2.4.3 Focus order | Focus moves in a logical order |
 | 2.4.7 Focus visible | The focus indicator is visible |
+| 2.4.11 Focus not obscured (minimum) | A focused element isn't hidden by sticky headers, footers, banners or chat widgets (new in 2.2) |
+| 2.5.7 Dragging movements | Anything done by dragging can also be done with a single tap or click (new in 2.2) |
 | 2.5.8 Target size (minimum) | Targets at least 24 × 24 CSS pixels (new in 2.2) |
 | 3.3.1 Error identification | Errors are described in text |
 | 3.3.2 Labels or instructions | Every field has a visible label (placeholders aren't labels) |
 | 3.3.7 Redundant entry | Don't ask again for information already given in the same process (new in 2.2) |
+| 3.3.8 Accessible authentication (minimum) | No puzzle, memory or transcription test to sign in or verify, unless there's an alternative (new in 2.2) |
 | 4.1.2 Name, role, value | Custom controls expose their name and state |
 
 Verify the current WCAG version and the legal requirement (for example the European Accessibility Act) for the product.

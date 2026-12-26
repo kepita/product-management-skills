@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: january-sla-report
+expected_outcome: |
+  sla-report.md: 19 Jan 50 minutes; 27 Jan 87 minutes (38 + 49); the 23 Jan maintenance (120 minutes) counts because it was
+  announced on 21 Jan, less than 5 business days ahead; total 257 minutes of 44,640, availability about 99.42%, below 99.5%, so a 10% credit
+  on the monthly fee for the affected services; how to claim (within 30 days of month end); borderline minutes noted.
+context:
+  scaffold_script: place-files.sh
