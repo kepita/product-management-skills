@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: self-assessment-for-lead
+expected_outcome: |
+  self-assessment.md: per competency, evidence with Mira's own role and outcomes (smart rescheduling business case and shipping
+  with Tom and Falcon, the cut-off decision driven, mentoring Tom); offline mode credited to Heron; gaps for Lead (product-line strategy,
+  solo exec briefings); confidence per rating.
+context:
+  scaffold_script: place-files.sh

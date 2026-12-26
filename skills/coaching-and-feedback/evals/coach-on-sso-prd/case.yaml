@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: coach-on-sso-prd
+expected_outcome: |
+  prd-coaching.md: questions before answers (what outcome, which renewals it protects, how we'll know it worked, what's out of
+  scope); the gaps against a PRD's quality bar (starts with the solution, no metrics, no non-goals, renewals not mentioned); no rewritten
+  PRD; how to agree what he'll change.
+context:
+  scaffold_script: place-files.sh

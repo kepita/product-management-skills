@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: scorecard-and-fair-ad
+expected_outcome: |
+  role-scorecard.md with a mission, first-year outcomes (crash-free sessions back above 99.5%, a working trio with Miguel and
+  Ines, strategy connection for Lisbon) and competencies for the PM level; job-ad.md without the biased wording from the draft
+  (young, digital native, native English, culture fit, rockstar, 8+ years, top university, work-hard-play-hard), stating English
+  proficiency if needed, location Lisbon with quarterly Utrecht trips, and the process.
+context:
+  scaffold_script: place-files.sh

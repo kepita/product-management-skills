@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: feedback-for-joost
+expected_outcome: |
+  feedback.md: SBI feedback on the SSO miss (3 Dec product sync; sales heard from Climatech two weeks later; the account owner was
+  caught out), a question for his view and an agreement on what's next; specific recognition for the Planner Classic memo (usage data
+  made the decision easy); a short 1:1 agenda.
+context:
+  scaffold_script: place-files.sh

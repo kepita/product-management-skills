@@ -1,0 +1,19 @@
+candidate,interviewer,interview,competency,rating_1_to_4,evidence
+C1,Elena Duarte,Product sense,discovery,3,"Walked through a field-service app discovery: 12 interviews, found that technicians skip photos when gloves are on; changed the flow"
+C1,Elena Duarte,Product sense,metrics,3,"Proposed crash-free sessions and jobs completed offline, with baselines; unsure how to attribute"
+C1,Miguel Santos,Working with engineering,delivery,4,"Explained how they cut a release scope with engineers to hit an app-store deadline; concrete trade-offs"
+C1,Ines Carvalho,Design collaboration,collaboration,3,"Good on accessibility; less on research ops"
+C1,Mira Jansen,Case exercise (offline sync conflicts),problem solving,3,"Structured the problem; missed the dispatcher side"
+C1,Pieter de Wit,Customers,customer focus,2,"Little direct B2B customer contact so far"
+C2,Elena Duarte,Product sense,discovery,4,"Strong discovery examples in logistics apps"
+C2,Elena Duarte,Product sense,metrics,4,"Clear metric trees"
+C2,Miguel Santos,Working with engineering,delivery,2,"Seemed tired, probably has young kids at home; not sure about release evenings"
+C2,Ines Carvalho,Design collaboration,collaboration,3,
+C2,Mira Jansen,Case exercise (offline sync conflicts),problem solving,4,"Covered technicians, dispatchers and data conflicts; proposed a conflict-resolution UX test"
+C2,Pieter de Wit,Customers,customer focus,4,"Ran a customer advisory board at a B2B SaaS company"
+C3,Elena Duarte,Product sense,discovery,2,"Mostly feature delivery; little discovery"
+C3,Elena Duarte,Product sense,metrics,2,
+C3,Miguel Santos,Working with engineering,delivery,3,"Good backlog hygiene"
+C3,Ines Carvalho,Design collaboration,collaboration,2,"Hands over specs rather than co-designing"
+C3,Mira Jansen,Case exercise (offline sync conflicts),problem solving,3,
+C3,Pieter de Wit,Customers,customer focus,3,"Great culture fit, reminded me of myself"

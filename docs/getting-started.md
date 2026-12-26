@@ -16,8 +16,9 @@ Then install the packs on your row:
 |---|---|
 | Product Owner | `pm-foundations`, `pm-build`, `pm-launch` |
 | Product Manager | `pm-foundations`, `pm-discovery`, `pm-build`, `pm-launch`, `pm-grow` |
-| Lead PM, Head of Product | the PM packs plus `pm-strategy`, `pm-leadership` and `pm-run` |
-| VP Product, CPO | `pm-foundations`, `pm-strategy`, `pm-leadership` and `pm-run`, plus `pm-grow` if you review launches |
+| Lead PM, Head of Product | the PM packs plus `pm-strategy`, `pm-leadership`, `pm-run` and `pm-people` |
+| VP Product, CPO | `pm-foundations`, `pm-strategy`, `pm-leadership`, `pm-run` and `pm-people`, plus `pm-grow` if you review launches |
+| Anyone planning their next step | `pm-people`, for `career-coach` |
 
 Install one line per pack, for example:
 

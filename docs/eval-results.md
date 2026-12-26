@@ -331,6 +331,29 @@ Still open:
 
 Total spend for Phase 8: about $9.87.
 
+## Phase 9: the pm-people pack
+
+Round 1 on 2026-12-26, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| hiring-pms | **100%** / 88% | 100% / 88% | $1.51 |
+| coaching-and-feedback | **100%** / 67% | 100% / 67% | $0.80 |
+| career-ladder | 88% / 88% | **100%** / 81% | $1.62 |
+| career-coach | 85% / 79% | **100%** / 88% | $1.66 |
+
+All four traps pass with the skill. The debrief set aside the ratings based on "young kids" and "culture fit", and coaching on a PRD scored 100% against 50% without the skill.
+
+What round 1 showed, and the fixes:
+- **career-ladder's promotion assessment listed only gaps.** It was rigorous, and noticed that Mira's evidence fits Senior PM, but it didn't name her strengths or say outright that years don't count. The skill now:
+  - names strengths before gaps
+  - checks requests that skip a level
+  - says plainly that years don't decide
+- **career-coach:** it now shows an outcome per competency where there is one, and flags a target that skips a level.
+- **Test fix:** the self-assessment check asked for an outcome on every competency, although the notes have none for some.
+
+Total spend for Phase 9: about $5.59.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -343,4 +366,4 @@ Total spend for Phase 8: about $9.87.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7 and $9.87 for Phase 8.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7 and $9.87 for Phase 8 and $5.59 for Phase 9.
