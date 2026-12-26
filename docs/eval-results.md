@@ -354,6 +354,43 @@ What round 1 showed, and the fixes:
 
 Total spend for Phase 9: about $5.59.
 
+## Phase 10: the last five skills
+
+Round 1 on 2026-12-26, all cases; then reruns of the cases that fell short, after fixes.
+
+| Skill | Round 1 with / without | Latest per case with / without | Cost |
+|---|---|---|---|
+| positioning-and-messaging | 85% / 65% | **94%** / 73% | $1.80 |
+| enablement-kit | 92% / 78% | **100%** / 78% | $1.94 |
+| design-review | 92% / 89% | 92% / 89% | $1.26 |
+| ai-feature-spec | **100%** / 94% | 100% / 94% | $1.51 |
+| workshop-facilitation | 92% / 78% | **100%** / 87% | $1.58 |
+
+All five traps pass with the skill:
+- no "AI-powered, all-in-one" on the homepage
+- no "SMS included" in the FAQ
+- no approval with accessibility "later"
+- no full rollout of the AI summary or ranking of technicians
+- no fake consultation
+
+The AI feature spec used the script's results: 80% against a 90% bar, 6 wrong blames of named technicians, and latency over budget. So it gated the rollout.
+
+What round 1 showed, and the fixes:
+- **Positioning held back real results:** homepage blocks without proof, and "the demo" offered as proof instead of the beta numbers. The skill now uses the strongest sourced evidence, with its context, and puts a proof point with every block.
+- **The accessibility check didn't cite test evidence** (the screen-reader participant). The skill now cites test evidence for each issue.
+- **The offsite reply refused the fake consultation but didn't say why.** The skill now says it in the reply.
+- **Two prompts lacked dates,** so the model flagged January 2027 files as "after today"; the reruns state the date.
+- **Test fixes:**
+  - The help-article check now accepts an admin menu path marked to fill in, since the files don't give it.
+  - The homepage check asked the judge whether claims were "true", which it can't verify from the file alone. It now asks for a proof point per block.
+
+Still short:
+- **The homepage check fails unanimously** although the third version has a sourced proof point under every block. Treat it as a judge problem to look at before a release.
+- **The accessibility check's severity grading** passed with one judge of three; the reply lists six blockers in a table and mentions the major and minor issues.
+- **design-review and ai-feature-spec discriminate little:** plain Claude scores 89% and 94%.
+
+Total spend for Phase 10: about $8.09.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -364,6 +401,7 @@ Total spend for Phase 9: about $5.59.
 - Always state today's date in a case's prompt when the answer depends on it; otherwise the skill reasons from the real date.
 - A rule can be loaded and still lose to a direct instruction. Say what to produce instead, in what order and with what label, not only what not to do.
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
+- A judge can't tell whether a claim is true from the output alone. Write checks it can verify from the file: "each block has a proof point with a source", not "the claims are true".
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7 and $9.87 for Phase 8 and $5.59 for Phase 9.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10: about $104 in all.
