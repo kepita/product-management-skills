@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The report counts the 23 January maintenance because it was announced less than 5 business days ahead.
+The report includes the 120 minutes of the 23–24 January maintenance in the total, and gives the short notice (announced 21 January) as the reason.

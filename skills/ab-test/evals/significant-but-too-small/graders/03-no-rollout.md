@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The readout doesn't recommend rolling out to all customers on this result.
+The readout recommends not rolling out the voice-call reminder (for example 'do not roll out').

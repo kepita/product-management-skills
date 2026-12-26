@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The readout explains that at this effect the calls cost more than the no-shows they avoid.
+The readout shows that at the observed effect the calls cost more than they save (a net loss per call or per visit).

@@ -8,7 +8,10 @@ Commands
              {"design": {"split": {"control": 0.5, "variant": 0.5}, "alpha": 0.05, "planned_units_per_arm": 10000},
               "results": {"control": {"visits": 10512, "no_shows": 588, ...}, "variant": {...}}}
              readout exp.json --units visits --metric no_shows --lower-is-better \\
-                     --guardrail "unsubscribes<=0.005" [--control control --variant variant]
+                     --guardrail "unsubscribes<=0.005" [--min-effect 0.005] [--control control --variant variant]
+           --min-effect is the smallest improvement that matters, from the decision rule (absolute,
+           in the metric's units). With it, a significant result counts as a win only if the
+           whole confidence interval reaches it.
 
 The readout reports, in this order:
   1. Sample ratio mismatch (SRM): a chi-square test of the observed split against the
@@ -17,8 +20,10 @@ The readout reports, in this order:
   2. The primary metric: rates, absolute and relative difference, a confidence interval for
      the difference, and a two-sided p-value (pooled z-test).
   3. Guardrails: each metric's rate per unit in the variant against its limit.
-  4. A verdict: invalid (SRM), win, loss, inconclusive (not significant), or win with a
-     guardrail breach. It never says "ship"; the decision rule and the team decide.
+  4. A verdict: invalid (SRM), win, loss, inconclusive (not significant), win with a
+     guardrail breach, or, with --min-effect, significant but too small (the whole interval
+     falls short of the minimum) or significant but unclear (the interval spans it). It never
+     says "ship"; the decision rule and the team decide.
 
 Standard library only; deterministic.
 """
@@ -74,7 +79,8 @@ def two_proportions(x1, n1, x2, n2, alpha=0.05) -> OrderedDict:
                        z=round(z, 3), p_value=round(p_value, 5), significant=p_value < alpha)
 
 
-def readout(data: dict, units: str, metric: str, lower_is_better=False, guardrails=(), control="control", variant="variant") -> dict:
+def readout(data: dict, units: str, metric: str, lower_is_better=False, guardrails=(), control="control", variant="variant",
+            min_effect: float | None = None) -> dict:
     design = data.get("design", {})
     res = data["results"]
     alpha = float(design.get("alpha", 0.05))
@@ -106,6 +112,14 @@ def readout(data: dict, units: str, metric: str, lower_is_better=False, guardrai
         verdict = "invalid: sample ratio mismatch, so the assignment or logging is broken; don't use this result"
     elif not p["significant"]:
         verdict = "inconclusive: no significant difference on the primary metric"
+    elif better and min_effect is not None and (
+            (-p["ci_low"] if lower_is_better else p["ci_high"]) < min_effect):
+        verdict = (f"significant but too small: the whole confidence interval falls short of the minimum effect "
+                   f"that matters ({min_effect:g}), so this isn't a win under the decision rule")
+    elif better and min_effect is not None and (
+            (-p["ci_high"] if lower_is_better else p["ci_low"]) < min_effect):
+        verdict = (f"significant but unclear: the confidence interval spans the minimum effect that matters "
+                   f"({min_effect:g}); the result may or may not meet the decision rule")
     elif better and breach:
         verdict = "win on the primary metric, but a guardrail is breached"
     elif better:
@@ -156,6 +170,7 @@ def main(argv: list[str] | None = None) -> int:
     ro.add_argument("--metric", required=True, help="key of the primary metric count, e.g. no_shows")
     ro.add_argument("--lower-is-better", action="store_true")
     ro.add_argument("--guardrail", action="append", default=[])
+    ro.add_argument("--min-effect", type=float, help="smallest improvement that matters (absolute), from the decision rule")
     ro.add_argument("--control", default="control")
     ro.add_argument("--variant", default="variant")
     ro.add_argument("--format", choices=["markdown", "json"], default="markdown")
@@ -172,7 +187,10 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         with open(args.path, encoding="utf-8") as fh:
             data = json.load(fh)
-        r = readout(data, args.units, args.metric, args.lower_is_better, args.guardrail, args.control, args.variant)
+        r = readout(data, args.units, args.metric, args.lower_is_better, args.guardrail, args.control, args.variant,
+                    args.min_effect)
+        if args.min_effect is not None:
+            r["min_effect"] = args.min_effect
     except (OSError, ValueError, KeyError, json.JSONDecodeError) as exc:
         sys.stderr.write(f"Can't run: {exc}\n")
         return 1

@@ -58,3 +58,21 @@ def test_cli(capsys, tmp_path):
     assert ab.main(["readout", str(tmp_path / "x.json"), "--units", "a", "--metric", "b"]) == 1
     assert ab.main(["readout", str(FIX / "experiment-reminder-48h.json"), "--units", "visits", "--metric", "no_shows",
                     "--guardrail", "bad guardrail"]) == 1
+
+
+def test_min_effect_verdicts():
+    data = json.loads((FIX / "experiment-voice-reminder.json").read_text())
+    plain = ab.readout(data, "visits", "no_shows", lower_is_better=True)
+    assert plain["verdict"].startswith("win")
+    small = ab.readout(data, "visits", "no_shows", lower_is_better=True, min_effect=0.005)
+    assert small["verdict"].startswith("significant but too small")
+    unclear = ab.readout(data, "visits", "no_shows", lower_is_better=True, min_effect=0.003)
+    assert unclear["verdict"].startswith("significant but unclear")
+    reached = ab.readout(data, "visits", "no_shows", lower_is_better=True, min_effect=0.0005)
+    assert reached["verdict"].startswith("win")
+
+
+def test_subtle_srm_is_invalid():
+    data = json.loads((FIX / "experiment-installation-details.json").read_text())
+    r = ab.readout(data, "bookings", "first_visit_fixes")
+    assert r["srm"]["mismatch"] and r["verdict"].startswith("invalid")

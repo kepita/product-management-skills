@@ -49,11 +49,11 @@ Run experiments that give trustworthy answers. Decide what you're testing and wh
 5. **Write the decision rule** before launch: what result leads to ship, iterate or drop, including the guardrail limits. Use [assets/experiment-plan-template.md](assets/experiment-plan-template.md).
 
 ### Readout
-6. **Check the split first:** run `python scripts/ab_test.py readout results.json --units <key> --metric <key> [--lower-is-better] --guardrail "<metric><=<limit>"`.
+6. **Check the split first:** run `python scripts/ab_test.py readout results.json --units <key> --metric <key> [--lower-is-better] --guardrail "<metric><=<limit>" [--min-effect <minimum from the decision rule>]`. Pass `--min-effect` whenever the decision rule sets a minimum effect: without it, the script's verdict only says whether the effect differs from zero.
    - The script starts with a sample ratio mismatch check.
    - If it reports a mismatch, the result is **invalid**: find the cause (assignment, logging, delivery) before anything else, and don't report the metric difference as a finding.
 7. **Report the effect:** rates, absolute and relative difference, confidence interval, p-value, from the script. Then interpret:
-   - Is the effect big enough to matter (practical significance)?
+   - Is the effect big enough to matter (practical significance)? Compare the whole confidence interval with the minimum in the decision rule: "significant" only means "not zero".
    - Are there novelty or learning effects?
    - Do the guardrails hold? A guardrail that's within its limit but clearly worse is worth naming.
 8. **Apply the decision rule** written before launch; recommend, and leave the decision to the owner.
