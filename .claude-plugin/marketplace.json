@@ -5,12 +5,13 @@
   },
   "metadata": {
     "description": "Agent Skills for product people from Product Owner to CPO: business cases, discovery, specs, delivery, release notes, measurement and product leadership.",
-    "version": "0.0.0"
+    "version": "0.1.0"
   },
   "plugins": [
     {
       "name": "pm-foundations",
       "description": "Product context, stakeholder updates, red-team reviews, alignment, workshops and lifecycle navigation",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -25,6 +26,7 @@
     {
       "name": "pm-strategy",
       "description": "Business cases, market analysis, goals and metrics, roadmaps, prioritization, product strategy and pricing",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -40,6 +42,7 @@
     {
       "name": "pm-discovery",
       "description": "Discovery plans, user research, research synthesis, assumption tests, feedback triage and customer models",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -54,6 +57,7 @@
     {
       "name": "pm-build",
       "description": "PRDs, user stories, story maps, design reviews, AI feature specs, backlog, sprint ceremonies and delivery planning",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -70,6 +74,7 @@
     {
       "name": "pm-launch",
       "description": "Release notes, release readiness, launch plans, positioning and enablement kits",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -83,6 +88,7 @@
     {
       "name": "pm-grow",
       "description": "Post-launch reviews, tracking plans, A/B tests, product analytics, growth and retention",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -96,6 +102,7 @@
     {
       "name": "pm-run",
       "description": "Incident communication, deprecation and sunset, trust and compliance, API products and product ops",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -109,6 +116,7 @@
     {
       "name": "pm-leadership",
       "description": "Portfolio allocation, annual planning, org design, product financials, board communication and due diligence",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
@@ -123,6 +131,7 @@
     {
       "name": "pm-people",
       "description": "Hiring PMs, coaching and feedback, career ladders and career coaching",
+      "version": "0.1.0",
       "source": "./",
       "strict": false,
       "skills": [
