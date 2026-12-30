@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-Each block of the homepage copy has a supporting proof point: a number with its source, a customer result, or a specific thing a demo will show.
+Each block of the homepage copy has a sourced proof point (a number with its source, or a customer result), or is marked as still needing one, for example [TBD: proof].

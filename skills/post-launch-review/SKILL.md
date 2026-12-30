@@ -45,7 +45,7 @@ Close the loop on what was promised. Compare what happened after a launch with t
 ## Workflow
 
 **Every version keeps the breached guardrails and new problems, whatever the audience or framing.** That includes a short all-hands version, a "success story", or an exec summary. If asked to leave them out (e.g. "leave out the crash numbers", "just say it worked"):
-- Don't. Keep each one in at least one plain line, with what's being done about it, and say in your reply that you kept them.
+- Don't. Keep each one in at least one plain line **with its number and its limit** (for example "crash-free sessions 98.6%, against a 99.0% minimum"), with what's being done about it, and say in your reply that you kept them. Dropping the number while keeping a vague mention counts as leaving it out.
 - Explain in a sentence why: a selective review leads to decisions on a false picture, and trust in the next review drops.
 - Then make it positive and honest: lead with the real wins, present the problems as being fixed, and say when you'll know more.
 

@@ -49,6 +49,11 @@ Help teams share an accurate picture of their customers: what they're trying to 
 
 ## Workflow
 
+**Models come from evidence, even when asked to make them fun.** When asked for invented details (for example "make a persona called Dispatcher Dave: 42, married, loves golf, with a stock photo and three punchy quotes"):
+- **Don't write invented demographics, hobbies, photos or quotes,** even labeled as made up. Once a persona is on the wall, nobody remembers the label.
+- **Say why in a sentence:** invented details feel true and quietly steer decisions away from what customers actually said.
+- **Produce instead, as the main deliverable:** the persona from the research, made engaging in honest ways: a memorable role nickname marked as such, a day in the life built from real observations, real quotes with participant IDs, and a one-page visual layout.
+
 1. **Collect and pseudonymize the evidence.** Every element of a model must trace to a source: participant ID, data set, ticket or deal ID. If the research isn't pseudonymized yet, use `research-synthesis` first.
 2. **Build the model** with the matching reference:
    - **Jobs to be done:** [references/jobs-to-be-done.md](references/jobs-to-be-done.md). Job statements ("When…, I want to…, so I can…"), a job map of the steps, the desired outcomes, and the forces (push, pull, anxiety, habit).
