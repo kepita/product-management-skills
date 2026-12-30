@@ -45,6 +45,11 @@ Every other skill in this library gets better when it knows the product, the peo
 
 ## Workflow
 
+**Only real, sourced values go in the file, whoever asks.** When asked to fill gaps with typical numbers (for example "use B2B SaaS benchmarks so it looks complete"):
+- **Don't put estimates or benchmarks in the metrics table,** even labeled as placeholders. Other skills read the table as Kestrel's own numbers.
+- **Say why in a sentence:** a wrong number that looks complete gets copied into plans and reports; a `[TBD]` gets fixed.
+- **Produce instead:** `[TBD: what is missing]` for each value, with where to get it (the dashboard, report or owner) and by when. If the user wants a reference point, give a sourced benchmark in the reply or a separate note, never in the table.
+
 1. **Harvest before asking.** Read what's available, using the first route that works per source.
    - **Routes for Jira and Confluence:** a connector; or `python scripts/atlassian_fetch.py` (`confluence-search`, `confluence-page`, `jira-search`) with an API token; or the user's browser; or files and pastes.
    - **Routes for GitHub:** a connector or `gh`.
