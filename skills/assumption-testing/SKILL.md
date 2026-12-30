@@ -58,7 +58,7 @@ Every product idea rests on assumptions about customers, value, usability, feasi
 4. **Check ethics and risk:** fake doors and Wizard-of-Oz tests must not mislead customers in ways that harm them. Tell participants afterwards; respect privacy and legal constraints.
 5. **Read out results** with `python scripts/test_readout.py readout`, which gives a confidence interval and a verdict: pass, fail or inconclusive.
    - Report the verdict as it is. An inconclusive result is a result: say what more data would settle it.
-   - Never move the threshold after seeing the data. If you think it was wrong, say so separately and plan a new test.
+   - Never move the threshold after seeing the data, and say why when asked to ("8% is close enough"): a bar moved after the result means the test couldn't fail, so it proves nothing. If you think the threshold was wrong, say so separately and plan a new test.
 6. **Capture the learning** on [assets/learning-card.md](assets/learning-card.md): what we believed, what we observed, what we learned, and what we'll do. Update the assumption map and the business case or plan.
 
 ## Output
@@ -100,6 +100,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
 - **End with action.** Close with decisions needed, owners and next steps.
+- **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.
 - **Protect people.** Pseudonymize research participants (P1, P2…), strip contact details, and keep confidential inputs out of anything shared outside the session.
 - **Plain language.** Use plain, inclusive words, and define each acronym the first time it appears.
