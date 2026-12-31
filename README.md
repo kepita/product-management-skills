@@ -2,7 +2,7 @@
 
 Agent Skills that make Claude a senior-grade partner for product people, from Product Owner to CPO. They cover the whole lifecycle: business case and discovery, definition and delivery, launch and release notes. They then go beyond, into growth, operations, retirement and product leadership.
 
-**Status: all 52 skills available, in nine packs** (see [Install](#install)). Each skill is model-tested against Claude without it ([results](docs/eval-results.md)); feedback from real use is welcome.
+**Status: version 0.1.0, the first release: all 52 skills, in nine packs** (see [Install](#install) and the [release notes](docs/release-notes/v0.1.0.md)). Each skill is model-tested against Claude without it ([results](docs/eval-results.md)); feedback from real use is welcome.
 
 **New here? Start with [Getting started](docs/getting-started.md):** install by role, set up your product context, and a starter card with five prompts for your role. To try the skills as a team first, run the [60-minute workshop](docs/workshop/README.md) on a fictional company. You don't need to learn the skills: ask for the work in your own words, or ask `pm-navigator` "where does this stand, and what should I do next?"
 
@@ -72,7 +72,7 @@ To offer the pack to everyone working in a project, add this to the project's `.
 
 ### Claude apps (claude.ai, desktop, mobile)
 
-Build the uploadable files with `python tools/pmskills.py package` (they're written to `dist/`). Then upload each `.skill` file where you manage skills in Claude's settings. Code execution must be on, because some skills run small helper scripts.
+Download the `.skill` files from the [latest release](https://github.com/kepita/product-management-skills/releases/latest), or build them with `python tools/pmskills.py package` (they're written to `dist/`). Then upload each `.skill` file where you manage skills in Claude's settings. Code execution must be on, because some skills run small helper scripts.
 
 ### Other agents
 

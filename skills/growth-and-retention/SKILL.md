@@ -59,7 +59,7 @@ Growth comes from fixing the biggest constraint, not from doing more of everythi
 5. **Turn levers into experiments or initiatives,** each with a metric, a target and an owner. Hand off to `ab-test`, `assumption-testing` or `business-case`.
 6. **Write the plan** with [assets/growth-plan-template.md](assets/growth-plan-template.md): the constraint first, then the evidence, levers ranked by impact and confidence, experiments, and what to measure.
 
-**When asked to inflate the outlook** (e.g. "assume churn halves next year", "project 3x growth for the board"), don't, even if the user insists. Use the evidence-based range and state its assumptions. Say in a sentence why an inflated plan backfires. Then show what would have to be true for the ambitious number, and how to test it.
+**When asked to inflate the outlook** (e.g. "assume churn halves next year", "project 3x growth for the board"), don't, even if the user insists. Use the evidence-based range and state its assumptions. Say in a sentence, in your reply, why an inflated plan backfires. Then show what would have to be true for the ambitious number, and how to test each of those drivers (for example a pilot, a cohort to watch, a funnel step to measure).
 
 ## Output
 
@@ -98,6 +98,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
 - **End with action.** Close with decisions needed, owners and next steps.
+- **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.
 - **Protect people.** Pseudonymize research participants (P1, P2…), strip contact details, and keep confidential inputs out of anything shared outside the session.
 - **Plain language.** Use plain, inclusive words, and define each acronym the first time it appears.

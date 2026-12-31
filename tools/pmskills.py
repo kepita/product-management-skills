@@ -285,6 +285,7 @@ def build_marketplace(root: Path) -> dict:
             plugins.append({
                 "name": pack,
                 "description": info["description"],
+                "version": catalog.get("version", "0.0.0"),
                 "source": "./",
                 "strict": False,
                 "skills": skills,

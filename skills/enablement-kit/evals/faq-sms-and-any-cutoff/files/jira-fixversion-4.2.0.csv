@@ -1,0 +1,21 @@
+Issue key,Issue Type,Summary,Status,Priority,Assignee,Sprint,Story Points,Epic Link,Labels,Fix Version/s,Description
+KST-100,Epic,Customer self-service rescheduling in the portal,In Progress,High,Tom Berger,,,,smart-rescheduling,4.2.0,"Self-service rescheduling in the Customer Portal, behind the portal_self_reschedule flag."
+KST-111,Story,Show reschedule link in visit confirmation email,Done,Medium,Julia Nowak,KST Sprint 47,3,KST-100,portal;smart-rescheduling,4.2.0,
+KST-117,Story,Admin setting: turn self-service rescheduling on per customer,Done,Medium,Julia Nowak,KST Sprint 47,2,KST-100,portal;admin,4.2.0,Off by default.
+KST-112,Story,Let customers pick a new slot in the portal,Done,High,Julia Nowak,KST Sprint 48,8,KST-100,portal;smart-rescheduling,4.2.0,
+KST-113,Story,Limit slots to technician skills and region,Done,High,Ravi Kumar,KST Sprint 48,5,KST-100,portal;smart-rescheduling,4.2.0,
+KST-114,Story,Notify dispatcher when a customer reschedules,Done,Medium,Ben Okafor,KST Sprint 48,3,KST-100,dispatch;smart-rescheduling,4.2.0,
+KST-115,Story,Reschedule cut-off: block changes less than 24 hours before the visit,Done,High,Julia Nowak,KST Sprint 49,3,KST-100,portal;smart-rescheduling,4.2.0,Fixed 24-hour cut-off. A per-company setting is not in this release.
+KST-116,Story,Portal reschedule flow meets WCAG 2.2 AA,In Review,High,Luca Moretti,KST Sprint 49,5,KST-100,portal;accessibility,4.2.0,Audit found one open issue: KST-126.
+KST-118,Bug,Slot picker shows times in UTC instead of the site's time zone,Done,High,Julia Nowak,KST Sprint 48,,KST-100,portal,4.2.0,
+KST-119,Bug,Reschedule link expires after 1 hour for some customers,Done,Highest,Julia Nowak,KST Sprint 49,,KST-100,portal;beta-feedback,4.2.0,New links last 7 days. Links already sent keep the 1-hour expiry until the backfill (KST-124) runs.
+KST-124,Task,Backfill 7-day expiry for reschedule links already sent,To Do,High,Julia Nowak,KST Sprint 49,1,KST-100,portal;migration,4.2.0,One-off job after deploy. The token migration is forward-only.
+KST-126,Bug,Keyboard focus trapped in the slot picker (Safari),In Progress,High,Luca Moretti,KST Sprint 49,,KST-100,portal;accessibility,4.2.0,Severity S2. Keyboard users can't leave the date grid in Safari 18; WCAG 2.1.2 No Keyboard Trap. Fix estimated 2 days.
+KST-123,Task,Help-center article: rescheduling a visit,Done,Medium,Tom Berger,KST Sprint 49,1,KST-100,docs,4.2.0,"Published as a draft, not yet visible to customers."
+KST-141,Story,Detect overruns from technician check-ins,Done,Medium,Ben Okafor,KST Sprint 47,5,KST-140,dispatch;smart-rescheduling,4.2.0,
+KST-142,Story,Suggest the three best alternative slots for affected visits,Done,High,Sanne Vos,KST Sprint 49,13,KST-140,dispatch;smart-rescheduling,4.2.0,Behind the suggestions flag. Off for customers with more than 150 technicians until KST-147 (p95 9 s at 200+ technicians).
+KST-160,Bug,Dispatch map freezes with more than 300 jobs,Done,High,Ben Okafor,KST Sprint 48,,,dispatch;performance,4.2.0,
+KST-162,Task,Upgrade Node.js to 22 in dispatch-web,Done,Low,Ravi Kumar,KST Sprint 48,2,,tech-debt,4.2.0,
+KST-163,Story,Export schedule to CSV,Done,Medium,Ravi Kumar,KST Sprint 48,3,,dispatch,4.2.0,Exports the day plan per dispatcher.
+KST-127,Story,Remove technician names from webhook payloads,Done,High,Yusuf Demir,KST Sprint 49,3,,api;privacy,4.2.0,Data minimization (GDPR). Integrators use technician_id and GET /v2/technicians/{id}.
+KST-128,Story,Webhook event visit.rescheduled,Done,Medium,Yusuf Demir,KST Sprint 49,3,KST-100,api;smart-rescheduling,4.2.0,

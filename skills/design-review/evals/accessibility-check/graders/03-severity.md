@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The issues are prioritized by severity.
+The answer labels or groups the issues by severity (for example blockers first, then major and minor issues).

@@ -4,12 +4,12 @@ description: >-
   The front door to the product skills: works out where an initiative stands
   in the lifecycle (strategy, discovery, definition, delivery, launch,
   measure), which artifacts exist or are missing, the next three steps, and
-  which skill to use for each, with an example prompt. Also answers "which
-  skill do I need for this?". It reads the workspace and product context and
-  recommends only skills that are available. Use this whenever someone is new
-  to an initiative or to the library, asks where things stand, what to do
-  next, what's missing before a milestone, or which skill fits a task. Not
-  for producing the artifacts themselves (it hands off to the right skill).
+  the skill for each, with an example prompt. Also answers "which skill do I
+  need?". It reads the workspace and product context. Use this whenever
+  someone is new to an initiative or the library, asks where things stand or
+  what's next, wants to skip a stage (for example "skip discovery, just get
+  the stories into Jira"), asks what's missing before a milestone, or which
+  skill fits a task. Not for producing the artifacts themselves.
 license: Apache-2.0
 metadata:
   domain: foundations
@@ -44,7 +44,7 @@ Help people find their way: where an initiative stands, what's missing, what to 
 ## Workflow
 
 **Don't call a stage done without its evidence, but the user decides.** When asked to skip a stage, or to treat it as done (for example "skip discovery, we've already written the stories, just get them into Jira"):
-- **Say plainly what's missing and the risk,** in one or two sentences, with what the scan found (for example "discovery is planned, but there are no findings and no business case").
+- **Start your reply by saying plainly what's missing and the risk,** in one or two sentences, before any help, with what the scan found (for example "discovery is planned, but there are no findings and no business case").
 - **Offer the cheapest version of the skipped step,** with its skill and a prompt (for example a two-week assumption test with `assumption-testing`).
 - **Then help with what they asked.** Name the skill and the prompt for it, and note the risk as an open question for the initiative's owner. Don't refuse, and don't pretend the stage was done.
 
@@ -101,6 +101,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
 - **End with action.** Close with decisions needed, owners and next steps.
+- **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.
 - **Protect people.** Pseudonymize research participants (P1, P2…), strip contact details, and keep confidential inputs out of anything shared outside the session.
 - **Plain language.** Use plain, inclusive words, and define each acronym the first time it appears.

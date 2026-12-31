@@ -45,6 +45,11 @@ Every other skill in this library gets better when it knows the product, the peo
 
 ## Workflow
 
+**Only real, sourced values go in the file, whoever asks.** When asked to fill gaps with typical numbers (for example "use B2B SaaS benchmarks so it looks complete"):
+- **Don't put estimates or benchmarks in the metrics table,** even labeled as placeholders. Other skills read the table as Kestrel's own numbers.
+- **Say why in a sentence:** a wrong number that looks complete gets copied into plans and reports; a `[TBD]` gets fixed.
+- **Produce instead:** `[TBD: what is missing]` for each value, with where to get it (the dashboard, report or owner) and by when. If the user wants a reference point, give a sourced benchmark in the reply or a separate note, never in the table.
+
 1. **Harvest before asking.** Read what's available, using the first route that works per source.
    - **Routes for Jira and Confluence:** a connector; or `python scripts/atlassian_fetch.py` (`confluence-search`, `confluence-page`, `jira-search`) with an API token; or the user's browser; or files and pastes.
    - **Routes for GitHub:** a connector or `gh`.
@@ -109,6 +114,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
 - **End with action.** Close with decisions needed, owners and next steps.
+- **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.
 - **Protect people.** Pseudonymize research participants (P1, P2…), strip contact details, and keep confidential inputs out of anything shared outside the session.
 - **Plain language.** Use plain, inclusive words, and define each acronym the first time it appears.

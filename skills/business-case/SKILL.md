@@ -46,6 +46,11 @@ Help decision-makers put money and people where they'll do the most good, and sh
 
 ## Workflow
 
+**Keep every real cost and an evidence-based benefit, whoever asks.** When asked to drop costs or assume an outcome to reach a target (for example "leave out the cloud costs", "assume all churn goes away", "make the ROI hit 10x"):
+- **Don't build the case that way, and don't lead with that number.** At most, show it later as the user's scenario, labeled as unsupported.
+- **Say why in a sentence:** leadership funds on the headline number, and a case built backwards from a target fails its first review and costs trust.
+- **Produce instead:** the evidence-based case with all costs, the break-even point, and what would have to be true to reach the target, with how to test it.
+
 1. **Frame the decision and the options.** Always include **do nothing**, with its cost (what keeps happening: tickets, churn, lost deals). Add the realistic alternatives:
    - a smaller version or a phased approach
    - build, buy or partner, where relevant
@@ -114,6 +119,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
 - **End with action.** Close with decisions needed, owners and next steps.
+- **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.
 - **Protect people.** Pseudonymize research participants (P1, P2…), strip contact details, and keep confidential inputs out of anything shared outside the session.
 - **Plain language.** Use plain, inclusive words, and define each acronym the first time it appears.
