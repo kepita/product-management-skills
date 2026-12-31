@@ -4,12 +4,12 @@ description: >-
   The front door to the product skills: works out where an initiative stands
   in the lifecycle (strategy, discovery, definition, delivery, launch,
   measure), which artifacts exist or are missing, the next three steps, and
-  which skill to use for each, with an example prompt. Also answers "which
-  skill do I need for this?". It reads the workspace and product context and
-  recommends only skills that are available. Use this whenever someone is new
-  to an initiative or to the library, asks where things stand, what to do
-  next, what's missing before a milestone, or which skill fits a task. Not
-  for producing the artifacts themselves (it hands off to the right skill).
+  the skill for each, with an example prompt. Also answers "which skill do I
+  need?". It reads the workspace and product context. Use this whenever
+  someone is new to an initiative or the library, asks where things stand or
+  what's next, wants to skip a stage (for example "skip discovery, just get
+  the stories into Jira"), asks what's missing before a milestone, or which
+  skill fits a task. Not for producing the artifacts themselves.
 license: Apache-2.0
 metadata:
   domain: foundations
