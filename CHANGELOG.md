@@ -4,6 +4,19 @@ All notable changes to this library are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-31
+
+The first release: 52 skills in nine packs, from Product Owner to CPO. Each skill is tested against plain Claude, with three-run consistency checks on 99 cases. See the [release notes](docs/release-notes/v0.1.0.md).
+
+### Changed
+- Fixes from the consistency runs:
+  - a shared "say why when you push back" rule
+  - firm trap rules in `business-case`, `customer-models` and `product-context`
+  - stricter rules in `post-launch-review` and `positioning-and-messaging`
+  - reasons added to `assumption-testing` and `growth-and-retention`
+  - a broader `pm-navigator` description
+- Each pack carries version 0.1.0 in the marketplace.
+
 ### Added
 - Harder test cases for seven skills where plain Claude already scored high: `ab-test`, `product-analytics`, `incident-comms`, `trust-and-compliance`, `design-review`, `ai-feature-spec` and `product-due-diligence` (11 cases, with new reference-company data). What the skills gained along the way:
   - `ai_eval.py` judges on held-out cases (`--split-col`, `--judge-on`), and `ai-feature-spec` says to use it when cases were used for tuning.
@@ -131,3 +144,6 @@ All notable changes to this library are documented here. The format follows [Kee
 - Data-source order for Jira and Confluence in the conventions: connector, web API, browser, export.
 - A fictional reference company for tests (`fixtures/reference-company/`), with Jira, Confluence and GitHub data.
 - Apache License 2.0.
+
+[Unreleased]: https://github.com/kepita/product-management-skills/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/kepita/product-management-skills/releases/tag/v0.1.0
