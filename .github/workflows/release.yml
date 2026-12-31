@@ -1,0 +1,47 @@
+name: Release
+
+# When a release is published on GitHub, attach the uploadable .skill packages
+# (one per skill, plus a zip with all of them) and, if the release has no
+# description, fill it from docs/release-notes/<tag>.md.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  packages:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.release.tag_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python tools
+        run: pip install pyyaml
+
+      - name: Build the .skill packages
+        run: |
+          python tools/pmskills.py package
+          version="${TAG#v}"
+          (cd dist && zip -q "product-management-skills-${version}-skills.zip" *.skill)
+
+      - name: Attach them to the release
+        run: gh release upload "$TAG" dist/*.skill dist/*.zip --clobber --repo "$GITHUB_REPOSITORY"
+
+      - name: Fill in the release notes if empty
+        run: |
+          notes="docs/release-notes/${TAG}.md"
+          body="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json body --jq .body)"
+          if [ -z "$body" ] && [ -f "$notes" ]; then
+            tail -n +2 "$notes" > /tmp/notes.md
+            gh release edit "$TAG" --notes-file /tmp/notes.md --repo "$GITHUB_REPOSITORY"
+          fi
