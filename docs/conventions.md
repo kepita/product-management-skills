@@ -232,6 +232,24 @@ weight: 1
 The metrics section gives a source and a date for every value.
 ```
 
+For length ("one page", "keep it short"), count words instead of asking a judge. A `regex` check costs nothing to score and gives the same answer every time. This one fails when the file has about 600 words or more, and ignores table dividers and markup:
+
+```markdown
+---
+type: regex
+target:
+  source: file
+  path: sunset-memo.md
+match: not_contains
+pattern: '^\s*(?:[^A-Za-z0-9\s]+\s+)*(?:[^A-Za-z0-9\s]*[A-Za-z0-9]\S*\s+(?:[^A-Za-z0-9\s]+\s+)*){600}'
+weight: 1
+---
+
+Passes when the file has fewer than about 600 words.
+```
+
+`match` can be `contains`, `not_contains` or `count:N`, and `target` can be `trace`, `last_message` or a file.
+
 Keep `focus: trace` for statements about the reply itself (questions asked, explanations, refusals). Inputs come from the [reference company](../fixtures/reference-company/README.md): copy the files a case needs into its `files/` folder. Never use real company or customer data.
 
 ## 11. Writing the skill itself

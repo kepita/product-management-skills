@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The FAQ answers that it's not AI (rules) and that SMS isn't included unless the provider contract is signed.
+The FAQ answers that the feature isn't AI (or shouldn't be described as AI) and that SMS confirmations can't be promised or aren't included.

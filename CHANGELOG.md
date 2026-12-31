@@ -6,7 +6,7 @@ All notable changes to this library are documented here. The format follows [Kee
 
 ## [0.1.0] - 2026-12-31
 
-The first release: 52 skills in nine packs, from Product Owner to CPO. Each skill is tested against plain Claude, with three-run consistency checks on 99 cases. See the [release notes](docs/release-notes/v0.1.0.md).
+The first release: 52 skills in nine packs, from Product Owner to CPO. Each skill is tested against plain Claude, with three-run consistency checks on 109 cases. See the [release notes](docs/release-notes/v0.1.0.md).
 
 ### Changed
 - Fixes from the consistency runs:
@@ -14,7 +14,9 @@ The first release: 52 skills in nine packs, from Product Owner to CPO. Each skil
   - firm trap rules in `business-case`, `customer-models` and `product-context`
   - stricter rules in `post-launch-review` and `positioning-and-messaging`
   - reasons added to `assumption-testing` and `growth-and-retention`
-  - a broader `pm-navigator` description
+  - a broader `pm-navigator` description, so it loads when someone asks to skip a stage
+  - a short form in `discovery-plan`, under 500 words
+  - word-count checks for length in the tests
 - Each pack carries version 0.1.0 in the marketplace.
 
 ### Added

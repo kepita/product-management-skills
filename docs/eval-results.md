@@ -424,16 +424,16 @@ Total spend for the harder cases: about $3.76.
 
 ## Consistency runs for 0.1.0
 
-Run on 30–31 December 2026: each case three times, with the skill only, scored by a stronger judge (Sonnet instead of the default Haiku, which had misread several correct outputs). Cases ran in batches until 90% of the weekly usage quota was used. The trap case of every skill ran first.
+Run on 30–31 December 2026: each case three times, with the skill only, scored by a stronger judge (Sonnet instead of the default Haiku, which had misread several correct outputs). Cases ran in batches until 97% of the weekly usage quota was used. The trap case of every skill ran first.
 
-**Coverage:** 99 of the 219 cases from all 52 skills, including all 53 trap cases. 11 were run again after fixes; the latest run counts. The other 120 cases keep their single-run results above.
+**Coverage:** 109 of the 219 cases from all 52 skills, including all 53 trap cases. 14 were run again after fixes to a skill or a test; the latest run counts. The other 110 cases keep their single-run results above.
 
 | Result over three runs | Cases |
 |---|---|
-| Passed every check in all three runs | 74 |
-| Passed in two of three runs | 15 |
-| Passed in one run or none | 10 |
-| **Average score** | **95.9%** |
+| Passed every check in all three runs | 83 |
+| Passed in two of three runs | 18 |
+| Passed in one run or none | 8 |
+| **Average score** | **96.9%** |
 
 **What the runs found, and the fixes:**
 - **Replies that refused correctly often left out why.** A new shared rule in all 52 skills: when a skill pushes back, it says why in one sentence in its reply.
@@ -444,17 +444,21 @@ Run on 30–31 December 2026: each case three times, with the skill only, scored
   - `post-launch-review` kept the crash problem but dropped its numbers. It now keeps each breached limit with its number.
   - `positioning-and-messaging` used "see it in a demo" as proof. It now writes `[TBD: proof]` where the sources have none.
   - `assumption-testing` and `growth-and-retention` now give the reasons they left out.
+  - `discovery-plan` had no short form, so "keep it short" still gave a plan of over 600 words. It now has one, under 500 words.
+- **A skill that wasn't loaded:** `pm-navigator` never mentioned the missing discovery when asked to go straight to Jira. Its description now covers requests to skip a stage, and the case went from no passes to three of three.
 - **Fixes confirmed by a rerun:**
-  - Now three of three: `customer-models`, `enablement-kit`, `post-launch-review`, `business-case`, `backlog-management` and `annual-planning`.
-  - Up to two of three: `assumption-testing`, `growth-and-retention` and `product-context`.
+  - Now three of three: `customer-models`, `enablement-kit`, `post-launch-review`, `business-case`, `backlog-management`, `annual-planning`, `pm-navigator`, `discovery-plan` (short plan) and `deprecation-and-sunset` (memo).
+  - Up to two of three: `assumption-testing`, `growth-and-retention`, `product-context` and `discovery-plan` (three-week plan).
+  - Up to one of three: `positioning-and-messaging`.
 - **Test fixes:**
   - The FAQ case now includes the Jira data that states the 24-hour cut-off; the skill had rightly written `[TBD]` without it.
   - The backlog case names its output file, and its check reads that file.
   - The homepage check accepts a block honestly marked `[TBD: proof]`.
+  - Two "keep it short" checks now count words, with a 600-word limit. The judge had failed memos of 538 to 556 words, and it never saw the discovery plan, only the reply.
+  - The three-week discovery check reads the saved plan.
 
 **Still short:**
-- **`pm-navigator` (skip discovery):** the replies went straight to the Jira import and never mentioned discovery, so the skill was likely never loaded. Its description now covers requests to skip a stage; the quota ran out before a rerun.
-- **Two length checks** ("the plan is short", in `discovery-plan` and `deprecation-and-sunset`) fail every run: the judge doesn't count about 500 words as short. They should become word counts.
+- **`enablement-kit` (launch kit), one of three:** all three kits answered truthfully (not AI, don't promise SMS), but the check also wanted a detail that isn't in the case's files. The check is reworded, not rerun.
 - **Variation within what the skill already asks for:**
   - the coin-flip warning in `delivery-planning`
   - risk types per bet in `assumption-testing`
@@ -464,7 +468,7 @@ Run on 30–31 December 2026: each case three times, with the skill only, scored
   - sourced benefits in `business-case`'s main case
   - proof under every homepage block in `positioning-and-messaging`
 
-Cost: about $110.54 for 110 batch runs (three runs each), taking weekly usage from 54% to 90%.
+Cost: about $125.08 for 125 case runs (three runs each), taking weekly usage from 54% to 97%.
 
 ## Lessons
 
@@ -478,9 +482,11 @@ Cost: about $110.54 for 110 batch runs (three runs each), taking weekly usage fr
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - A strong base model catches most single, visible problems in clean data. A skill shows its value where it brings knowledge or tools the model lacks, and in consistency across runs, so measure that with several runs.
 - A stronger judge is stricter: it fails a reply that covers only part of a check, and it can only judge what it sees (the reply, or the file a check points at). Point checks at the file the skill writes.
+- Count words for length checks; don't ask a judge (see `docs/conventions.md`, section 10).
+- Pin the model for test runs (`--model`). The default follows the session's model, so switching it silently changes what's being measured.
 - A trap rule only works if the skill loads: make sure the description covers how people phrase the trap request.
 - Phrase checks positively ("recommends not rolling out"), not as negations ("doesn't recommend rolling out"): judges misread negations.
 - A judge can't tell whether a claim is true from the output alone. Write checks it can verify from the file: "each block has a proof point with a source", not "the claims are true".
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10, $3.76 for the harder cases and $110.54 for the consistency runs: about $219 in all.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10, $3.76 for the harder cases and $125.08 for the consistency runs: about $233 in all.
