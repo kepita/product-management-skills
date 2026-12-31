@@ -57,6 +57,14 @@ Discovery is how a team reduces risk before spending real money. A good plan sta
 6. **Write the decision criteria before starting:** what evidence leads to build, pivot (to a different opportunity or solution) or stop, and who decides when. Include the result that would kill the favored idea.
 7. **Write the plan** with [assets/discovery-plan-template.md](assets/discovery-plan-template.md). Say how and when learnings will be shared (weekly notes, a readout at the end).
 
+   **When asked for a short plan or one page, keep the whole file under 500 words,** and count them before you deliver. Keep only:
+   - the outcome and the decision it feeds
+   - what you know and don't know, in one table of at most five rows, including the favored belief as an assumption to test
+   - the timebox, with one line per week
+   - the build, pivot and stop criteria
+
+   Leave out the opportunity tree, the recruiting detail and the cost breakdown, and offer them in your reply.
+
 ## Output
 
 `discovery-plan.md`, with the artifact header from the conventions. It pastes into Confluence.
