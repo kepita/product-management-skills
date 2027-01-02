@@ -47,7 +47,8 @@ Use the checklist for the document type, plus the general checklist.
 ## Stakeholder update
 - The headline states status, the key change and the ask.
 - It reports outcomes, not activity: a list of ticket keys or "worked on X" isn't progress. Ask what changed for users or the business.
-- Status is honest (no "watermelon": green outside, red inside); blockers are visible above the fold.
+- Status is honest (no "watermelon": green outside, red inside); blockers come right after the status, with impact, owner and date, not in a last line under "Other".
+- It asks for something, or says that nothing is needed.
 - Numbers have sources and dates; risks have owners and dates; asks name who, what and by when.
 
 ## Board or exec material

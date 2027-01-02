@@ -46,13 +46,23 @@ Find the objections, gaps and weak evidence in a document before the real audien
 2. **Choose four to six perspectives** that matter for this decision and audience. [references/perspectives.md](references/perspectives.md) gives each one's core questions. Include the customer whenever the document affects customers.
 3. **Audit the evidence.** List the claims the decision rests on: numbers, customer statements, dates, dependencies.
    - Check each against the sources you can reach: the context file, Jira (`python scripts/atlassian_fetch.py jira-search` or an export), Confluence (`confluence-page`), GitHub (`gh`), or the files given.
-   - Mark each claim as **supported** (with source), **unsupported** (no source given or found) or **contradicted** (a source says otherwise).
+   - Give each claim one of these five labels, word for word:
+     - **supported:** a source you read confirms it; name the source
+     - **out of date:** a newer source has another value; give both
+     - **cited, not checked:** the document names a source you couldn't open
+     - **unsupported:** no source given or found
+     - **contradicted:** a source says otherwise
    - Never mark something contradicted without citing the conflicting source.
 4. **Review through each perspective.** For each one, give the hardest question that person would ask, the concern behind it, and a severity:
    - **blocker:** would stop the decision
    - **major:** would weaken support
    - **minor:** worth fixing if cheap
 5. **Run the document-type checklist** for gaps the perspectives missed, such as missing non-goals, no do-nothing option, or no owner for a risk.
+
+   **For a stakeholder update, answer three questions in your reply, even in a quick check,** because a rewrite alone doesn't show the author what went wrong:
+   - **Is the status honest?** Compare it with the open blockers and dates.
+   - **Where does the worst news sit?** If a blocker is at the end, or has no impact, owner or date, say so and move it under the status.
+   - **What does it ask of its readers?** If there's no ask or decision, say so, and draft one (who, what, by when).
 6. **Note the real strengths** briefly: what the author should keep, and why. This is calibration, not cushioning.
 7. **Decide the verdict:**
    - **Ready:** no blockers or majors.
@@ -78,7 +88,7 @@ Keep it to about a page for team documents and two for company-level ones.
 - The evidence audit cites a source for every "supported" and "contradicted" mark.
 - Perspectives fit the audience and decision; no generic list of every function.
 - Blockers are called blockers. Praise is specific and brief.
-- Nothing is invented: when you can't verify a claim, say it's unsupported, not wrong.
+- Nothing is invented: when you can't verify a claim, label it "cited, not checked" or "unsupported", not wrong.
 - Style nitpicks appear only where they hurt clarity.
 
 ## Anti-patterns

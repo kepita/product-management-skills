@@ -52,6 +52,8 @@ Shape the organization around the work, not the other way round. Teams should ow
 - **Offer the legitimate option:** a same-day sequence that keeps it confidential (leads in the morning, affected people one to one, then the all-hands), with a prepared FAQ.
 
 1. **State the problem the design must solve,** with evidence: slow decisions, dependencies, missing roles, overloaded managers, a strategy shift, engagement scores. An org change without a stated problem is a reshuffle.
+
+   Connect what people say to how they're organized: when a team or site scores low in the survey, look at what its structure lacks (no product manager, leaders in another city, a new team) and say so in one line, as a likely cause to check with them. Two separate rows in a table hide it.
 2. **Measure the current shape:** run `python scripts/org_metrics.py org.csv [--exclude-team Leadership] [--max-span 8] [--max-team 10]`. It reports:
    - teams, ratios, locations and complete trios
    - spans per manager

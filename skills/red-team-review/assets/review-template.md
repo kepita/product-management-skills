@@ -12,7 +12,7 @@
 ## Evidence audit
 | Claim (quoted) | Status | Source or note |
 |---|---|---|
-| "[…]" | Supported / Unsupported / Contradicted | [source] |
+| "[…]" | Supported / Out of date / Cited, not checked / Unsupported / Contradicted | [source] |
 
 ## Findings by perspective
 ### [Perspective]

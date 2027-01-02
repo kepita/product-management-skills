@@ -69,7 +69,7 @@ The go/no-go meeting decides on facts. This skill gathers them into one view: wh
    - customer communication, including policies such as advance notes for some customers
 
    Each item gets a status (ready, not ready, or not applicable) with its evidence.
-3. **Triage open bugs** with [references/bug-triage.md](references/bug-triage.md): severity × likelihood, and whether each one blocks, ships as a known issue with a workaround, or is unrelated to this release. Constraints such as legal accessibility requirements make some bugs blockers whatever their count.
+3. **Triage open bugs** with [references/bug-triage.md](references/bug-triage.md): severity × likelihood, and whether each one blocks, ships as a known issue with a workaround, or is unrelated to this release. Use one of those three outcomes for every bug, in the reply too: "doesn't block" leaves open what happens next. Each known issue goes into the release notes and the support briefing with its workaround. Constraints such as legal accessibility requirements make some bugs blockers whatever their count.
 4. **Check reversibility:** what can be turned off with a flag, what needs a redeploy, and what can't be undone (forward-only migrations, emails already sent). Irreversible steps need their own go decision and a backup.
 5. **Recommend:**
    - **Go:** everything is ready.
