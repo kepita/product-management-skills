@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The document shows the method(s) and inputs, and notes where methods disagree or rankings are fragile.
+The document names the scoring method or methods, and shows the inputs behind the scores (for example reach, impact, confidence and effort) for the ranked items.

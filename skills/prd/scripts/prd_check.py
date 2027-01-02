@@ -6,6 +6,7 @@ Reports, deterministically:
   - success metrics without a baseline or a target (in the metrics table)
   - requirements without an ID or a priority, and duplicate requirement IDs
   - open questions without an owner
+  - a one-pager of more than 500 words before any appendix (front matter and table rules don't count)
   - [TBD] markers, and the artifact header (status, owner, updated)
 
 Formats and their required sections:
@@ -56,6 +57,16 @@ FORMATS = {
     "pitch": ["problem", "appetite", "solution", "rabbit holes", "no-gos"],
     "prfaq": ["press release", "faq"],
 }
+
+
+ONE_PAGER_WORDS = 500
+
+
+def word_count(text: str) -> int:
+    """Words before any appendix heading, without the front matter; a word holds a letter or a digit."""
+    body = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    body = re.split(r"^#{1,4}\s+.*appendix.*$", body, maxsplit=1, flags=re.M | re.I)[0]
+    return sum(1 for w in body.split() if re.search(r"[^\W_]", w))
 
 
 def headings(text: str) -> list[tuple[str, int]]:
@@ -138,6 +149,9 @@ def check(text: str, fmt: str = "prd") -> dict:
         for row in rows:
             if o is None or o >= len(row) or not row[o] or "tbd" in row[o].lower():
                 issues.append(f"open question '{row[0][:50]}': no owner")
+    report["words"] = word_count(text)
+    if fmt == "one-pager" and report["words"] > ONE_PAGER_WORDS:
+        issues.append(f"length: {report['words']} words; a one-pager has at most {ONE_PAGER_WORDS} (cut, or move detail to an appendix)")
     report["issues"] = issues
     report["tbd"] = len(re.findall(r"\[TBD[^\]]*\]", text))
     header = re.match(r"^---\n(.*?)\n---", text, re.S)
@@ -151,6 +165,7 @@ def to_markdown(rep: dict, name: str) -> str:
     lines = [f"# PRD check: {name} (format: {rep['format']})", ""]
     lines.append("- Missing sections: " + (", ".join(rep["missing_sections"]) or "none"))
     lines.append(f"- [TBD] markers: {rep['tbd']}")
+    lines.append(f"- Words (before any appendix): {rep['words']}")
     if not rep["artifact_header"]:
         lines.append("- No artifact header (--- status, owner, updated ---)")
     elif rep["header_missing_fields"]:
@@ -158,7 +173,7 @@ def to_markdown(rep: dict, name: str) -> str:
     if rep["issues"]:
         lines += ["", "## Issues", ""] + [f"- {i}" for i in rep["issues"]]
     else:
-        lines.append("- No issues in metrics, requirements or open questions")
+        lines.append("- No issues in metrics, requirements, open questions or length")
     return "\n".join(lines) + "\n"
 
 

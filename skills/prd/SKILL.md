@@ -29,7 +29,7 @@ Write the shortest document that lets a team build the right thing and know when
 - Read `product-context.md`, plus what the spec builds on (research synthesis, discovery plan, business case, strategy, related Jira epics). Use a Confluence or Jira connector, `python scripts/atlassian_fetch.py` (`confluence-page`, `jira-search`), or files.
 - **Read the current behavior from the code** when the feature changes something that exists: `gh` for the repository (`gh api repos/OWNER/REPO/contents/PATH`, or `gh repo clone` and read), or the files given. Cite file paths. Assumptions about current behavior are a classic source of wrong specs.
 - Choose the format, and ask at most three questions:
-  - **One-pager:** early alignment.
+  - **One-pager:** early alignment. Under 500 words, so people read it before the meeting.
   - **Full PRD:** a build that several people depend on.
   - **Shape Up pitch:** fixed appetite, variable scope.
   - **PR/FAQ:** a new product or big bet, working backwards from the customer.
@@ -66,7 +66,7 @@ Write the shortest document that lets a team build the right thing and know when
 9. **Open questions:** a table of question, owner and due date.
 
    Never state approvals, estimates or sign-offs that the inputs don't show ("legal approved", "2 sprints"). Record them as open questions or `[TBD]`.
-10. **Check it:** run `python scripts/prd_check.py prd.md --format <prd|one-pager|pitch|prfaq>`. Fix the missing sections and the issues it reports: metrics without baselines or targets, requirements without IDs or priorities, questions without owners.
+10. **Check it:** run `python scripts/prd_check.py prd.md --format <prd|one-pager|pitch|prfaq>`. Fix the missing sections and the issues it reports: metrics without baselines or targets, requirements without IDs or priorities, questions without owners, and a one-pager that's too long.
 11. **Critique mode** (reviewing an existing spec): run the check and [references/critique-checklist.md](references/critique-checklist.md). Quote the weak lines and propose concrete fixes, most important first.
 
 ## Output
@@ -108,6 +108,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Answer first.** Open with a short summary of the conclusion or the content, then the detail.
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
+- **One page means one page.** When asked for one page or a one-pager, keep the main text under 500 words, tables included, and move the rest to an appendix. Count the words before you deliver, and cut until it fits.
 - **End with action.** Close with decisions needed, owners and next steps.
 - **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.

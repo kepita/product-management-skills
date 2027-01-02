@@ -103,6 +103,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Answer first.** Open with a short summary of the conclusion or the content, then the detail.
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
+- **One page means one page.** When asked for one page or a one-pager, keep the main text under 500 words, tables included, and move the rest to an appendix. Count the words before you deliver, and cut until it fits.
 - **End with action.** Close with decisions needed, owners and next steps.
 - **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.

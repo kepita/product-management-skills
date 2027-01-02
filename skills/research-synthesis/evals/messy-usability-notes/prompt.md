@@ -7,6 +7,7 @@ allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 
 can you turn my usability test notes into proper findings for the team? pasted below. we need to decide what to fix
 before the 16 dec release.
+today is wed 9 dec 2026.
 
 usability test notes - portal reschedule flow (moderated, remote, 5 dec)
 

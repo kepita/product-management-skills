@@ -17,6 +17,14 @@ updated: YYYY-MM-DD
 | Rank | Item | Score (method) | Rank range | In / out | Reason |
 |---|---|---|---|---|---|
 
+**Method:** [which, and why it fits this decision; where methods disagree; which ranks are fragile]
+
+## Inputs behind the scores
+[Source, date, and who estimated. Copy the inputs table from `prioritize.py`.]
+
+| Key | Reach | Impact | Confidence | Effort |
+|---|---|---|---|---|
+
 ## Not ranked (missing inputs)
 - [Item: what's missing, who provides it]
 

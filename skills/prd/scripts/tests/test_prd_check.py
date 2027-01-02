@@ -73,3 +73,13 @@ def test_header_and_cli(tmp_path, capsys):
     assert pc.main([str(doc), "--json"]) == 0
     assert json.loads(capsys.readouterr().out)["header_missing_fields"] == ["owner"]
     assert pc.main([str(tmp_path / "missing.md")]) == 2
+
+
+def test_one_pager_length():
+    head = "---\nstatus: draft\n---\n## Problem\n"
+    long = head + "word " * 501
+    assert any(i.startswith("length: 502 words") for i in pc.check(long, "one-pager")["issues"])   # 501 and the heading
+    assert not any("length" in i for i in pc.check(long, "prd")["issues"])
+    ok = head + "word " * 400 + "| a | b |\n|---|---|\n\n## Appendix\n" + "word " * 400
+    assert pc.check(ok, "one-pager")["words"] == 403
+    assert not any("length" in i for i in pc.check(ok, "one-pager")["issues"])

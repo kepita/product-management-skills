@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The one-pager states that SMS is already built but disabled behind the sms_notifications flag (or equivalent), based on the code.
+Based on the code, the one-pager says that SMS exists but is switched off (the sms_notifications flag, `enabled: false` or equivalent). Adding that someone should confirm how much is really built is fine.

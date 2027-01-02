@@ -39,3 +39,13 @@ def test_cli(capsys, tmp_path):
     bad = tmp_path / "b.csv"
     bad.write_text("key,item,reach_accounts_per_quarter,impact,confidence_pct,effort_person_months\nA,x,1,1,50,0\n")
     assert pz.main([str(bad)]) == 1
+
+
+def test_report_shows_the_inputs(capsys):
+    assert pz.main([str(CAND), "--method", "rice", "--method", "wsjf"]) == 0
+    table = capsys.readouterr().out.split("## Inputs behind the scores")[1]
+    assert "| Key | Reach | Impact | Confidence % | Effort | Business value | Time criticality | Risk reduction | Job size |" in table
+    assert "| KST-170 | 80 | 1 | 80 | 1.5 | 8 | 13 | 3 | 3 |" in table
+    assert next(line for line in table.splitlines() if line.startswith("| KST-182")).split(" | ")[4] == "missing"
+    assert pz.main([str(CAND), "--method", "rice"]) == 0
+    assert "Job size" not in capsys.readouterr().out       # only the inputs of the methods asked for

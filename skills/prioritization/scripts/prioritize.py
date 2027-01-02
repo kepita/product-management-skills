@@ -18,7 +18,8 @@ Items missing an input are listed separately, not ranked with a guessed value.
 --sensitivity varies each item's own uncertain inputs (confidence and effort for RICE and ICE;
 job size for WSJF) by ± that share and reports the best and worst rank it could reach, so a
 ranking that flips on small changes is visible. With two methods, a comparison shows where
-they disagree. Standard library only.
+they disagree. The report ends with the inputs behind the scores, so a reader can challenge them.
+Standard library only.
 """
 from __future__ import annotations
 
@@ -32,6 +33,10 @@ from pathlib import Path
 COLS = dict(key="key", item="item", reach="reach_accounts_per_quarter", impact="impact", confidence="confidence_pct",
             effort="effort_person_months", bv="business_value", tc="time_criticality", rr="risk_reduction", size="job_size")
 NEEDS = {"rice": ["reach", "impact", "confidence", "effort"], "ice": ["impact", "confidence", "effort"], "wsjf": ["bv", "tc", "rr", "size"]}
+
+
+LABELS = dict(reach="Reach", impact="Impact", confidence="Confidence %", effort="Effort", bv="Business value",
+              tc="Time criticality", rr="Risk reduction", size="Job size")
 
 
 def num(v):
@@ -117,6 +122,12 @@ def to_md(results, items) -> str:
             if d >= 3:
                 lines.append(f"| {k} | {pa[k]} | {pb[k]} |")
         lines.append("")
+    used = [c for c in LABELS if any(c in NEEDS[r["method"]] for r in results)]
+    lines += ["## Inputs behind the scores", "", "| Key | " + " | ".join(LABELS[c] for c in used) + " |",
+              "|---|" + "---|" * len(used)]
+    for i in items:
+        lines.append(f"| {i['key']} | " + " | ".join("missing" if i[c] is None else f"{i[c]:g}" for c in used) + " |")
+    lines.append("")
     deps = [f"{i['key']}: depends on {i['depends_on']}" for i in items if i["depends_on"]]
     if deps:
         lines += ["## Dependencies (check before committing)", ""] + [f"- {d}" for d in deps]

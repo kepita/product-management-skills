@@ -62,7 +62,7 @@ Prioritizing is choosing what not to do, and being able to explain it. This skil
    - **Kano or opportunity scoring** when ranking customer needs in discovery.
 
    When unsure, run two methods and read their disagreements.
-3. **Score:** run `python scripts/prioritize.py candidates.csv --method rice --method wsjf`. It ranks each method, gives each item's rank range under ± uncertainty, lists items it can't score because inputs are missing, compares methods, and lists dependencies. Never fill in a missing estimate with a guess to make it rank. List unscored items in a separate "Not ranked yet" section, outside the numbered ranking, with what's missing and who provides it.
+3. **Score:** run `python scripts/prioritize.py candidates.csv --method rice --method wsjf`. It ranks each method, gives each item's rank range under ± uncertainty, lists items it can't score because inputs are missing, compares methods, shows the inputs it used, and lists dependencies. Never fill in a missing estimate with a guess to make it rank. List unscored items in a separate "Not ranked yet" section, outside the numbered ranking, with what's missing and who provides it.
 4. **Apply judgment** with [references/judgment.md](references/judgment.md):
    - Commitments and contracts first.
    - Dependencies: a high score that waits on something unfunded or unsigned can't start.
@@ -70,7 +70,7 @@ Prioritizing is choosing what not to do, and being able to explain it. This skil
    - Items whose rank range is wide need a better estimate before you commit.
    - Duplicates are merged.
 5. **Decide the cut:** what's in, within capacity, and in what order; what's out, and why.
-6. **Write it up** with [assets/tradeoff-memo-template.md](assets/tradeoff-memo-template.md): the recommendation, the method and its inputs, what's in and out with reasons, risks, and what would change the ranking.
+6. **Write it up** with [assets/tradeoff-memo-template.md](assets/tradeoff-memo-template.md): the recommendation, the method, what's in and out with reasons, risks, and what would change the ranking. Copy the script's inputs table into the memo, so readers can challenge a score instead of having to trust it.
 7. **Say "not now" respectfully** with [assets/not-now-template.md](assets/not-now-template.md):
    - what we heard
    - what we decided and why
@@ -114,6 +114,7 @@ These rules come from `docs/conventions.md` and are the same in every skill in t
 - **Answer first.** Open with a short summary of the conclusion or the content, then the detail.
 - **Evidence, assumptions, recommendations.** Label each, and give the source of every piece of evidence (Jira key, Confluence page, pull request, transcript ID, URL with date). Never invent data, quotes, names, competitor facts or dates; write `[TBD: what is missing]` instead and list it under open questions.
 - **Fit the audience.** Match length, vocabulary and level of detail to the reader and the altitude (team, product line or company).
+- **One page means one page.** When asked for one page or a one-pager, keep the main text under 500 words, tables included, and move the rest to an appendix. Count the words before you deliver, and cut until it fits.
 - **End with action.** Close with decisions needed, owners and next steps.
 - **Say why when you push back.** When you decline a request, or do it differently than asked, say why in one plain sentence in your reply, not only in a file, and say what you did instead.
 - **Read before you write.** Only read from Jira, Confluence and GitHub unless the user has seen the content and asked you to write.
