@@ -1,6 +1,8 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: board-roadmap.md
 weight: 1
 ---
 

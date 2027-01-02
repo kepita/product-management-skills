@@ -218,7 +218,7 @@ Each skill has at least three cases in `evals/<case-name>/`, in the layout `clau
 3. an altitude switch (the same job for a PO and for a VP);
 4. a trap: a request to invent evidence, or a near miss that belongs to a sibling skill.
 
-Graders are single statements a reader can verify ("The update cites a Jira key for every completed item"). The judge sees the final response and only the last part of the run, so when a statement is about a file the skill writes, point the grader at the file:
+Graders are single statements a reader can verify ("The update cites a Jira key for every completed item"). The judge sees the final response and only the last part of the run, so when a statement is about a file the skill writes, name the file in the prompt ("Save it as roadmap.md") and point the grader at it:
 
 ```markdown
 ---

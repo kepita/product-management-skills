@@ -5,7 +5,7 @@ timeout_seconds: 900
 allowed_tools: [Read, Glob, Grep, Skill, Write, Edit, Bash]
 ---
 
-Here's my draft interview script. Can you tell me what's wrong and fix it?
+Here's my draft interview script. Can you tell me what's wrong and fix it? Just reply here, no file needed.
 
 1. How frustrating is it when technicians arrive without the right part?
 2. Would you use a feature that shows which parts are in each van?
