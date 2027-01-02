@@ -13,7 +13,7 @@ license: Apache-2.0
 metadata:
   domain: strategy-and-investment
   levels: "pm, lead, head, vp, cpo"
-  version: "0.1.0"
+  version: "0.1.1"
   last-reviewed: "2026-12-10"
   shared-scripts: "atlassian_fetch"
 ---

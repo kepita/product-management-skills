@@ -15,7 +15,7 @@ license: Apache-2.0
 metadata:
   domain: people-and-careers
   levels: "head, vp, cpo"
-  version: "0.1.0"
+  version: "0.1.1"
   last-reviewed: "2026-12-26"
   shared-scripts: "atlassian_fetch"
 ---

@@ -4,6 +4,31 @@ All notable changes to this library are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [0.1.1] - 2027-01-02
+
+Every one of the 219 test cases has now run three times with its skill, and the weak ones led to these fixes. See the [release notes](docs/release-notes/v0.1.1.md).
+
+### Changed
+- **A new shared rule in all 52 skills:** "one page" means under 500 words, with the rest in an appendix.
+- `prioritization` shows the inputs behind each score, in the script's report and in the memo.
+- `prd`: `prd_check.py` reports the word count, and flags a one-pager over 500 words.
+- `red-team-review` tells the author of an update whether the status is honest, where the worst news sits and what the update asks for. Its evidence audit has two more labels: "out of date" and "cited, not checked".
+- `release-readiness` gives every open bug one of three outcomes: it blocks, ships as a known issue, or is unrelated to the release.
+- `product-org-design` connects low survey scores to gaps in the team's structure.
+- `roadmap`: a board version says what isn't planned, and why.
+- `user-stories` proposes acceptance criteria for each issue that has none when it checks the definition of ready.
+- `market-analysis` names a likely source and an owner for each open research question.
+- `assumption-testing` lists bets in a table with their risk types.
+- `backlog-management` names who prepares each refinement item.
+- `annual-planning` gives the reason for each change in the plan's story.
+- `deprecation-and-sunset` makes every customer message complete on its own.
+- `positioning-and-messaging` needs proof that supports each block's own claim.
+- `growth-and-retention` keeps its one-page view under 500 words.
+
+### Tests
+- 36 prompts now state a date that fits their files. One case had started failing because the quarter it asked about ended.
+- Checks that were stricter than the skill's own rules, or that read the reply instead of the saved file, are corrected. Each one is listed in [eval-results.md](docs/eval-results.md#consistency-runs-for-011).
+
 ## [0.1.0] - 2026-12-31
 
 The first release: 52 skills in nine packs, from Product Owner to CPO. Each skill is tested against plain Claude, with three-run consistency checks on 109 cases. See the [release notes](docs/release-notes/v0.1.0.md).
@@ -147,5 +172,6 @@ The first release: 52 skills in nine packs, from Product Owner to CPO. Each skil
 - A fictional reference company for tests (`fixtures/reference-company/`), with Jira, Confluence and GitHub data.
 - Apache License 2.0.
 
-[Unreleased]: https://github.com/kepita/product-management-skills/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/kepita/product-management-skills/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/kepita/product-management-skills/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/kepita/product-management-skills/releases/tag/v0.1.0

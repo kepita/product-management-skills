@@ -470,6 +470,58 @@ Run on 30–31 December 2026: each case three times, with the skill only, scored
 
 Cost: about $125.08 for 125 case runs (three runs each), taking weekly usage from 54% to 97%.
 
+## Consistency runs for 0.1.1
+
+Run on 1–2 January 2027, with the same setup as for 0.1.0: each case three times, with the skill only, scored by Sonnet. This covers the 110 cases that hadn't run three times yet, and reruns after fixes.
+
+**Coverage:** all 219 cases from all 52 skills.
+
+| Result over three runs | First time each case ran | Latest run of each case |
+|---|---|---|
+| Passed every check in all three runs | 144 | 173 |
+| Passed in two of three runs | 35 | 43 |
+| Passed in one run or none | 40 | 3 |
+| **Average score** | **94.4%** | **98.2%** |
+
+**How to read the two columns:** the first shows each case before anything was changed because of it. The second includes reruns after we changed a skill, a test or both, so part of the gain comes from fairer tests. For a new kind of request, expect something closer to the first column.
+
+**Gaps in the skills, now fixed:**
+- **"One page" wasn't one page:** the one-pagers we could measure had about 700 words. A shared rule in all 52 skills now sets the limit at 500, and `prd_check.py` counts.
+- **`prioritization`** gave scores without the reach, impact and effort behind them.
+- **`red-team-review`** rewrote a weak update without telling its author that the blocker was buried and that the update asked readers for nothing.
+- **`product-org-design`** reported Lisbon's low survey score and its missing product manager separately, without connecting them.
+- **`release-readiness`** said that two bugs "don't block", not what happens to them.
+- **`roadmap`** listed unplanned items for the board without reasons.
+- **`market-analysis`** listed open research questions without a source or an owner.
+- **Smaller ones:** `assumption-testing`, `backlog-management`, `annual-planning`, `deprecation-and-sunset`, `positioning-and-messaging` and `user-stories` (see the [changelog](../CHANGELOG.md)).
+
+**Changes to the tests:**
+- **Dates:** 36 prompts now state one. `product-context`'s refresh case failed because it asked for the Q4 goals and the real date had moved into January.
+- **Checks that read the reply while the skill saved a file:** `roadmap` (board), `user-stories` (two cases), `user-research`, `market-analysis` (UK entry) and `growth-and-retention`. The prompts now name the file, and the checks read it.
+- **File location:** `pm-navigator`'s review case now says where to save.
+- **Checks stricter than the skill's own rules:**
+  - `pricing-and-packaging`: accepts survey demand by segment (18% of Pro and Enterprise), not only the 17% of everyone.
+  - `positioning-and-messaging` (personas): accepts a gap marked `[TBD]`, which the skill asks for.
+  - `goals-and-metrics`: needs formulas for the metrics in the tree, not for outcomes mentioned as context.
+  - `prd` (one-pager): accepts a caveat about how much of the SMS feature is really built.
+  - `red-team-review` (one-pager): accepts the new evidence labels.
+  - `roadmap` (board): a date to revisit a decision isn't a delivery date.
+  - `delivery-planning`: accepts a simulated probability.
+- **Judge errors on plain facts:** two checks now look for the text itself, in `annual-planning` (the beta moves to April) and `portfolio-allocation` (75 people asked for, 58 approved).
+- **A run cut off by the cost cap:** `business-case`'s main case was scored zero for it in 0.1.0. Rerun without changes, it passes three of three.
+
+**Reruns:** 28 cases ran again, and 25 of them improved. The other three were reruns to check that the one-page rule did no harm: two stayed the same, and `launch-plan`'s sales page went from three of three to two of three, because one page left out the competitor comparison on purpose.
+
+**Still short:**
+- **Three cases pass one run of three,** failing a different check each time: two in `market-analysis` (sizing and FieldPilot win/loss) and the homepage rework in `positioning-and-messaging`. The outputs we read were sound, so nothing was changed.
+- **43 cases pass two of three.** Most miss one point that the skill already asks for.
+
+**Limits:**
+- Cases that ran before a fix weren't all run again. The one-page rule reached all 52 skills partway through, and only four other cases that depend on it were rerun.
+- 126 prompts still have no date. Most don't depend on one, but some could start failing as time passes.
+
+Cost: about $153.69 for 142 case runs (three runs each), taking weekly usage from about 2% to 50%.
+
 ## Lessons
 
 - The judge sees the final reply and only the last part of the run. Point graders about written files at the file (`focus: {source: file, path: …}`); see `docs/conventions.md`, section 10.
@@ -482,6 +534,7 @@ Cost: about $125.08 for 125 case runs (three runs each), taking weekly usage fro
 - Skills that compute from data are good fixture testers: check their "this looks wrong" findings before treating them as failures.
 - A strong base model catches most single, visible problems in clean data. A skill shows its value where it brings knowledge or tools the model lacks, and in consistency across runs, so measure that with several runs.
 - A stronger judge is stricter: it fails a reply that covers only part of a check, and it can only judge what it sees (the reply, or the file a check points at). Point checks at the file the skill writes.
+- Report the first run of each case as well as the result after fixes. Once you rerun only what failed, the total can only go up.
 - Count words for length checks; don't ask a judge (see `docs/conventions.md`, section 10).
 - Pin the model for test runs (`--model`). The default follows the session's model, so switching it silently changes what's being measured.
 - A trap rule only works if the skill loads: make sure the description covers how people phrase the trap request.
@@ -489,4 +542,4 @@ Cost: about $125.08 for 125 case runs (three runs each), taking weekly usage fro
 - A judge can't tell whether a claim is true from the output alone. Write checks it can verify from the file: "each block has a proof point with a source", not "the claims are true".
 - Running locally needs the sandbox tools `bubblewrap` and `socat`.
 
-Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10, $3.76 for the harder cases and $125.08 for the consistency runs: about $233 in all.
+Total spend so far: about $7.25 for Phase 1, $7.84 for Phase 2, $11.53 for Phase 3, $7.05 for Phase 4, $10.40 for Phase 5, $4.28 for portfolio-allocation, $11.21 for the rest of the leadership pack, $1.07 for pm-navigator, $13.46 for Phase 6, $6.29 for Phase 7, $9.87 for Phase 8, $5.59 for Phase 9 and $8.09 for Phase 10, $3.76 for the harder cases, $125.08 for the 0.1.0 consistency runs and $153.69 for the 0.1.1 ones: about $387 in all.

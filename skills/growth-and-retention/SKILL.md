@@ -15,8 +15,8 @@ license: Apache-2.0
 metadata:
   domain: measure-learn-grow
   levels: "pm, lead, head, vp"
-  version: "0.1.0"
-  last-reviewed: "2026-12-23"
+  version: "0.1.1"
+  last-reviewed: "2027-01-02"
   shared-scripts: "atlassian_fetch, metrics_tools"
 ---
 

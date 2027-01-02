@@ -2,7 +2,7 @@
 
 Agent Skills that make Claude a senior-grade partner for product people, from Product Owner to CPO. They cover the whole lifecycle: business case and discovery, definition and delivery, launch and release notes. They then go beyond, into growth, operations, retirement and product leadership.
 
-**Status: version 0.1.0, the first release: all 52 skills, in nine packs** (see [Install](#install) and the [release notes](docs/release-notes/v0.1.0.md)). Each skill is model-tested against Claude without it ([results](docs/eval-results.md)); feedback from real use is welcome.
+**Status: version 0.1.1: all 52 skills, in nine packs** (see [Install](#install) and the release notes for [0.1.1](docs/release-notes/v0.1.1.md) and [0.1.0](docs/release-notes/v0.1.0.md)). Each skill is model-tested against Claude without it, and every test case has run three times with the skill ([results](docs/eval-results.md)); feedback from real use is welcome.
 
 **New here? Start with [Getting started](docs/getting-started.md):** install by role, set up your product context, and a starter card with five prompts for your role. To try the skills as a team first, run the [60-minute workshop](docs/workshop/README.md) on a fictional company. You don't need to learn the skills: ask for the work in your own words, or ask `pm-navigator` "where does this stand, and what should I do next?"
 

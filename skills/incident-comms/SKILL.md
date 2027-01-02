@@ -15,7 +15,7 @@ license: Apache-2.0
 metadata:
   domain: run-evolve-retire
   levels: "pm, lead, head, vp"
-  version: "0.1.0"
+  version: "0.1.1"
   last-reviewed: "2026-12-26"
   shared-scripts: "atlassian_fetch"
 ---

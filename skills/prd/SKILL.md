@@ -15,8 +15,8 @@ license: Apache-2.0
 metadata:
   domain: definition
   levels: "po, pm, lead"
-  version: "0.1.0"
-  last-reviewed: "2026-12-23"
+  version: "0.1.1"
+  last-reviewed: "2027-01-02"
   shared-scripts: "atlassian_fetch"
 ---
 
