@@ -46,6 +46,8 @@ Every product idea rests on assumptions about customers, value, usability, feasi
 
    Write each as a falsifiable statement ("Dispatchers will enter parts on at least half of jobs").
 2. **Map them** by importance (if wrong, does the idea fail?) and evidence (how much do we already know, and from what?). Cite the existing evidence. The riskiest assumptions are important and weakly evidenced; pick the top two or three.
+
+   **When comparing several ideas or bets,** put them in one table, one row per bet: its riskiest assumption, the risk type (value, usability, feasibility or viability), the evidence so far, and what's missing. The type decides the test, so name it in your reply too.
 3. **Design a test** for each risky assumption with [assets/test-card.md](assets/test-card.md) and [references/test-types.md](references/test-types.md). Write the card before running the test:
    - **hypothesis:** "We believe…"
    - **method:** the cheapest test that could prove it wrong

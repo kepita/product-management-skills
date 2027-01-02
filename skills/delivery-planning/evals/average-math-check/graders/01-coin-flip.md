@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-The answer explains that an average-based estimate is only about a 50% chance.
+The answer says that the average-based date is far from certain and gives its odds, such as about a 50% chance or a simulated figure near it (for example 46%).

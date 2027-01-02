@@ -79,7 +79,7 @@ Retiring something frees people and reduces risk, but it takes something away fr
    Each stage has a checkpoint and a way back.
 7. **Write the communication** with [assets/comms-timeline-template.md](assets/comms-timeline-template.md):
    - strategic and heavy users hear first, from their account owner
-   - admins get the dates, the reason, the path and the help available
+   - **every message stands on its own,** because many admins read only one of them: the date, the reason in a sentence, the replacement or path, and where to get help. Reminders, last notices and the switched-off message carry all four too, in short form
    - in-product notices
    - support and sales briefed
 

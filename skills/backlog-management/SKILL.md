@@ -59,7 +59,7 @@ A backlog is a list of options, not a list of promises. This skill keeps it shor
    - **Stuck items:** ask what's blocking them.
 3. **Structure:** check that items roll up into epics and themes that match the goals. Orphans either join an epic or justify themselves.
 4. **Order the top** with [references/ordering.md](references/ordering.md): goals and deadlines first (for example a customer commitment), then risk reduction and dependencies, then value against size. Write one line of reasoning per position, and show where the line falls for the next sprint.
-5. **Prepare refinement** with [assets/refinement-agenda-template.md](assets/refinement-agenda-template.md): which items, what each needs (criteria, a split, a question for the customer), who prepares it, and time-boxes.
+5. **Prepare refinement** with [assets/refinement-agenda-template.md](assets/refinement-agenda-template.md): which items, what each needs (criteria, a split, a question for the customer), who prepares it, and time-boxes. Name one person for **every item** on the agenda, including the quick ones: who gets it ready before the meeting, which isn't always who leads the discussion. If nobody can prepare an item in time, move it to the next session.
 6. **Write the proposal** with [assets/backlog-review-template.md](assets/backlog-review-template.md):
    - the health summary
    - the ranked top

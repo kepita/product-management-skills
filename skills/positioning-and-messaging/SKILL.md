@@ -65,7 +65,7 @@ Positioning is the context that makes your value obvious to the right customers:
    **Proof is the strongest sourced evidence you have,** stated with its context: for example "in the beta at three customers, dispatcher minutes per reschedule went from 11.0 to 7.5 (November)". Don't hold real results back. Leave out only claims the evidence doesn't support, such as "caused fewer no-shows". Where there's no proof yet, write `[TBD: proof to collect]` and say how to get it.
    - words to use and words to avoid
 7. **Rewrite the surface the user needs,** for example the homepage hero or a pitch slide.
-   - **Put a proof point with every block:** a number with its source, or a customer result (for example "live in weeks, not months" only with the implementation data behind it). A feature fact or "see it in a demo" isn't proof. Where the sources have none, write `[TBD: proof]` under the block and say how to get it.
+   - **Put a proof point with every block:** a number with its source, or a customer result (for example "live in weeks, not months" only with the implementation data behind it). A feature fact or "see it in a demo" isn't proof. The proof must support that block's own claim: a customer count shows adoption, not that replanning is faster. Where the sources have none, write `[TBD: proof]` under the block and say how to get it. Before you deliver, go through every block, including the hero and any "built for" block, and check that each has one or the other.
    - **Run the claims check** in [references/claims-check.md](references/claims-check.md) on every line.
 8. **Naming options,** if asked: three to five options with their rationale, and checks for meaning in key languages, conflicts and domains (to verify).
 

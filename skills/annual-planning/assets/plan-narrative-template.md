@@ -9,7 +9,7 @@ updated: YYYY-MM-DD
 # [Year] product plan
 
 ## The story
-[Three to five sentences: what we're focusing on, why, and what we're not doing.]
+[Three to five sentences people could repeat: what we learned or what's at stake, what we're therefore focusing on, and what we're giving up for it.]
 
 ## Goals and the work behind them
 | Goal (target) | Funded initiatives | People |

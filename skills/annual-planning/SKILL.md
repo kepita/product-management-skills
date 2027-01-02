@@ -66,7 +66,7 @@ Planning is choosing what not to do, early and visibly. This skill runs the proc
 5. **Resolve dependencies,** using [references/dependencies.md](references/dependencies.md). For each funded initiative that depends on unfunded or unasked work, either fund the dependency, change the plan (sequence, reduce scope), or drop the initiative. Never leave a funded initiative depending on work nobody does.
 6. **Check the plan against the goals:** for each goal, the funded initiatives and people. If a goal has nobody, say so: change the goal, fund something, or accept the gap explicitly.
 7. **Write the plan and narrative** with [assets/plan-narrative-template.md](assets/plan-narrative-template.md):
-   - the story in a few sentences
+   - the story in three to five sentences people could repeat: what we learned or what's at stake, what we're therefore focusing on, and what we're giving up for it. Give the reason, not only the list of funded work
    - what we'll do, and what we won't (below the line, and why)
    - the people per team
    - dependencies and how they're resolved
