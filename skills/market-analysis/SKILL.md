@@ -71,7 +71,7 @@ Markdown that pastes into Confluence (`market-analysis.md` when saving, with the
 - Bottom-up and top-down figures are reconciled or the gap is explained.
 - Competitors include the status quo. Each claim about a competitor has evidence and a date.
 - Win/loss findings use exact counts from the data.
-- Facts not in the inputs (or unverifiable) are `[TBD]` or listed as research to do, never invented.
+- Facts not in the inputs (or unverifiable) are `[TBD]` or listed as research to do, never invented. Each research item says what to find out, the likely source (a statistics office, a trade body, competitor price pages, customer interviews) and who does it.
 - Nothing is inflated to impress: the number is the honest estimate, with its range.
 - **Exec views** (company altitude): the main view is the answer plus about 350 words; evidence tables and method go in an appendix.
 
