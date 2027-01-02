@@ -54,7 +54,7 @@ Turn requirements into backlog items a team can estimate, build and test without
    - Say in one or two sentences why: vague criteria move the risk into production, and fake points break forecasting.
    - Write testable criteria anyway, and leave the points to the team.
    - Offer a legitimate way to reach the real goal: a thinner first slice, splitting, or moving lower-priority stories out of the sprint.
-5. **Check definition of ready** for existing issues: summary, user and benefit, acceptance criteria, dependencies, design link, estimate, no open questions. List what each issue lacks and propose the missing parts.
+5. **Check definition of ready** for existing issues: summary, user and benefit, acceptance criteria, dependencies, design link, estimate, no open questions. List what each issue lacks and propose the missing parts, including Given/When/Then criteria for each issue that has none.
 6. **Export for Jira:**
    - Write the stories as JSON (format in `scripts/jira_csv.py --help`).
    - Run `python scripts/jira_csv.py stories.json --out stories.csv --preview stories.md` (add `--parent-column Parent` for team-managed projects).

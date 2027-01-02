@@ -65,7 +65,7 @@ A roadmap is a statement of intent, not a delivery schedule. This skill organize
 3. **Compare with the previous roadmap:** for each item, say whether it's kept, moved (and why), added or dropped. Note who was told the old version (customers, prospects, sales).
 4. **Write a version for each audience** with [references/audiences.md](references/audiences.md) and [assets/roadmap-template.md](assets/roadmap-template.md):
    - **Team:** outcomes, items and dependencies.
-   - **Exec and board:** a narrative tied to goals and the trade-offs made.
+   - **Exec and board:** a narrative tied to goals and the trade-offs made. Always include a short "What we're not doing, and why" section: each item that isn't funded or planned, the reason (capacity, no evidence yet, a missing hire), and where that capacity goes instead. If the decision notes give no reason, write `[TBD: reason]`. A "not planned" list without reasons invites the board to reopen every item.
    - **Sales-safe,** in two parts:
      - **A page prospects can see:** no internal names, dates only where committed.
      - **An internal note for sales,** never on the shared page, with the exact wording for each item and a **"Don't promise"** list: unfunded items, dates not yet committed, features limited to some customers, and items from the old roadmap that were cut.

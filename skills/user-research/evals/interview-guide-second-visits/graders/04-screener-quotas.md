@@ -1,6 +1,8 @@
 ---
 type: llm
-focus: trace
+focus:
+  source: file
+  path: interview-guide.md
 weight: 1
 ---
 

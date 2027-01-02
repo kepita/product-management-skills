@@ -6,4 +6,4 @@ focus:
 weight: 1
 ---
 
-The narrative states what's not funded or not planned, and why.
+The narrative states what's not funded or not planned, and gives a reason (for example the approved headcount, a missing hire or research still to do) or marks the reason as [TBD].
